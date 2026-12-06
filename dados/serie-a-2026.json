@@ -1,0 +1,839 @@
+{
+  "competicao": "Campeonato Brasileiro Série A",
+  "temporada": 2026,
+  "rodada": 38,
+  "fonte": "Confederação Brasileira de Futebol",
+  "fonte_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026",
+  "coletado_em": "2026-12-06",
+  "observacao": "Transcrição da tabela e da artilharia publicadas no HTML da CBF nesta data. Não é um dataset relicenciado. Placares jogo a jogo não vieram no HTML estático e não foram inventados.",
+  "tabela": [
+    {
+      "posicao": 1,
+      "time": "Flamengo",
+      "uf": "RJ",
+      "cod_time": "20016",
+      "pontos": 82,
+      "jogos": 38,
+      "vitorias": 24,
+      "empates": 10,
+      "derrotas": 4,
+      "gols_pro": 76,
+      "gols_contra": 33,
+      "saldo": 43,
+      "cartoes_amarelos": 74,
+      "cartoes_vermelhos": 7,
+      "aproveitamento": 71,
+      "ultimos_jogos": [
+        "E",
+        "E",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 2,
+      "time": "Palmeiras",
+      "uf": "SP",
+      "cod_time": "20002",
+      "pontos": 75,
+      "jogos": 38,
+      "vitorias": 21,
+      "empates": 12,
+      "derrotas": 5,
+      "gols_pro": 65,
+      "gols_contra": 30,
+      "saldo": 35,
+      "cartoes_amarelos": 83,
+      "cartoes_vermelhos": 7,
+      "aproveitamento": 65,
+      "ultimos_jogos": [
+        "E",
+        "D",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 3,
+      "time": "Cruzeiro",
+      "uf": "MG",
+      "cod_time": "59849",
+      "pontos": 72,
+      "jogos": 38,
+      "vitorias": 22,
+      "empates": 6,
+      "derrotas": 10,
+      "gols_pro": 63,
+      "gols_contra": 52,
+      "saldo": 11,
+      "cartoes_amarelos": 95,
+      "cartoes_vermelhos": 5,
+      "aproveitamento": 63,
+      "ultimos_jogos": [
+        "V",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 4,
+      "time": "Fluminense",
+      "uf": "RJ",
+      "cod_time": "20014",
+      "pontos": 63,
+      "jogos": 38,
+      "vitorias": 18,
+      "empates": 9,
+      "derrotas": 11,
+      "gols_pro": 58,
+      "gols_contra": 45,
+      "saldo": 13,
+      "cartoes_amarelos": 99,
+      "cartoes_vermelhos": 5,
+      "aproveitamento": 55,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 5,
+      "time": "Bahia",
+      "uf": "BA",
+      "cod_time": "61377",
+      "pontos": 60,
+      "jogos": 38,
+      "vitorias": 16,
+      "empates": 12,
+      "derrotas": 10,
+      "gols_pro": 54,
+      "gols_contra": 48,
+      "saldo": 6,
+      "cartoes_amarelos": 91,
+      "cartoes_vermelhos": 5,
+      "aproveitamento": 52,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 6,
+      "time": "Athletico Paranaense",
+      "uf": "PR",
+      "cod_time": "20052",
+      "pontos": 58,
+      "jogos": 38,
+      "vitorias": 16,
+      "empates": 10,
+      "derrotas": 12,
+      "gols_pro": 57,
+      "gols_contra": 51,
+      "saldo": 6,
+      "cartoes_amarelos": 87,
+      "cartoes_vermelhos": 4,
+      "aproveitamento": 50,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 7,
+      "time": "Santos FC",
+      "uf": "SP",
+      "cod_time": "20008",
+      "pontos": 56,
+      "jogos": 38,
+      "vitorias": 15,
+      "empates": 11,
+      "derrotas": 12,
+      "gols_pro": 58,
+      "gols_contra": 53,
+      "saldo": 5,
+      "cartoes_amarelos": 109,
+      "cartoes_vermelhos": 10,
+      "aproveitamento": 49,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 8,
+      "time": "Red Bull Bragantino",
+      "uf": "SP",
+      "cod_time": "20007",
+      "pontos": 53,
+      "jogos": 38,
+      "vitorias": 15,
+      "empates": 8,
+      "derrotas": 15,
+      "gols_pro": 48,
+      "gols_contra": 43,
+      "saldo": 5,
+      "cartoes_amarelos": 100,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 46,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 9,
+      "time": "Vasco da Gama Saf",
+      "uf": "RJ",
+      "cod_time": "60646",
+      "pontos": 53,
+      "jogos": 38,
+      "vitorias": 15,
+      "empates": 8,
+      "derrotas": 15,
+      "gols_pro": 52,
+      "gols_contra": 52,
+      "saldo": 0,
+      "cartoes_amarelos": 74,
+      "cartoes_vermelhos": 4,
+      "aproveitamento": 46,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 10,
+      "time": "Atlético Mineiro",
+      "uf": "MG",
+      "cod_time": "62194",
+      "pontos": 52,
+      "jogos": 38,
+      "vitorias": 14,
+      "empates": 10,
+      "derrotas": 14,
+      "gols_pro": 46,
+      "gols_contra": 45,
+      "saldo": 1,
+      "cartoes_amarelos": 67,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 45,
+      "ultimos_jogos": [
+        "E",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 11,
+      "time": "São Paulo",
+      "uf": "SP",
+      "cod_time": "20005",
+      "pontos": 49,
+      "jogos": 38,
+      "vitorias": 13,
+      "empates": 10,
+      "derrotas": 15,
+      "gols_pro": 44,
+      "gols_contra": 43,
+      "saldo": 1,
+      "cartoes_amarelos": 88,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 42,
+      "ultimos_jogos": [
+        "E",
+        "V",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 12,
+      "time": "Corinthians",
+      "uf": "SP",
+      "cod_time": "20001",
+      "pontos": 47,
+      "jogos": 38,
+      "vitorias": 12,
+      "empates": 11,
+      "derrotas": 15,
+      "gols_pro": 47,
+      "gols_contra": 44,
+      "saldo": 3,
+      "cartoes_amarelos": 102,
+      "cartoes_vermelhos": 9,
+      "aproveitamento": 41,
+      "ultimos_jogos": [
+        "E",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 13,
+      "time": "Coritiba SAF",
+      "uf": "PR",
+      "cod_time": "61590",
+      "pontos": 47,
+      "jogos": 38,
+      "vitorias": 12,
+      "empates": 11,
+      "derrotas": 15,
+      "gols_pro": 44,
+      "gols_contra": 55,
+      "saldo": -11,
+      "cartoes_amarelos": 77,
+      "cartoes_vermelhos": 11,
+      "aproveitamento": 41,
+      "ultimos_jogos": [
+        "V",
+        "E",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 14,
+      "time": "Vitória",
+      "uf": "BA",
+      "cod_time": "20018",
+      "pontos": 44,
+      "jogos": 38,
+      "vitorias": 12,
+      "empates": 8,
+      "derrotas": 18,
+      "gols_pro": 44,
+      "gols_contra": 60,
+      "saldo": -16,
+      "cartoes_amarelos": 90,
+      "cartoes_vermelhos": 4,
+      "aproveitamento": 38,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 15,
+      "time": "Mirassol",
+      "uf": "SP",
+      "cod_time": "20385",
+      "pontos": 44,
+      "jogos": 38,
+      "vitorias": 11,
+      "empates": 11,
+      "derrotas": 16,
+      "gols_pro": 42,
+      "gols_contra": 50,
+      "saldo": -8,
+      "cartoes_amarelos": 96,
+      "cartoes_vermelhos": 10,
+      "aproveitamento": 38,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 16,
+      "time": "Grêmio",
+      "uf": "RS",
+      "cod_time": "20013",
+      "pontos": 44,
+      "jogos": 38,
+      "vitorias": 11,
+      "empates": 11,
+      "derrotas": 16,
+      "gols_pro": 42,
+      "gols_contra": 50,
+      "saldo": -8,
+      "cartoes_amarelos": 97,
+      "cartoes_vermelhos": 10,
+      "aproveitamento": 38,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 17,
+      "time": "Botafogo",
+      "uf": "RJ",
+      "cod_time": "60175",
+      "pontos": 43,
+      "jogos": 38,
+      "vitorias": 11,
+      "empates": 10,
+      "derrotas": 17,
+      "gols_pro": 48,
+      "gols_contra": 64,
+      "saldo": -16,
+      "cartoes_amarelos": 98,
+      "cartoes_vermelhos": 7,
+      "aproveitamento": 37,
+      "ultimos_jogos": [
+        "E",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 18,
+      "time": "Internacional",
+      "uf": "RS",
+      "cod_time": "20011",
+      "pontos": 41,
+      "jogos": 38,
+      "vitorias": 10,
+      "empates": 11,
+      "derrotas": 17,
+      "gols_pro": 44,
+      "gols_contra": 52,
+      "saldo": -8,
+      "cartoes_amarelos": 107,
+      "cartoes_vermelhos": 10,
+      "aproveitamento": 35,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 19,
+      "time": "Remo",
+      "uf": "PA",
+      "cod_time": "20022",
+      "pontos": 32,
+      "jogos": 38,
+      "vitorias": 7,
+      "empates": 11,
+      "derrotas": 20,
+      "gols_pro": 42,
+      "gols_contra": 67,
+      "saldo": -25,
+      "cartoes_amarelos": 84,
+      "cartoes_vermelhos": 7,
+      "aproveitamento": 28,
+      "ultimos_jogos": [
+        "D",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 20,
+      "time": "Chapecoense",
+      "uf": "SC",
+      "cod_time": "20086",
+      "pontos": 25,
+      "jogos": 38,
+      "vitorias": 5,
+      "empates": 10,
+      "derrotas": 23,
+      "gols_pro": 37,
+      "gols_contra": 74,
+      "saldo": -37,
+      "cartoes_amarelos": 88,
+      "cartoes_vermelhos": 4,
+      "aproveitamento": 21,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    }
+  ],
+  "artilharia": [
+    {
+      "posicao": 1,
+      "nome": "Kevin Estiben Viveros Rodallega",
+      "apelido": "Kevin Viveros",
+      "gols": 21,
+      "clube": "Athletico Paranaense-PR",
+      "clube_id": "20052"
+    },
+    {
+      "posicao": 2,
+      "nome": "Pedro Guilherme Abreu dos Santos",
+      "apelido": "Pedro",
+      "gols": 21,
+      "clube": "Flamengo-RJ",
+      "clube_id": "20016"
+    },
+    {
+      "posicao": 3,
+      "nome": "Kaio Jorge Pinto Ramos",
+      "apelido": "Kaio Jorge",
+      "gols": 17,
+      "clube": "Cruzeiro-MG",
+      "clube_id": "59849"
+    },
+    {
+      "posicao": 4,
+      "nome": "Gabriel Barbosa Almeida",
+      "apelido": "Gabriel Barbosa",
+      "gols": 16,
+      "clube": "Santos FC-SP",
+      "clube_id": "20008"
+    },
+    {
+      "posicao": 5,
+      "nome": "Samuel Dias Lino",
+      "apelido": "Samuel Lino",
+      "gols": 14,
+      "clube": "Flamengo-RJ",
+      "clube_id": "20016"
+    },
+    {
+      "posicao": 6,
+      "nome": "Carlos Rene de Sousa Ferreira",
+      "apelido": "Rene",
+      "gols": 13,
+      "clube": "Vitória-BA",
+      "clube_id": "20018"
+    },
+    {
+      "posicao": 7,
+      "nome": "Jonathan Calleri",
+      "apelido": "Calleri",
+      "gols": 12,
+      "clube": "São Paulo-SP",
+      "clube_id": "20005"
+    },
+    {
+      "posicao": 8,
+      "nome": "Carlos Vinicius Alves Morais",
+      "apelido": "Vinicius",
+      "gols": 11,
+      "clube": "Grêmio-RS",
+      "clube_id": "20013"
+    },
+    {
+      "posicao": 9,
+      "nome": "Matheus Fellipe Costa Pereira",
+      "apelido": "Matheus Pereira",
+      "gols": 11,
+      "clube": "Cruzeiro-MG",
+      "clube_id": "59849"
+    },
+    {
+      "posicao": 10,
+      "nome": "Luciano Batista da Silva Junior",
+      "apelido": "Luciano Juba",
+      "gols": 11,
+      "clube": "Bahia-BA",
+      "clube_id": "61377"
+    }
+  ],
+  "jogos": {
+    "rodada_exibida": 38,
+    "temporada_com_38_jogos": true,
+    "clubes": [
+      {
+        "time": "Flamengo",
+        "posicao": 1,
+        "ultimos_jogos": [
+          "E",
+          "E",
+          "E"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Palmeiras",
+        "posicao": 2,
+        "ultimos_jogos": [
+          "E",
+          "D",
+          "E"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Cruzeiro",
+        "posicao": 3,
+        "ultimos_jogos": [
+          "V",
+          "V",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Fluminense",
+        "posicao": 4,
+        "ultimos_jogos": [
+          "V",
+          "D",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Bahia",
+        "posicao": 5,
+        "ultimos_jogos": [
+          "D",
+          "V",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Athletico Paranaense",
+        "posicao": 6,
+        "ultimos_jogos": [
+          "V",
+          "D",
+          "E"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Santos FC",
+        "posicao": 7,
+        "ultimos_jogos": [
+          "D",
+          "V",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Red Bull Bragantino",
+        "posicao": 8,
+        "ultimos_jogos": [
+          "V",
+          "D",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Vasco da Gama Saf",
+        "posicao": 9,
+        "ultimos_jogos": [
+          "D",
+          "V",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Atlético Mineiro",
+        "posicao": 10,
+        "ultimos_jogos": [
+          "E",
+          "D",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "São Paulo",
+        "posicao": 11,
+        "ultimos_jogos": [
+          "E",
+          "V",
+          "E"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Corinthians",
+        "posicao": 12,
+        "ultimos_jogos": [
+          "E",
+          "V",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Coritiba SAF",
+        "posicao": 13,
+        "ultimos_jogos": [
+          "V",
+          "E",
+          "E"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Vitória",
+        "posicao": 14,
+        "ultimos_jogos": [
+          "V",
+          "D",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Mirassol",
+        "posicao": 15,
+        "ultimos_jogos": [
+          "D",
+          "V",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Grêmio",
+        "posicao": 16,
+        "ultimos_jogos": [
+          "V",
+          "D",
+          "V"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Botafogo",
+        "posicao": 17,
+        "ultimos_jogos": [
+          "E",
+          "D",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Internacional",
+        "posicao": 18,
+        "ultimos_jogos": [
+          "D",
+          "V",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Remo",
+        "posicao": 19,
+        "ultimos_jogos": [
+          "D",
+          "D",
+          "D"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      },
+      {
+        "time": "Chapecoense",
+        "posicao": 20,
+        "ultimos_jogos": [
+          "D",
+          "V",
+          "E"
+        ],
+        "proximo_jogo": [
+          "nenhum"
+        ]
+      }
+    ]
+  }
+}

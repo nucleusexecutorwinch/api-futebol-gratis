@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API de futebol grátis</title>
+<meta name="description" content="API de futebol grátis: tabela e artilharia da Série A 2026 em JSON, sem chave.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="API de futebol grátis">
+<meta property="og:description" content="API de futebol grátis: tabela e artilharia da Série A 2026 em JSON, sem chave.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/assets/banner.webp">
+<meta property="og:locale" content="pt_BR">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "API de futebol grátis",
+  "applicationCategory": "DeveloperApplication",
+  "operatingSystem": "Any",
+  "inLanguage": "pt-BR",
+  "dateModified": "2026-12-06",
+  "description": "API de futebol grátis: tabela e artilharia da Série A 2026 em JSON, sem chave.",
+  "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+  "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/"
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 42rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+code, pre { font-family: ui-monospace, monospace; }
+pre { background: #f4f1e8; padding: 1rem; overflow: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.4rem; text-align: left; }
+</style>
+</head>
+<body>
+<h1>API de futebol grátis</h1>
+<p>Esta API de futebol grátis devolve a classificação, a artilharia e a forma recente da Série A de 2026 em JSON, sem chave e sem cadastro. O exemplo roda na sua máquina com a biblioteca padrão do Python e lê um snapshot tirado da tabela pública da CBF em 6 de dezembro de 2026.</p>
+<img src="assets/banner.webp" alt="API de futebol grátis" width="1280" height="640">
+<p>Naquela data os 20 clubes já tinham 38 jogos e o campo <code>proximo_jogo</code> veio como <code>nenhum</code> para todos. Não há placar ao vivo aqui. Há números conferidos, um comando que imprime a tabela e três caminhos HTTP para quem quer o mesmo JSON num programa.</p>
+<h2>O que esta API de futebol entrega</h2>
+<p>O arquivo <code>dados/serie-a-2026.json</code> traz:</p>
+<ul><li>20 linhas de classificação, com pontos, jogos, vitórias, empates, derrotas, gols, saldo, cartões e aproveitamento;</li><li>os 10 primeiros nomes da artilharia, com gols e clube;</li><li>a forma dos últimos jogos de cada clube (<code>V</code>, <code>E</code> ou <code>D</code>) e o próximo jogo, quando a CBF informa um.</li></ul>
+<p>Os nomes saem como a CBF escreveu na página. Por isso aparecem <code>Santos FC</code>, <code>Vasco da Gama Saf</code>, <code>Coritiba SAF</code> e <code>Red Bull Bragantino</code>, e não um apelido escolhido por nós. Na artilharia o clube vem com a sigla do estado, como <code>Flamengo-RJ</code> e <code>Athletico Paranaense-PR</code>.</p>
+<p>Na coleta, o líder era o Flamengo, com 82 pontos, 24 vitórias, 10 empates, 4 derrotas, 76 gols pró e 33 contra. O saldo é 43 e o aproveitamento publicado é 71. Palmeiras tinha 75 pontos e Cruzeiro 72. Na outra ponta, as posições 17 a 20 eram Botafogo (43), Internacional (41), Remo (32) e Chapecoense (25). Cada linha fecha a conta <code>3 × vitórias + empates</code>. O script recusa o arquivo se essa conta quebrar.</p>
+<h2>Como usar a API de futebol grátis</h2>
+<p>Não precisa de token, de <code>pip</code> nem de servidor externo. Na pasta do repositório:</p>
+<pre><code>python3 consultar.py</code></pre>
+<p>O comando imprime a tabela, a artilharia e avisa que nenhum clube tem próximo jogo neste snapshot. Se a soma de pontos não bater com vitórias e empates, ele para com erro. Isso evita publicar um JSON que pareça certo e esteja torto.</p>
+<p>Para servir o mesmo arquivo em HTTP, ainda só com a biblioteca padrão:</p>
+<pre><code>python3 servidor.py</code></pre>
+<p>O processo escuta em <code>127.0.0.1:8765</code>. Não abre porta na rede. Outro terminal pede o JSON:</p>
+<pre><code>curl -s http://127.0.0.1:8765/tabela
+curl -s http://127.0.0.1:8765/artilharia
+curl -s http://127.0.0.1:8765/jogos</code></pre>
+<p>A raiz <code>GET /</code> lista os três caminhos e repete a competição, a temporada e a data da coleta. Resposta sempre em UTF-8, com <code>Content-Type: application/json</code>.</p>
+<h2>Endpoints: jogos, tabela e artilharia</h2>
+<table>
+<tr><th>Caminho</th><th>O que devolve</th><th>O que não devolve</th></tr>
+<tr><td><code>GET /tabela</code></td><td>Classificação da Série A 2026, rodada 38</td><td>Série B, estaduais, Libertadores</td></tr>
+<tr><td><code>GET /artilharia</code></td><td>Dez artilheiros publicados na página da CBF</td><td>Lista completa do campeonato</td></tr>
+<tr><td><code>GET /jogos</code></td><td>Forma recente e <code>proximo_jogo</code> de cada clube</td><td>Placar, estádio, escalação, minuto</td></tr>
+</table>
+<p>Um trecho real de <code>/tabela</code>, copiado do snapshot:</p>
+<pre><code>{
+  &quot;posicao&quot;: 1,
+  &quot;time&quot;: &quot;Flamengo&quot;,
+  &quot;pontos&quot;: 82,
+  &quot;jogos&quot;: 38,
+  &quot;vitorias&quot;: 24,
+  &quot;empates&quot;: 10,
+  &quot;derrotas&quot;: 4,
+  &quot;gols_pro&quot;: 76,
+  &quot;gols_contra&quot;: 33,
+  &quot;saldo&quot;: 43
+}</code></pre>
+<p>Em <code>/jogos</code>, cada clube tem <code>ultimos_jogos</code>. Na página da CBF, <code>V</code> é vitória, <code>E</code> é empate e <code>D</code> é derrota. O Flamengo, por exemplo, fechou a amostra com três empates: <code>[&quot;E&quot;, &quot;E&quot;, &quot;E&quot;]</code>. Isso não reconstrói o adversário nem o placar. A página pública carregava os cartões da rodada 38 no navegador, depois do HTML inicial, e o caminho interno que o site usa para esses jogos respondeu 404 nesta coleta. Sem o placar na fonte, o campo ficou de fora. Inventar Santos 1 a 0 Botafogo seria pior do que omitir.</p>
+<p><code>/artilharia</code> segue a ordem da página. Kevin Viveros e Pedro aparecem com 21 gols, Kaio Jorge com 17, Gabriel Barbosa com 16 e Samuel Lino com 14. O empate na artilharia não foi desempatado por nós: a posição é a ordem em que a CBF listou os nomes.</p>
+<h2>Exemplo em Python</h2>
+<p>Dá para ignorar o servidor e ler o arquivo direto. O exemplo abaixo imprime só quem ficou nos quatro primeiros e não depende de rede:</p>
+<pre><code>import json
+from pathlib import Path
+
+dados = json.loads(Path(&quot;dados/serie-a-2026.json&quot;).read_text(encoding=&quot;utf-8&quot;))
+for linha in dados[&quot;tabela&quot;][:4]:
+    print(linha[&quot;posicao&quot;], linha[&quot;time&quot;], linha[&quot;pontos&quot;])</code></pre>
+<p>A saída com este snapshot é Flamengo 82, Palmeiras 75, Cruzeiro 72 e Fluminense 63. Se gravar isso num banco, guarde também <code>coletado_em</code> e <code>fonte_url</code>.</p>
+<p>Para várias ligas com calendário novo, use um provedor com chave no backend. O <a href="https://www.football-data.org/coverage">football-data.org</a> lista o Campeonato Brasileiro Série A. Em 6 de dezembro de 2026, a lista pública de competições (o recurso que a documentação libera sem token) incluiu o código <code>BSA</code>, id <code>2013</code>. Isso não libera tabela nem jogos. A <a href="https://docs.football-data.org/general/v4/policies.html">política de taxa</a> diz que cliente sem autenticação tem 100 pedidos em 24 horas e só alcança áreas e a lista de competições. Com registro, o plano gratuito fica em 10 pedidos por minuto; o plano Standard, em 30; os planos acima, em 60. A chave vai no cabeçalho <code>X-Auth-Token</code> e fica no servidor, nunca no JavaScript da página.</p>
+<h2>API de futebol brasileira e o que fica de fora</h2>
+<p>Entra o que estava no HTML da tabela da Série A 2026: classificação, dez artilheiros e a forma curta. Ficam de fora escalação, odds, súmula, minuto a minuto, Série B e qualquer outra competição. O fuso não altera este arquivo, porque não há horário de jogo. Num provedor ao vivo, guarde o instante em UTC e mostre <code>America/Sao_Paulo</code> na tela. Temporada anterior também não está aqui: 2026 é a rodada 38, não um arquivo histórico.</p>
+<h2>De onde vêm os números</h2>
+<p>A fonte é a Confederação Brasileira de Futebol, página da Série A 2026, lida em 6 de dezembro de 2026: <a href="https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026">tabela da Série A na CBF</a>.</p>
+<p>O código deste repositório está sob a licença MIT, no arquivo <code>LICENSE</code>. Os números não estão. O rodapé da CBF reserva os direitos do site. Isto é uma transcrição para o exemplo funcionar offline, com nome da fonte, URL e data. Não é um banco de dados nosso, não herda a MIT e não deve ser republicado como se a classificação fosse obra de terceiro. Se for além de um exemplo local, fale com a CBF ou use um provedor que entregue licença por escrito.</p>
+<p>Para quem quer a tabela narrada, e não o JSON, a <a href="https://jogobrasl.com/categoria/brasileirao/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=nucleusexecutorwinch">cobertura do Brasileirão no JogoBrasl</a> acompanha a competição em texto. O calendário do dia, de vários esportes, está em <a href="https://jogobrasl.com/jogos-de-hoje/?utm_source=github&amp;utm_medium=readme&amp;utm_campaign=nucleusexecutorwinch">jogos de hoje</a>.</p>
+<h2>Limites e atualização</h2>
+<p>Não há cota, porque não há serviço público. O arquivo é o limite: uma temporada, uma rodada, vinte clubes, dez artilheiros. Atualizar significa repetir a leitura na CBF, revisar a conta dos pontos e commitar outro JSON com outra data. Não há robô agendado. Um cron que raspa o site da CBF e republica o conteúdo inteiro não foi ligado de propósito.</p>
+<p>A página da CBF marca a rodada 38 de 38. Com 38 jogos em todo clube e <code>proximo_jogo</code> igual a <code>nenhum</code>, o snapshot descreve a temporada já jogada. Se a CBF corrigir um número depois dessa leitura, o arquivo só muda num commit novo. Para ao vivo, estatística de cada partida ou várias ligas, use um plano com licença. Isto serve para testar uma tela de tabela sem inventar o líder.</p>
+<p>Atualizado em 6 de dezembro de 2026.</p>
+<h2>Perguntas frequentes</h2>
+<h3>Existe API de futebol gratuita?</h3>
+<p>Sim, neste repositório, no sentido estreito: JSON da Série A 2026 sem chave, rodando na sua máquina. Não é um endpoint hospedado com cota mensal. Provedores com muitas ligas cobram ou exigem registro quando a consulta passa da lista de competições.</p>
+<h3>A API de futebol tem jogos ao vivo?</h3>
+<p>Não. Em 6 de dezembro de 2026 a tabela da CBF já mostrava 38 jogos para os 20 clubes e nenhum próximo jogo. O caminho <code>/jogos</code> devolve a forma recente, não o minuto da partida.</p>
+<h3>Como pegar a tabela do Brasileirão em JSON?</h3>
+<p>Rode <code>python3 servidor.py</code> e chame <code>GET http://127.0.0.1:8765/tabela</code>. Ou abra <code>dados/serie-a-2026.json</code>. Os dois têm a mesma classificação.</p>
+<h3>Preciso de chave para esta API?</h3>
+<p>Não. <code>consultar.py</code> e <code>servidor.py</code> não leem variável de ambiente. Se você chamar o football-data.org para outras competições, aí sim a chave fica no servidor, no cabeçalho <code>X-Auth-Token</code>.</p>
+<h3>Qual a diferença para uma API de futebol paga?</h3>
+<p>A paga entrega cobertura contínua: mais competições, rodadas com placar, muitas vezes ao vivo, e um contrato de uso. Esta entrega uma fotografia conferida da Série A, com fonte, data e um exemplo que roda sem cadastro. Quando a fotografia não basta, o plano pago é o caminho honesto.</p>
+</body>
+</html>
