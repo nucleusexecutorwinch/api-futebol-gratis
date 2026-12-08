@@ -1,0 +1,559 @@
+{
+  "competicao": "Campeonato Brasileiro Série B",
+  "temporada": 2026,
+  "fase": "1ª Fase",
+  "rodada": 38,
+  "fonte": "Confederação Brasileira de Futebol",
+  "fonte_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026/2009",
+  "coletado_em": "2026-12-08",
+  "observacao": "Transcrição da classificação da 1ª Fase (38 rodadas, grupo único) publicada no HTML da CBF nesta data. Soma dos gols pró igual à soma dos gols contra, 892. Placares jogo a jogo da 1ª Fase não foram transcritos. Não é um dataset relicenciado.",
+  "playoff_acesso": {
+    "fonte_url": "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026/2010",
+    "jogos": [
+      {
+        "num_jogo": 381,
+        "data": "2026-11-22",
+        "mandante": "Atlético Goianiense Saf",
+        "gols_mandante": 1,
+        "visitante": "Vila Nova",
+        "gols_visitante": 1
+      },
+      {
+        "num_jogo": 382,
+        "data": "2026-11-22",
+        "mandante": "Criciúma",
+        "gols_mandante": 1,
+        "visitante": "Fortaleza SAF",
+        "gols_visitante": 0
+      },
+      {
+        "num_jogo": 383,
+        "data": "2026-11-27",
+        "mandante": "Vila Nova",
+        "gols_mandante": 2,
+        "visitante": "Atlético Goianiense Saf",
+        "gols_visitante": 0
+      },
+      {
+        "num_jogo": 384,
+        "data": "2026-11-28",
+        "mandante": "Fortaleza SAF",
+        "gols_mandante": 2,
+        "visitante": "Criciúma",
+        "gols_visitante": 0
+      }
+    ]
+  },
+  "acesso_serie_a_2027": {
+    "times": [
+      "Gremio Novorizontino - Saf",
+      "Juventude",
+      "Fortaleza SAF",
+      "Vila Nova"
+    ],
+    "criterio": "1º e 2º da 1ª Fase sobem direto; Fortaleza e Vila Nova venceram o playoff de acesso (3º x 6º e 4º x 5º).",
+    "fonte_url": "https://www.cbf.com.br/futebol-brasileiro/noticias/campeonato-brasileiro-serie-b/a/fortaleza-e-vila-nova-garantem-acesso-a-serie-a-de-2027"
+  },
+  "tabela": [
+    {
+      "posicao": 1,
+      "time": "Gremio Novorizontino - Saf",
+      "uf": "SP",
+      "cod_time": "31514",
+      "pontos": 73,
+      "jogos": 38,
+      "vitorias": 21,
+      "empates": 10,
+      "derrotas": 7,
+      "gols_pro": 67,
+      "gols_contra": 32,
+      "saldo": 35,
+      "cartoes_amarelos": 85,
+      "cartoes_vermelhos": 5,
+      "aproveitamento": 64,
+      "ultimos_jogos": [
+        "V",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 2,
+      "time": "Juventude",
+      "uf": "RS",
+      "cod_time": "20027",
+      "pontos": 71,
+      "jogos": 38,
+      "vitorias": 20,
+      "empates": 11,
+      "derrotas": 7,
+      "gols_pro": 51,
+      "gols_contra": 26,
+      "saldo": 25,
+      "cartoes_amarelos": 91,
+      "cartoes_vermelhos": 7,
+      "aproveitamento": 62,
+      "ultimos_jogos": [
+        "E",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 3,
+      "time": "Vila Nova",
+      "uf": "GO",
+      "cod_time": "20079",
+      "pontos": 66,
+      "jogos": 38,
+      "vitorias": 19,
+      "empates": 9,
+      "derrotas": 10,
+      "gols_pro": 53,
+      "gols_contra": 39,
+      "saldo": 14,
+      "cartoes_amarelos": 101,
+      "cartoes_vermelhos": 10,
+      "aproveitamento": 57,
+      "ultimos_jogos": [
+        "E",
+        "V",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 4,
+      "time": "Fortaleza SAF",
+      "uf": "CE",
+      "cod_time": "63238",
+      "pontos": 65,
+      "jogos": 38,
+      "vitorias": 17,
+      "empates": 14,
+      "derrotas": 7,
+      "gols_pro": 45,
+      "gols_contra": 33,
+      "saldo": 12,
+      "cartoes_amarelos": 90,
+      "cartoes_vermelhos": 12,
+      "aproveitamento": 57,
+      "ultimos_jogos": [
+        "E",
+        "D",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 5,
+      "time": "Criciúma",
+      "uf": "SC",
+      "cod_time": "20019",
+      "pontos": 62,
+      "jogos": 38,
+      "vitorias": 18,
+      "empates": 8,
+      "derrotas": 12,
+      "gols_pro": 38,
+      "gols_contra": 32,
+      "saldo": 6,
+      "cartoes_amarelos": 93,
+      "cartoes_vermelhos": 3,
+      "aproveitamento": 54,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 6,
+      "time": "Atlético Goianiense Saf",
+      "uf": "GO",
+      "cod_time": "62261",
+      "pontos": 61,
+      "jogos": 38,
+      "vitorias": 16,
+      "empates": 13,
+      "derrotas": 9,
+      "gols_pro": 46,
+      "gols_contra": 35,
+      "saldo": 11,
+      "cartoes_amarelos": 89,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 53,
+      "ultimos_jogos": [
+        "E",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 7,
+      "time": "CRB",
+      "uf": "AL",
+      "cod_time": "20032",
+      "pontos": 59,
+      "jogos": 38,
+      "vitorias": 17,
+      "empates": 8,
+      "derrotas": 13,
+      "gols_pro": 58,
+      "gols_contra": 52,
+      "saldo": 6,
+      "cartoes_amarelos": 90,
+      "cartoes_vermelhos": 3,
+      "aproveitamento": 51,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 8,
+      "time": "Goiás",
+      "uf": "GO",
+      "cod_time": "20028",
+      "pontos": 58,
+      "jogos": 38,
+      "vitorias": 17,
+      "empates": 7,
+      "derrotas": 14,
+      "gols_pro": 39,
+      "gols_contra": 44,
+      "saldo": -5,
+      "cartoes_amarelos": 86,
+      "cartoes_vermelhos": 7,
+      "aproveitamento": 50,
+      "ultimos_jogos": [
+        "V",
+        "V",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 9,
+      "time": "Sport Recife",
+      "uf": "PE",
+      "cod_time": "20010",
+      "pontos": 58,
+      "jogos": 38,
+      "vitorias": 15,
+      "empates": 13,
+      "derrotas": 10,
+      "gols_pro": 53,
+      "gols_contra": 42,
+      "saldo": 11,
+      "cartoes_amarelos": 86,
+      "cartoes_vermelhos": 8,
+      "aproveitamento": 50,
+      "ultimos_jogos": [
+        "E",
+        "D",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 10,
+      "time": "Operário",
+      "uf": "PR",
+      "cod_time": "20106",
+      "pontos": 57,
+      "jogos": 38,
+      "vitorias": 16,
+      "empates": 9,
+      "derrotas": 13,
+      "gols_pro": 51,
+      "gols_contra": 50,
+      "saldo": 1,
+      "cartoes_amarelos": 96,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 50,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 11,
+      "time": "São Bernardo SAF",
+      "uf": "SP",
+      "cod_time": "31790",
+      "pontos": 53,
+      "jogos": 38,
+      "vitorias": 14,
+      "empates": 11,
+      "derrotas": 13,
+      "gols_pro": 54,
+      "gols_contra": 44,
+      "saldo": 10,
+      "cartoes_amarelos": 85,
+      "cartoes_vermelhos": 4,
+      "aproveitamento": 46,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 12,
+      "time": "Botafogo",
+      "uf": "SP",
+      "cod_time": "56654",
+      "pontos": 51,
+      "jogos": 38,
+      "vitorias": 14,
+      "empates": 9,
+      "derrotas": 15,
+      "gols_pro": 45,
+      "gols_contra": 41,
+      "saldo": 4,
+      "cartoes_amarelos": 99,
+      "cartoes_vermelhos": 2,
+      "aproveitamento": 44,
+      "ultimos_jogos": [
+        "E",
+        "V",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 13,
+      "time": "Athletic SAF",
+      "uf": "MG",
+      "cod_time": "59896",
+      "pontos": 48,
+      "jogos": 38,
+      "vitorias": 11,
+      "empates": 15,
+      "derrotas": 12,
+      "gols_pro": 46,
+      "gols_contra": 46,
+      "saldo": 0,
+      "cartoes_amarelos": 93,
+      "cartoes_vermelhos": 14,
+      "aproveitamento": 42,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 14,
+      "time": "Cuiabá",
+      "uf": "MT",
+      "cod_time": "20800",
+      "pontos": 47,
+      "jogos": 38,
+      "vitorias": 11,
+      "empates": 14,
+      "derrotas": 13,
+      "gols_pro": 34,
+      "gols_contra": 33,
+      "saldo": 1,
+      "cartoes_amarelos": 75,
+      "cartoes_vermelhos": 4,
+      "aproveitamento": 41,
+      "ultimos_jogos": [
+        "D",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 15,
+      "time": "Náutico",
+      "uf": "PE",
+      "cod_time": "20023",
+      "pontos": 46,
+      "jogos": 38,
+      "vitorias": 12,
+      "empates": 10,
+      "derrotas": 16,
+      "gols_pro": 41,
+      "gols_contra": 51,
+      "saldo": -10,
+      "cartoes_amarelos": 109,
+      "cartoes_vermelhos": 5,
+      "aproveitamento": 40,
+      "ultimos_jogos": [
+        "V",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 16,
+      "time": "Ceará",
+      "uf": "CE",
+      "cod_time": "20031",
+      "pontos": 44,
+      "jogos": 38,
+      "vitorias": 11,
+      "empates": 11,
+      "derrotas": 16,
+      "gols_pro": 39,
+      "gols_contra": 48,
+      "saldo": -9,
+      "cartoes_amarelos": 90,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 38,
+      "ultimos_jogos": [
+        "D",
+        "D",
+        "E"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 17,
+      "time": "Avaí",
+      "uf": "SC",
+      "cod_time": "20058",
+      "pontos": 43,
+      "jogos": 38,
+      "vitorias": 12,
+      "empates": 7,
+      "derrotas": 19,
+      "gols_pro": 37,
+      "gols_contra": 47,
+      "saldo": -10,
+      "cartoes_amarelos": 106,
+      "cartoes_vermelhos": 8,
+      "aproveitamento": 37,
+      "ultimos_jogos": [
+        "D",
+        "V",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 18,
+      "time": "Londrina SAF",
+      "uf": "PR",
+      "cod_time": "62726",
+      "pontos": 35,
+      "jogos": 38,
+      "vitorias": 9,
+      "empates": 8,
+      "derrotas": 21,
+      "gols_pro": 47,
+      "gols_contra": 59,
+      "saldo": -12,
+      "cartoes_amarelos": 92,
+      "cartoes_vermelhos": 6,
+      "aproveitamento": 30,
+      "ultimos_jogos": [
+        "D",
+        "D",
+        "V"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 19,
+      "time": "América",
+      "uf": "MG",
+      "cod_time": "59897",
+      "pontos": 29,
+      "jogos": 38,
+      "vitorias": 8,
+      "empates": 5,
+      "derrotas": 25,
+      "gols_pro": 27,
+      "gols_contra": 57,
+      "saldo": -30,
+      "cartoes_amarelos": 84,
+      "cartoes_vermelhos": 2,
+      "aproveitamento": 25,
+      "ultimos_jogos": [
+        "V",
+        "V",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    },
+    {
+      "posicao": 20,
+      "time": "Ponte Preta",
+      "uf": "SP",
+      "cod_time": "20037",
+      "pontos": 15,
+      "jogos": 38,
+      "vitorias": 3,
+      "empates": 6,
+      "derrotas": 29,
+      "gols_pro": 21,
+      "gols_contra": 81,
+      "saldo": -60,
+      "cartoes_amarelos": 104,
+      "cartoes_vermelhos": 16,
+      "aproveitamento": 13,
+      "ultimos_jogos": [
+        "D",
+        "D",
+        "D"
+      ],
+      "proximo_jogo": [
+        "nenhum"
+      ]
+    }
+  ]
+}

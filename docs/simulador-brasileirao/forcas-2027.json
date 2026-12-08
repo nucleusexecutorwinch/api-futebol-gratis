@@ -1,0 +1,193 @@
+{
+  "descricao": "Forças de gol dos 20 clubes da Série A 2027 para o simulador. Clubes da Série A 2026: gols da tabela final da Série A 2026. Clubes que subiram: gols da 1ª Fase da Série B 2026, corrigidos pelo coeficiente de acesso.",
+  "fontes": {
+    "serie_a_2026": "../../dados/serie-a-2026.json",
+    "serie_b_2026": "../../dados/serie-b-2026.json"
+  },
+  "jogos_por_time": 38,
+  "gols_serie_a_2026": 1011,
+  "gols_serie_b_2026": 892,
+  "coeficiente_acesso_padrao": 0.68,
+  "times": [
+    {
+      "time": "Flamengo",
+      "time_cbf": "Flamengo",
+      "liga_2026": "A",
+      "posicao_2026": 1,
+      "pontos_2026": 82,
+      "gols_pro": 76,
+      "gols_contra": 33
+    },
+    {
+      "time": "Palmeiras",
+      "time_cbf": "Palmeiras",
+      "liga_2026": "A",
+      "posicao_2026": 2,
+      "pontos_2026": 75,
+      "gols_pro": 65,
+      "gols_contra": 30
+    },
+    {
+      "time": "Cruzeiro",
+      "time_cbf": "Cruzeiro",
+      "liga_2026": "A",
+      "posicao_2026": 3,
+      "pontos_2026": 72,
+      "gols_pro": 63,
+      "gols_contra": 52
+    },
+    {
+      "time": "Fluminense",
+      "time_cbf": "Fluminense",
+      "liga_2026": "A",
+      "posicao_2026": 4,
+      "pontos_2026": 63,
+      "gols_pro": 58,
+      "gols_contra": 45
+    },
+    {
+      "time": "Bahia",
+      "time_cbf": "Bahia",
+      "liga_2026": "A",
+      "posicao_2026": 5,
+      "pontos_2026": 60,
+      "gols_pro": 54,
+      "gols_contra": 48
+    },
+    {
+      "time": "Athletico Paranaense",
+      "time_cbf": "Athletico Paranaense",
+      "liga_2026": "A",
+      "posicao_2026": 6,
+      "pontos_2026": 58,
+      "gols_pro": 57,
+      "gols_contra": 51
+    },
+    {
+      "time": "Santos",
+      "time_cbf": "Santos FC",
+      "liga_2026": "A",
+      "posicao_2026": 7,
+      "pontos_2026": 56,
+      "gols_pro": 58,
+      "gols_contra": 53
+    },
+    {
+      "time": "Red Bull Bragantino",
+      "time_cbf": "Red Bull Bragantino",
+      "liga_2026": "A",
+      "posicao_2026": 8,
+      "pontos_2026": 53,
+      "gols_pro": 48,
+      "gols_contra": 43
+    },
+    {
+      "time": "Vasco da Gama",
+      "time_cbf": "Vasco da Gama Saf",
+      "liga_2026": "A",
+      "posicao_2026": 9,
+      "pontos_2026": 53,
+      "gols_pro": 52,
+      "gols_contra": 52
+    },
+    {
+      "time": "Atlético Mineiro",
+      "time_cbf": "Atlético Mineiro",
+      "liga_2026": "A",
+      "posicao_2026": 10,
+      "pontos_2026": 52,
+      "gols_pro": 46,
+      "gols_contra": 45
+    },
+    {
+      "time": "São Paulo",
+      "time_cbf": "São Paulo",
+      "liga_2026": "A",
+      "posicao_2026": 11,
+      "pontos_2026": 49,
+      "gols_pro": 44,
+      "gols_contra": 43
+    },
+    {
+      "time": "Corinthians",
+      "time_cbf": "Corinthians",
+      "liga_2026": "A",
+      "posicao_2026": 12,
+      "pontos_2026": 47,
+      "gols_pro": 47,
+      "gols_contra": 44
+    },
+    {
+      "time": "Coritiba",
+      "time_cbf": "Coritiba SAF",
+      "liga_2026": "A",
+      "posicao_2026": 13,
+      "pontos_2026": 47,
+      "gols_pro": 44,
+      "gols_contra": 55
+    },
+    {
+      "time": "Vitória",
+      "time_cbf": "Vitória",
+      "liga_2026": "A",
+      "posicao_2026": 14,
+      "pontos_2026": 44,
+      "gols_pro": 44,
+      "gols_contra": 60
+    },
+    {
+      "time": "Mirassol",
+      "time_cbf": "Mirassol",
+      "liga_2026": "A",
+      "posicao_2026": 15,
+      "pontos_2026": 44,
+      "gols_pro": 42,
+      "gols_contra": 50
+    },
+    {
+      "time": "Grêmio",
+      "time_cbf": "Grêmio",
+      "liga_2026": "A",
+      "posicao_2026": 16,
+      "pontos_2026": 44,
+      "gols_pro": 42,
+      "gols_contra": 50
+    },
+    {
+      "time": "Novorizontino",
+      "time_cbf": "Gremio Novorizontino - Saf",
+      "liga_2026": "B",
+      "posicao_2026": 1,
+      "pontos_2026": 73,
+      "gols_pro": 67,
+      "gols_contra": 32
+    },
+    {
+      "time": "Juventude",
+      "time_cbf": "Juventude",
+      "liga_2026": "B",
+      "posicao_2026": 2,
+      "pontos_2026": 71,
+      "gols_pro": 51,
+      "gols_contra": 26
+    },
+    {
+      "time": "Fortaleza",
+      "time_cbf": "Fortaleza SAF",
+      "liga_2026": "B",
+      "posicao_2026": 4,
+      "pontos_2026": 65,
+      "gols_pro": 45,
+      "gols_contra": 33
+    },
+    {
+      "time": "Vila Nova",
+      "time_cbf": "Vila Nova",
+      "liga_2026": "B",
+      "posicao_2026": 3,
+      "pontos_2026": 66,
+      "gols_pro": 53,
+      "gols_contra": 39
+    }
+  ]
+}

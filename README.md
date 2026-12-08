@@ -131,3 +131,36 @@ Não. `consultar.py` e `servidor.py` não leem variável de ambiente. Se você c
 ### Qual a diferença para uma API de futebol paga?
 
 A paga entrega cobertura contínua: mais competições, rodadas com placar, muitas vezes ao vivo, e um contrato de uso. Esta entrega uma fotografia conferida da Série A, com fonte, data e um exemplo que roda sem cadastro. Quando a fotografia não basta, o plano pago é o caminho honesto.
+
+## Estatísticas futebol
+
+- [Estatísticas futebol: médias de gols, escanteios e cartões](docs/estatisticas-futebol/index.html): Série A 2026 com 2,66 gols por jogo na CBF, e médias de escanteios e cartões em nove ligas de 2025/26.
+
+## Escanteios
+
+- [Escanteios: regra e estatísticas](docs/escanteios/index.html): Lei 17 da IFAB e a média de 9,76 escanteios por jogo em nove ligas da temporada 2025/26.
+
+## Simulador do Brasileirão
+
+- [Simulador Brasileirão 2027](docs/simulador-brasileirao/index.html): prognóstico da Série A 2027 antes do início do campeonato, com 10.000 temporadas de Poisson, chance de título, G4 e Z4 de cada clube, sem placar manual.
+
+Entram os 16 clubes que ficaram na Série A 2026 e os 4 que subiram da Série B 2026 (Novorizontino, Juventude, Fortaleza e Vila Nova). A classificação da 1ª fase da Série B e o playoff de acesso estão em `dados/serie-b-2026.json`, no mesmo formato de `dados/serie-a-2026.json`, transcritos da [tabela da Série B 2026 na CBF](https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-b/2026/2009) em 8 de dezembro de 2026. As forças de gol dos 20 clubes ficam em `docs/simulador-brasileirao/forcas-2027.json`.
+
+Os clubes que vêm da Série B entram com o ataque multiplicado e a defesa dividida por um coeficiente de acesso, 0,68 por padrão, estimado pelos quatro clubes que caíram da Série A 2025 e jogaram a Série B 2026. A rodada publicada usa semente 20261208, mando 1,00 e coeficiente 0,68. `sim.js` e `simular.py` dão o mesmo resultado com os mesmos parâmetros:
+
+```bash
+cd docs/simulador-brasileirao
+node sim.js 10000 20261208 1 0.68
+python3 simular.py 10000 20261208 1 0.68
+```
+
+## Handicap asiático
+
+- [Handicap asiático 1: o que significa +1 e -1](docs/handicap-asiatico-1/index.html): a linha com devolução quando a diferença é de um gol, tabela de resultados e calculadora.
+- [Handicap asiático: o que é e como funciona](docs/handicap-asiatico/index.html): linhas inteiras, de meio gol e de quarto, tabela de −2 a +2 e calculadora de pagamento em reais.
+
+## Em espanhol
+
+- [Goleadores del Mundial](docs/es/goleadores-del-mundial/index.html): tabela histórica de artilheiros da Copa do Mundo em CSV, de 1930 ao jogo de 19.07.2026.
+- [Hándicap asiático](docs/es/handicap-asiatico/index.html): o que é o handicap asiático, tabela de linhas de −2 a +2 e calculadora de pagamento, em espanhol.
+- [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
