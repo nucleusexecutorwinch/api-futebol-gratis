@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de momios: pago, probabilidad y margen</title>
+<meta name="description" content="La calculadora de momios pasa un precio americano a pago, ganancia y probabilidad justa, y suma dos o tres resultados para mostrar el margen de la línea.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-de-momios/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Calculadora de momios: pago, probabilidad y margen">
+<meta property="og:description" content="La calculadora de momios pasa un precio americano a pago, ganancia y probabilidad justa, y suma dos o tres resultados para mostrar el margen de la línea.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-de-momios/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-de-momios/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de momios: pago, probabilidad y margen">
+<meta name="twitter:description" content="La calculadora de momios pasa un precio americano a pago, ganancia y probabilidad justa, y suma dos o tres resultados para mostrar el margen de la línea.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-de-momios/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Calculadora de momios",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es-MX",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-de-momios/",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"},
+      "description": "Convierte un momio americano o una cuota decimal en pago, ganancia y probabilidad justa, y suma dos o tres precios para mostrar el margen de la línea."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué hace la calculadora de momios?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Con un momio americano y un monto te da la ganancia, el pago total y la probabilidad a la que esa apuesta sería justa. Si escribes los dos o tres precios de un mismo mercado, suma esas probabilidades y te muestra cuánto se pasan de 100%."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo calcular cuotas de apuestas?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Con un momio positivo +A, la cuota es 1 + A/100; con uno negativo -A, es 1 + 100/A. Multiplica el monto por esa cuota y tienes el pago; réstale el monto y tienes la ganancia. La probabilidad justa es 1 dividido entre la cuota."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿La probabilidad de la calculadora es la del partido?",
+          "acceptedAnswer": {"@type": "Answer", "text": "No. Es la probabilidad con la que ese precio sería una apuesta justa, no la de que gane un equipo. Si los precios de un mercado suman más de 100%, la diferencia es el margen, y repartir ese exceso para que todo dé 100% tampoco te dice quién va a ganar."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cuánto margen tienen -110 y -110?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Cada lado vale 110/210, un 52.38% a dos decimales. Juntos suman 22/21, un 104.76%, así que el exceso es 1/21, un 4.76%. Si cubres los dos lados con 110 pesos cada uno, cobras 210 y 10 pesos no regresan."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Sirve para una cuota decimal?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Sí. El pago es monto por cuota, la ganancia es el pago menos el monto y la probabilidad justa es 1 entre la cuota. +150 y 2.50 son el mismo precio escrito de dos formas, y cambiar de formato no le quita el margen."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+pre { background: #f4f1e8; padding: 0.8rem 1rem; overflow: auto; }
+code { font-family: ui-monospace, monospace; }
+form.calc { background: #f7f4ec; padding: 0.8rem 1rem; margin: 1rem 0; }
+form.calc label { display: block; margin: 0.55rem 0; }
+form.calc input, form.calc select { margin-top: 0.25rem; padding: 0.35rem; max-width: 100%; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.4rem; }
+.salida { background: #fff; border: 1px solid #ddd; padding: 0.2rem 0.8rem; margin-top: 0.8rem; }
+.salida p { margin: 0.55rem 0; }
+</style>
+</head>
+<body>
+<p class="meta"><a href="../">Páginas en español</a> · actualizado el 7 de diciembre de 2026</p>
+<h1>Calculadora de momios</h1>
+<p>La calculadora de momios te dice cuánto cobras con un momio americano y un monto en pesos: la ganancia, el pago total y la probabilidad a la que ese precio sería una apuesta justa. Si escribes los dos o tres precios de un mismo mercado, suma esas probabilidades y te muestra cuánto se pasan de 100%.</p>
+<p>El monto cambia el pago, no el precio: 80 pesos a +150 se calculan con la misma cuota 5/2 que 100 pesos.</p>
+<img src="cover.webp" alt="Calculadora de momios: balón bajo un haz de luz en el campo de noche" width="1200" height="675">
+
+<h2>Calculadora de momios para apuestas: el pago de un precio</h2>
+<p>Esta calculadora de momios para apuestas saca el pago de un solo precio. Puedes escribirlo en formato americano, como 150 o -110, o en formato decimal, como 2.50. La cuota decimal ya es el pago por cada peso apostado, con ese peso incluido.</p>
+<form class="calc" id="una">
+<label>Formato
+<select id="formato">
+<option value="americano" selected>Americano (+150, -110)</option>
+<option value="decimal">Decimal (2.50, 1.91)</option>
+</select>
+</label>
+<label>Precio
+<input id="precio" type="text" inputmode="decimal" value="-110" autocomplete="off">
+</label>
+<label>Monto en pesos
+<input id="monto" type="text" inputmode="decimal" value="110" autocomplete="off">
+</label>
+<div class="acciones">
+<button type="submit">Calcular pago</button>
+<button type="button" id="ejemplo-una">Ejemplo -110 con 110 pesos</button>
+</div>
+<div id="salida-una" class="salida" aria-live="polite"></div>
+</form>
+<noscript><p>Sin JavaScript, el ejemplo queda así: -110 con 110 pesos paga 210, la ganancia es de 100 y la probabilidad justa es 11/21.</p></noscript>
+<p>Con -110 y 110 pesos ganas 100 y cobras 210. El pago es lo que te regresa si tu selección gana y ya incluye los 110 que apostaste; la ganancia es solo lo que queda por encima del monto. Por eso 110 pesos es justo lo que hace falta para ganar 100 netos a ese precio. La cuota exacta es 21/11 (1.909 a tres decimales) y la probabilidad justa es 11/21, un 52.38% a dos decimales.</p>
+<p>Esa probabilidad justa es la tasa de aciertos con la que quedarías en cero si apostaras siempre el mismo monto al mismo precio. A +150 necesitas acertar 2 de cada 5 apuestas, y a -110, 11 de cada 21. Es un dato que sale del precio, no una opinión sobre quién va a ganar el partido.</p>
+<p>La pantalla redondea el dinero al centavo. Con 100 pesos a -150 la ganancia exacta es de 200/3 de peso, que aparece como 66.67, y el pago como 166.67.</p>
+
+<h2>Calculadora de cuotas de apuestas: el margen de un mercado completo</h2>
+<p>Cuando un mercado tiene más de un resultado, la calculadora de cuotas de apuestas suma la probabilidad justa de cada precio. Si esos resultados cubren todo el partido y no pueden darse juntos, lo que pase de 100% es el margen de la línea. Ese margen ya viene metido en el precio: no te lo descuentan aparte cuando cobras.</p>
+<form class="calc" id="linea">
+<label>Formato de los tres campos
+<select id="formato-linea">
+<option value="americano" selected>Americano</option>
+<option value="decimal">Decimal</option>
+</select>
+</label>
+<label>Precio 1
+<input id="precio-a" type="text" inputmode="decimal" value="-110" autocomplete="off">
+</label>
+<label>Precio 2
+<input id="precio-b" type="text" inputmode="decimal" value="-110" autocomplete="off">
+</label>
+<label>Precio 3, vacío si el mercado tiene dos resultados
+<input id="precio-c" type="text" inputmode="decimal" value="" autocomplete="off">
+</label>
+<label>Monto total en pesos, para repartirlo y dejar el mismo pago en cada lado
+<input id="monto-linea" type="text" inputmode="decimal" value="220" autocomplete="off">
+</label>
+<div class="acciones">
+<button type="submit">Calcular margen</button>
+<button type="button" id="ejemplo-dos">Ejemplo -110 y -110</button>
+<button type="button" id="ejemplo-tres">Ejemplo de tres precios</button>
+</div>
+<div id="salida-linea" class="salida" aria-live="polite"></div>
+</form>
+<noscript><p>Sin JavaScript, el ejemplo queda así: -110 y -110 suman 22/21, el exceso es 1/21 y, con 110 pesos en cada lado, el pago es 210 y 10 pesos no regresan.</p></noscript>
+<p>Toma -110 contra -110, dos precios iguales. Cada lado vale 11/21 y la suma es 22/21, un 104.76% a dos decimales, así que el exceso es 1/21, un 4.76%. Si cubres los dos lados con 110 pesos cada uno, metes 220 y, gane quien gane, cobras 210: 10 pesos no regresan. Sobre los 220 que metiste, eso es 10/220 = 1/22, un 4.55%.</p>
+<p>Son dos cifras que responden a preguntas distintas. El 4.76% mide cuánto se pasa de 100% la suma de probabilidades justas. El 4.55% es la parte del monto que no recuperas si lo repartes para que los dos lados paguen lo mismo. En este par, la primera es 1/21 y la segunda, 1/22.</p>
+<p>Cuando los dos lados tienen el mismo -A, el exceso es (A - 100) / (A + 100) y la parte del monto que no vuelve es (A - 100) / (2A). La tabla sale de esas dos fórmulas.</p>
+<div class="scroll">
+<table>
+<caption>Dos precios iguales, exceso de la suma y parte del monto que no vuelve al cubrir los dos lados</caption>
+<thead>
+<tr><th>Par</th><th>Exceso de la suma</th><th>Parte que no vuelve</th></tr>
+</thead>
+<tbody>
+<tr><td>-105 y -105</td><td>1/41, 2.44%</td><td>1/42, 2.38%</td></tr>
+<tr><td>-110 y -110</td><td>1/21, 4.76%</td><td>1/22, 4.55%</td></tr>
+<tr><td>-120 y -120</td><td>1/11, 9.09%</td><td>1/12, 8.33%</td></tr>
+<tr><td>-130 y -130</td><td>3/23, 13.04%</td><td>3/26, 11.54%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Un partido con empate necesita tres precios: local, empate y visita, los tres resultados de las apuestas 1X2. El ejemplo usa -130, +240 y +300 porque así el pago de cada lado cierra en pesos enteros; no es la línea de un partido real.</p>
+<div class="scroll">
+<table>
+<caption>Tres precios de ejemplo, con montos elegidos para que cada lado pague 1,564 pesos</caption>
+<thead>
+<tr><th>Resultado</th><th>Momio</th><th>Cuota</th><th>Probabilidad justa</th><th>Monto</th><th>Pago</th></tr>
+</thead>
+<tbody>
+<tr><td>Local</td><td>-130</td><td>23/13</td><td>13/23, 56.52%</td><td>884</td><td>1,564</td></tr>
+<tr><td>Empate</td><td>+240</td><td>17/5</td><td>5/17, 29.41%</td><td>460</td><td>1,564</td></tr>
+<tr><td>Visita</td><td>+300</td><td>4</td><td>1/4, 25%</td><td>391</td><td>1,564</td></tr>
+<tr><td>Suma</td><td></td><td></td><td>1735/1564, 110.93%</td><td>1,735</td><td>1,564</td></tr>
+</tbody>
+</table>
+</div>
+<p>884 por 23/13 da 1,564; 460 por 3.40 da 1,564, y 391 por 4 también da 1,564. En total entran 1,735 pesos y, salga el resultado que salga, ese lado paga 1,564: 171 pesos no regresan.</p>
+<p>La suma exacta de las tres probabilidades justas es 13/23 + 5/17 + 1/4 = 1735/1564, un 110.93% a dos decimales. De ahí salen las mismas dos lecturas que en el par de -110: el exceso de la suma es 171/1564, un 10.93%, y la parte del monto que no regresa es 171/1735, un 9.86%.</p>
+<p>El margen solo se calcula bien si los precios cubren todo el partido y no pueden ocurrir juntos. En un mercado con empate tienes que escribir los tres. Si pones nada más local y visita, falta el empate, y el exceso de esos dos precios no es el margen de la línea. Para un mercado de dos resultados sin empate, como -110 contra -110, deja vacío el tercer campo.</p>
+<p>Si divides cada probabilidad entre la suma (1735/1564 en el ejemplo de tres precios), todas juntas dan 100%, pero eso no convierte el reparto en un pronóstico. En -110 contra -110 ese reparto deja 50% y 50%. Si tomaras ese 50% como la probabilidad del lado, 110 pesos a -110 tendrían un valor esperado de 0.5 por 210 menos 110, o sea -5 pesos: es la cuenta del precio sin el exceso, no la del partido. Cómo se reparte ese exceso lo explicamos en nuestra guía de probabilidad implícita.</p>
+<p>Si cubres los dos o tres resultados con el monto repartido para que cada lado pague lo mismo, la parte del monto que no vuelve se pierde gane quien gane. Si apuestas un solo lado, puedes cobrar ese pago o perder el monto completo, y el margen sigue metido en el precio que elegiste.</p>
+
+<h2>Cómo calcular cuotas de apuestas</h2>
+<p>Calcular la cuota de una apuesta a partir de un momio americano lleva cuatro pasos, y el signo decide qué fórmula usas. Si el número viene sin signo, se toma como positivo.</p>
+<ol>
+<li>Con un momio +A, la cuota es 1 + A/100. Con un momio -A (A es el número sin el signo), la cuota es 1 + 100/A.</li>
+<li>El pago es el monto multiplicado por la cuota.</li>
+<li>La ganancia es el pago menos el monto.</li>
+<li>La probabilidad justa es 1 dividido entre la cuota.</li>
+</ol>
+<p>En formato americano, +X te paga X de ganancia por cada 100 que apuestas, y -X te paga 100 de ganancia por cada X que apuestas. Ese precio sería justo si la probabilidad fuera 100/(X+100) en un momio positivo y X/(X+100) en uno negativo. Por ejemplo, 80 pesos a +150: la cuota es 5/2, el pago es de 200 pesos, la ganancia de 120 y la probabilidad justa de 2/5, un 40%.</p>
+<p>+100 y -100 son el mismo precio parejo: los dos tienen cuota 2 y probabilidad justa de 1/2. Si el mercado también paga el empate, ese precio se lee junto con los otros dos, como explicamos en <a href="../momios/">nuestra guía de los momios</a>.</p>
+<p>Si ya tienes una cuota decimal, te saltas el paso del signo: el pago es monto por cuota y la probabilidad justa es 1 entre la cuota. +150 y 2.50 son el mismo precio, pero -110 no es exactamente 1.91. -110 es 21/11 y 1.91 es 191/100: 1 entre 1.91 da 100/191, un 52.36% a dos decimales, mientras que 11/21 es 52.38%. Si el tablero dice -110, usa el formato americano. Para pasar ese número a cuota fraccionaria, o de una cuota a momio, tienes nuestro convertidor de momios.</p>
+<div class="scroll">
+<table>
+<caption>Pago de 100 pesos y probabilidad justa, con la fracción exacta y el redondeo a dos decimales</caption>
+<thead>
+<tr><th>Momio</th><th>Cuota</th><th>Ganancia</th><th>Pago</th><th>Probabilidad justa</th></tr>
+</thead>
+<tbody>
+<tr><td>+150</td><td>5/2</td><td>150</td><td>250</td><td>2/5, 40%</td></tr>
+<tr><td>-150</td><td>5/3</td><td>200/3, 66.67</td><td>500/3, 166.67</td><td>3/5, 60%</td></tr>
+<tr><td>+100</td><td>2</td><td>100</td><td>200</td><td>1/2, 50%</td></tr>
+<tr><td>-100</td><td>2</td><td>100</td><td>200</td><td>1/2, 50%</td></tr>
+<tr><td>-110</td><td>21/11</td><td>1000/11, 90.91</td><td>2100/11, 190.91</td><td>11/21, 52.38%</td></tr>
+<tr><td>+200</td><td>3</td><td>200</td><td>300</td><td>1/3, 33.33%</td></tr>
+<tr><td>-200</td><td>3/2</td><td>50</td><td>150</td><td>2/3, 66.67%</td></tr>
+<tr><td>+240</td><td>17/5</td><td>240</td><td>340</td><td>5/17, 29.41%</td></tr>
+<tr><td>+300</td><td>4</td><td>300</td><td>400</td><td>1/4, 25%</td></tr>
+</tbody>
+</table>
+</div>
+<p>El momio 0 no es un precio: la cuota quedaría en 1 y la ganancia en 0. Y +50 da la misma cuota que -200, 3/2, con la misma probabilidad justa de 2/3; en este formato ese precio se escribe -200.</p>
+<p>Si quieres revisar las cuentas con fracciones exactas, sin redondeo, este código en Python repite los ejemplos de la página. Debajo está lo que imprime.</p>
+<pre><code>from fractions import Fraction
+
+def desde_americano(momio, monto):
+    if momio == 0:
+        raise ValueError("el momio 0 no es un precio")
+    monto = Fraction(str(monto))
+    if momio > 0:
+        cuota = Fraction(100 + momio, 100)
+        justa = Fraction(100, momio + 100)
+    else:
+        a = -momio
+        cuota = Fraction(a + 100, a)
+        justa = Fraction(a, a + 100)
+    pago = monto * cuota
+    return cuota, pago - monto, pago, justa
+
+def margen(momios):
+    justas = [desde_americano(m, 1)[3] for m in momios]
+    suma = sum(justas, Fraction(0))
+    return suma, suma - 1, (suma - 1) / suma
+
+for caso in ((-110, 110), (150, 80), (-150, 100)):
+    print(caso, desde_americano(*caso))
+print(margen([-110, -110]))
+print(margen([-130, 240, 300]))</code></pre>
+<pre><code>(-110, 110) (Fraction(21, 11), Fraction(100, 1), Fraction(210, 1), Fraction(11, 21))
+(150, 80) (Fraction(5, 2), Fraction(120, 1), Fraction(200, 1), Fraction(2, 5))
+(-150, 100) (Fraction(5, 3), Fraction(200, 3), Fraction(500, 3), Fraction(3, 5))
+(Fraction(22, 21), Fraction(1, 21), Fraction(1, 22))
+(Fraction(1735, 1564), Fraction(171, 1564), Fraction(171, 1735))</code></pre>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué hace la calculadora de momios?</h3>
+<p>Con un momio americano y un monto te da la ganancia, el pago total y la probabilidad a la que esa apuesta sería justa. Si escribes los dos o tres precios de un mismo mercado, suma esas probabilidades y te muestra cuánto se pasan de 100%.</p>
+<h3>¿Cómo calcular cuotas de apuestas?</h3>
+<p>Con un momio positivo +A, la cuota es 1 + A/100; con uno negativo -A, es 1 + 100/A. Multiplica el monto por esa cuota y tienes el pago; réstale el monto y tienes la ganancia. La probabilidad justa es 1 dividido entre la cuota.</p>
+<h3>¿La probabilidad de la calculadora es la del partido?</h3>
+<p>No. Es la probabilidad con la que ese precio sería una apuesta justa, no la de que gane un equipo. Si los precios de un mercado suman más de 100%, la diferencia es el margen, y repartir ese exceso para que todo dé 100% tampoco te dice quién va a ganar.</p>
+<h3>¿Cuánto margen tienen -110 y -110?</h3>
+<p>Cada lado vale 110/210, un 52.38% a dos decimales. Juntos suman 22/21, un 104.76%, así que el exceso es 1/21, un 4.76%. Si cubres los dos lados con 110 pesos cada uno, cobras 210 y 10 pesos no regresan.</p>
+<h3>¿Sirve para una cuota decimal?</h3>
+<p>Sí. El pago es monto por cuota, la ganancia es el pago menos el monto y la probabilidad justa es 1 entre la cuota. +150 y 2.50 son el mismo precio escrito de dos formas, y cambiar de formato no le quita el margen.</p>
+
+<h2>Qué pasa con tu monto si la selección no gana</h2>
+<p>Todas las cifras de arriba son el pago de una selección que gana. Si pierde, no cobras nada y pierdes el monto completo, y un pago posible más alto no hace más chica esa pérdida.</p>
+<p>Si tu boleto junta varias selecciones, el pago no sale de sumar estos precios. Ese caso lo resuelve nuestra calculadora de momios para parlay.</p>
+<p>El pago se calcula con el precio que escribes. Si tu boleto quedó con otro momio, el que cuenta es el del boleto.</p>
+<p class="note">18+. Calcular el pago no quita el margen que ya trae el precio. Si apostar deja de ser dinero que puedes perder, busca ayuda en <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  function gcd(a, b) {
+    a = Math.abs(a);
+    b = Math.abs(b);
+    while (b) {
+      var t = a % b;
+      a = b;
+      b = t;
+    }
+    return a || 1;
+  }
+  function frac(n, d) {
+    if (d < 0) { n = -n; d = -d; }
+    var g = gcd(n, d);
+    return {n: n / g, d: d / g};
+  }
+  function addF(a, b) { return frac(a.n * b.d + b.n * a.d, a.d * b.d); }
+  function divF(a, b) { return frac(a.n * b.d, a.d * b.n); }
+  function sumF(list) {
+    var s = frac(0, 1);
+    for (var i = 0; i < list.length; i++) s = addF(s, list[i]);
+    return s;
+  }
+  function clean(raw) {
+    return String(raw).trim().replace(/\s/g, "").replace(/−/g, "-").replace(/\+/g, "");
+  }
+  function pct(fr) {
+    var v = Math.round(fr.n * 10000 / fr.d);
+    var neg = v < 0;
+    v = Math.abs(v);
+    return (neg ? "-" : "") + Math.floor(v / 100) + "." + String(v % 100).padStart(2, "0") + "%";
+  }
+  function cuotaText(fr) {
+    var milli = Math.round(fr.n * 1000 / fr.d);
+    var s = Math.floor(milli / 1000) + "." + String(milli % 1000).padStart(3, "0");
+    if (fr.d !== 1) s += " (" + fr.n + "/" + fr.d + ")";
+    return s;
+  }
+  function money(cents) {
+    var neg = cents < 0;
+    cents = Math.abs(Math.round(cents));
+    var pesos = Math.floor(cents / 100);
+    var body = String(pesos).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return (neg ? "-" : "") + "$" + body + "." + String(cents % 100).padStart(2, "0");
+  }
+  function fracText(fr) {
+    return fr.d === 1 ? String(fr.n) : fr.n + "/" + fr.d;
+  }
+  function leerPrecio(raw, formato) {
+    var s = clean(raw);
+    if (s === "") return {vacio: true};
+    if (formato === "decimal" && s.indexOf(",") >= 0 && s.indexOf(".") < 0) s = s.replace(",", ".");
+    if (formato === "americano") {
+      if (s.indexOf(",") >= 0) {
+        if (!/^-?\d{1,3}(,\d{3})+$/.test(s)) {
+          return {error: "En formato americano el momio es un número entero, como -110. La coma solo se usa para separar miles."};
+        }
+        s = s.replace(/,/g, "");
+      }
+      if (!/^-?\d+$/.test(s)) {
+        return {error: "En formato americano el momio es un número entero, como -110. Si lo que tienes es una cuota, cambia el formato a decimal."};
+      }
+      var momio = Number(s);
+      if (momio === 0 || Math.abs(momio) < 100 || Math.abs(momio) > 100000) {
+        return {error: "En formato americano el número va de 100 a 100000, con o sin signo. Una cuota de 1.50 se escribe -200, no +50, y +100 o -100 es el precio parejo."};
+      }
+      var a = Math.abs(momio);
+      var cuota = momio > 0 ? frac(100 + a, 100) : frac(a + 100, a);
+      var justa = momio > 0 ? frac(100, 100 + a) : frac(a, a + 100);
+      var signo = momio > 0 ? "+" : "-";
+      return {cuota: cuota, justa: justa, texto: signo + a};
+    }
+    if (!/^\d+(\.\d{1,4})?$/.test(s)) {
+      return {error: "Escribe una cuota decimal mayor que 1, con hasta 4 decimales, como 2.50."};
+    }
+    var partes = s.split(".");
+    var den = Math.pow(10, (partes[1] || "").length);
+    var num = Number(partes[0]) * den + (partes[1] ? Number(partes[1]) : 0);
+    if (!(num > den) || num / den > 1000) {
+      return {error: "La cuota decimal tiene que ser mayor que 1 y hasta 1000."};
+    }
+    return {cuota: frac(num, den), justa: frac(den, num), texto: s};
+  }
+  function leerMonto(raw, obligatorio) {
+    var s = clean(raw);
+    if (s === "") {
+      if (obligatorio) return {error: "Escribe un monto mayor que 0."};
+      return {vacio: true};
+    }
+    if (s.indexOf(",") >= 0 && s.indexOf(".") >= 0) {
+      if (s.lastIndexOf(",") > s.lastIndexOf(".")) s = s.replace(/\./g, "").replace(",", ".");
+      else s = s.replace(/,/g, "");
+    } else if (s.indexOf(",") >= 0) {
+      if (/^\d{1,3}(,\d{3})+$/.test(s)) s = s.replace(/,/g, "");
+      else if (/^\d+,\d{1,2}$/.test(s)) s = s.replace(",", ".");
+      else return {error: "Escribe el monto en pesos, con coma para los miles y punto para los centavos, como 1,100.50."};
+    }
+    if (!/^\d+(\.\d{1,2})?$/.test(s)) return {error: "Escribe el monto en pesos, con hasta 2 decimales."};
+    var partes = s.split(".");
+    var cents = Number(partes[0]) * 100 + (partes[1] ? Number(partes[1].padEnd(2, "0")) : 0);
+    if (!(cents > 0) || cents > 100000000) return {error: "Escribe un monto mayor que 0 y hasta 1000000 pesos."};
+    return {cents: cents};
+  }
+  function escribir(caja, lineas) {
+    caja.textContent = "";
+    lineas.forEach(function (t) {
+      var p = document.createElement("p");
+      p.textContent = t;
+      caja.appendChild(p);
+    });
+  }
+  function pagoDe(cents, cuota) {
+    return Math.round(cents * cuota.n / cuota.d);
+  }
+  function una() {
+    var caja = document.getElementById("salida-una");
+    var precio = leerPrecio(document.getElementById("precio").value, document.getElementById("formato").value);
+    if (precio.error || precio.vacio) {
+      escribir(caja, [precio.error || "Escribe un precio."]);
+      return;
+    }
+    var monto = leerMonto(document.getElementById("monto").value, true);
+    if (monto.error) {
+      escribir(caja, [monto.error]);
+      return;
+    }
+    var pago = pagoDe(monto.cents, precio.cuota);
+    var gan = pago - monto.cents;
+    escribir(caja, [
+      "Precio usado: " + precio.texto + ". Cuota " + cuotaText(precio.cuota) + ".",
+      "Pago " + money(pago) + ". Ganancia " + money(gan) + ".",
+      "Probabilidad justa " + fracText(precio.justa) + ", " + pct(precio.justa) + " a dos decimales."
+    ]);
+  }
+  function linea() {
+    var caja = document.getElementById("salida-linea");
+    var formato = document.getElementById("formato-linea").value;
+    var ids = ["precio-a", "precio-b", "precio-c"];
+    var legs = [];
+    for (var i = 0; i < ids.length; i++) {
+      var item = leerPrecio(document.getElementById(ids[i]).value, formato);
+      if (item.error) {
+        escribir(caja, [item.error]);
+        return;
+      }
+      if (!item.vacio) legs.push(item);
+    }
+    if (legs.length < 2) {
+      escribir(caja, ["Escribe al menos dos precios. En un mercado de dos resultados, deja vacío el tercero."]);
+      return;
+    }
+    var monto = leerMonto(document.getElementById("monto-linea").value, false);
+    if (monto.error) {
+      escribir(caja, [monto.error]);
+      return;
+    }
+    var justas = legs.map(function (leg) { return leg.justa; });
+    var suma = sumF(justas);
+    var exceso = frac(suma.n * 1 - suma.d, suma.d);
+    var lineas = legs.map(function (leg, idx) {
+      return "Precio " + (idx + 1) + ": " + leg.texto + ". Cuota " + cuotaText(leg.cuota) + ". Probabilidad justa " + fracText(leg.justa) + ", " + pct(leg.justa) + ".";
+    });
+    lineas.push("Suma " + fracText(suma) + ", " + pct(suma) + ".");
+    if (exceso.n > 0) {
+      lineas.push("Exceso sobre 100%: " + fracText(exceso) + ", " + pct(exceso) + ". Si estos precios cubren todo el partido y no pueden darse juntos, ese exceso es el margen.");
+    } else if (exceso.n === 0) {
+      lineas.push("La suma es 100%. El exceso es 0.");
+    } else {
+      lineas.push("La suma queda en " + pct(suma) + ", por debajo de 100%, así que no hay exceso.");
+    }
+    if (!monto.vacio) {
+      var stakes = justas.map(function (j) {
+        var parte = divF(j, suma);
+        return Math.round(monto.cents * parte.n / parte.d);
+      });
+      var acumulado = stakes.reduce(function (a, b) { return a + b; }, 0);
+      stakes[stakes.length - 1] += monto.cents - acumulado;
+      var pagos = stakes.map(function (stake, idx) { return pagoDe(stake, legs[idx].cuota); });
+      var iguales = pagos.every(function (p) { return p === pagos[0]; });
+      lineas.push("Monto repartido " + money(monto.cents) + ". Por lado: " + stakes.map(money).join(", ") + ".");
+      if (iguales) {
+        var queda = monto.cents - pagos[0];
+        lineas.push(queda >= 0 ? "Cada resultado paga " + money(pagos[0]) + " y no regresan " + money(queda) + "." : "Cada resultado paga " + money(pagos[0]) + ", " + money(-queda) + " más de lo que metiste: esta línea suma menos de 100%.");
+      } else {
+        lineas.push("El pago por lado, ya redondeado al centavo, queda en " + pagos.map(money).join(", ") + ".");
+      }
+    }
+    escribir(caja, lineas);
+  }
+  document.getElementById("una").addEventListener("submit", function (e) {
+    e.preventDefault();
+    una();
+  });
+  document.getElementById("linea").addEventListener("submit", function (e) {
+    e.preventDefault();
+    linea();
+  });
+  document.getElementById("ejemplo-una").addEventListener("click", function () {
+    document.getElementById("formato").value = "americano";
+    document.getElementById("precio").value = "-110";
+    document.getElementById("monto").value = "110";
+    una();
+  });
+  document.getElementById("ejemplo-dos").addEventListener("click", function () {
+    document.getElementById("formato-linea").value = "americano";
+    document.getElementById("precio-a").value = "-110";
+    document.getElementById("precio-b").value = "-110";
+    document.getElementById("precio-c").value = "";
+    document.getElementById("monto-linea").value = "220";
+    linea();
+  });
+  document.getElementById("ejemplo-tres").addEventListener("click", function () {
+    document.getElementById("formato-linea").value = "americano";
+    document.getElementById("precio-a").value = "-130";
+    document.getElementById("precio-b").value = "240";
+    document.getElementById("precio-c").value = "300";
+    document.getElementById("monto-linea").value = "1735";
+    linea();
+  });
+  una();
+  linea();
+})();
+</script>
+</body>
+</html>

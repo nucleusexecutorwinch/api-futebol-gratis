@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>O que é xG no futebol: gols esperados explicados</title>
+<meta name="description" content="O que é xG no futebol: a chance de 0 a 1 de um chute virar gol. Veja como distância, ângulo e cabeceio entram na conta e por que xG não é chute no alvo.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="O que é xG no futebol: gols esperados explicados">
+<meta property="og:description" content="O que é xG no futebol: a chance de 0 a 1 de um chute virar gol. Veja como distância, ângulo e cabeceio entram na conta e por que xG não é chute no alvo.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "O que é xG no futebol: gols esperados explicados",
+      "description": "O que é xG no futebol: a chance de 0 a 1 de um chute virar gol. Veja como distância, ângulo e cabeceio entram na conta e por que xG não é chute no alvo.",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-08",
+      "dateModified": "2026-12-08",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/",
+      "mainEntityOfPage": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/",
+      "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/o-que-e-xg-no-futebol/cover.webp",
+      "author": {"@type": "Organization", "name": "nucleusexecutorwinch"},
+      "publisher": {"@type": "Organization", "name": "nucleusexecutorwinch"},
+      "about": ["expected goals", "xG", "gols esperados"],
+      "citation": [
+        "https://theanalyst.com/articles/what-are-expected-goals-xg",
+        "https://www.hudl.com/blog/o-que-e-xg"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que significa xG no futebol?",
+          "acceptedAnswer": {"@type": "Answer", "text": "xG é a sigla de expected goals, gols esperados. É a probabilidade, de 0 a 1, de que uma finalização vire gol, calculada a partir de milhares de chutes parecidos do passado. Um chute de xG 0,25 entra, em média, uma vez a cada quatro tentativas iguais."}
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o xG no futebol?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Cada finalização recebe um valor conforme a distância até o gol, o ângulo de visão entre as traves, a parte do corpo usada e o tipo de jogada. Os modelos profissionais acrescentam a posição do goleiro e dos defensores. O xG de um time na partida é a soma dos valores de todas as suas finalizações."}
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre xG e chutes no alvo?",
+          "acceptedAnswer": {"@type": "Answer", "text": "O chute no alvo registra o que aconteceu depois da batida, se a bola ia para dentro do gol. O xG mede a qualidade da chance antes da batida, então um chute de 30 metros defendido conta como chute no alvo com xG perto de 0,02, e uma bola isolada da pequena área não conta no alvo, mas pode valer quase 0,5 de xG."}
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto vale o xG de um pênalti?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Os provedores usam um valor fixo, igual à taxa histórica de conversão. A Opta atribui 0,79 de xG ao pênalti. A Hudl StatsBomb informa que a maioria dos modelos usa 0,76 e que o seu passou a usar 0,78 depois da atualização de 2022."}
+        },
+        {
+          "@type": "Question",
+          "name": "Um time com xG 2,0 deveria ter feito dois gols?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Não necessariamente. O xG é uma média, e o placar de um jogo varia muito em torno dela. No exemplo desta página, um time com 10 chutes e xG 1,29 termina sem gol em 22% dos casos e com três ou mais gols em 11%. O xG fica mais útil quando somado ao longo de muitas partidas."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #c5d2c8; padding: 0.35rem 0.45rem; text-align: left; vertical-align: top; }
+th { background: #0f3d2e; color: #fff; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+p.meta { color: #3d5146; }
+code, pre { font-family: ui-monospace, monospace; }
+pre { background: #f4f1e8; padding: 1rem; overflow: auto; }
+.mapa { background: #f4f1e8; padding: 1rem; margin: 1rem 0; }
+.mapa canvas { display: block; width: 100%; max-width: 408px; height: auto; cursor: crosshair; border: 1px solid #0f3d2e; }
+.mapa label { display: inline-block; margin: 0.4rem 1rem 0.4rem 0; }
+.mapa input[type=number] { width: 5rem; }
+#xg-saida { font-weight: bold; }
+</style>
+</head>
+<body>
+<p class="meta"><a href="../">API de futebol grátis</a> · atualizado em 8 de dezembro de 2026</p>
+<h1>O que é xG no futebol: gols esperados explicados</h1>
+<p>O que é xG no futebol? É a probabilidade, de 0 a 1, de que uma finalização vire gol, calculada a partir de milhares de chutes parecidos do passado. Um chute com xG 0,25 entra, em média, uma vez a cada quatro tentativas iguais, e o xG de um time na partida é a soma dos valores de todos os seus chutes.</p>
+<img src="cover.webp" alt="O que é xG no futebol: bola dourada cercada por um círculo de cartões de dados" width="1200" height="675">
+<p>A sigla vem do inglês <em>expected goals</em>, e na transmissão brasileira aparece também como gols esperados. Os grandes provedores de dados calculam o xG com modelos próprios, e mais abaixo há um modelo didático em Python para você ver a conta por dentro.</p>
+
+<h2>O que significa xG no futebol</h2>
+<p>Pense em todos os chutes já registrados de um mesmo lugar do campo, do mesmo jeito, na mesma situação de jogo. Se 1 em cada 10 virou gol, o próximo chute igual vale 0,10 de xG. O número não diz se aquele chute vai entrar. Ele mede o tamanho da chance no momento da batida, antes de a bola sair do pé.</p>
+<p>Por isso o xG vive entre 0 e 1 quando se fala de um único chute. Somado, pode passar de 1 à vontade. Um time que finaliza 15 vezes pode terminar o jogo com xG 2,4, o que quer dizer que, com chances desse tamanho, um time médio faria em torno de dois gols e meio. O xG sofrido, chamado de xGA, é a mesma soma do lado do adversário.</p>
+<p>O pênalti tem tratamento à parte. Como a situação é sempre igual, os provedores usam um valor fixo, tirado da taxa histórica de conversão. A <a href="https://theanalyst.com/articles/what-are-expected-goals-xg">Opta dá 0,79 de xG ao pênalti</a>, e a Hudl StatsBomb informa que a maioria dos modelos usa 0,76 e que o seu passou a usar 0,78 na atualização de 2022. Quando um site mostra npxG, é o xG sem pênaltis, útil para comparar atacantes que batem e que não batem pênalti.</p>
+
+<h2>Como funciona o xG no futebol: distância, ângulo e tipo de chute</h2>
+<p>Todo modelo de xG é um modelo de probabilidade treinado com chutes antigos, cada um marcado como gol ou não gol. O algoritmo aprende quanto cada característica do lance pesa no resultado. Segundo a Hudl StatsBomb, até um modelo padrão olha para a distância, o ângulo, a parte do corpo e o passe ou a ação que veio antes do chute.</p>
+<p><strong>Distância.</strong> Quanto mais longe do gol, menor a chance, e um chute da entrada da área vale bem menos que um da marca do pênalti.</p>
+<p><strong>Ângulo.</strong> Não é o ângulo da bola em relação à linha de fundo, e sim o ângulo de visão do gol, formado pelas duas linhas que ligam a bola às traves. Da marca do pênalti, de frente, esse ângulo é de cerca de 37 graus. Do bico da pequena área, quase na linha de fundo, ele fecha, e o gol vira uma fresta mesmo com a bola a poucos metros.</p>
+<p><strong>Tipo de finalização.</strong> O modelo separa cabeceio, voleio, chute com um pé ou com o outro e o mano a mano com o goleiro. Também entram o tipo de jogada, como contra-ataque, falta direta ou escanteio, e o passe que deixou o atacante na cara do gol, seja cruzamento ou passe em profundidade.</p>
+<p>Os modelos comerciais vão bem além disso. Segundo a Opta, o seu modelo foi treinado com quase um milhão de chutes de 40 competições, de 2018/19 a 2021/22, e avalia mais de 20 variáveis, entre elas a posição do goleiro, a pressão dos defensores e quão livre está o caminho da bola até o gol, conforme a posição dos outros jogadores. O <a href="https://www.hudl.com/blog/o-que-e-xg">texto da Hudl StatsBomb sobre xG</a> cita também a altura da bola no momento do chute e dá um exemplo hipotético do peso do goleiro. Um chute que um modelo padrão avaliaria em 0,30 poderia valer 0,65 no modelo deles, se o goleiro estivesse fora de posição.</p>
+<p>É por isso que, ao procurar o xG futebol de um mesmo jogo em sites diferentes, você encontra números diferentes. Cada provedor tem o seu modelo e os seus dados, e o mais seguro é comparar números de uma fonte só.</p>
+
+<h2>Um modelo de xG didático, com o código</h2>
+<p>Para ver a mecânica por dentro, vale montar um modelo de brinquedo com as três variáveis acima. Ele usa uma regressão logística, em que uma soma de pesos vira probabilidade pela função logística:</p>
+<pre><code>z  = -1,0 - 0,11 × distância + 1,4 × ângulo - 0,9 × cabeceio
+xG = 1 / (1 + e^(-z))</code></pre>
+<p>A distância vai em metros até o centro do gol, o ângulo de visão vai em radianos e cabeceio vale 1 quando a finalização é de cabeça e 0 quando é com o pé. Os quatro pesos foram escolhidos à mão para o exemplo ficar fácil de ler, sem treino com dados de jogos. O modelo é didático. Ele mostra como cada variável empurra a probabilidade para cima ou para baixo, mas os valores que ele dá não são o xG de nenhum provedor.</p>
+<pre><code>import math
+
+GOL = 7.32  # distância entre as traves, em metros
+
+def angulo(x, y):
+    """Ângulo de visão do gol, em radianos.
+    x: distância até a linha de fundo; y: desvio lateral do centro do gol."""
+    a = math.atan2(GOL * x, x * x + y * y - (GOL / 2) ** 2)
+    return a if a &gt;= 0 else a + math.pi
+
+def xg(x, y, cabeceio=False):
+    d = math.hypot(x, y)
+    z = -1.0 - 0.11 * d + 1.4 * angulo(x, y) - (0.9 if cabeceio else 0.0)
+    return 1 / (1 + math.exp(-z))
+
+print(round(xg(11, 0), 3))        # marca do pênalti, de pé: 0.212
+print(round(xg(6, 0), 3))         # pequena área, de frente: 0.468
+print(round(xg(6, 0, True), 3))   # mesmo ponto, de cabeça: 0.264
+print(round(xg(30, 0), 3))        # 30 metros, de frente: 0.019</code></pre>
+<p>Da marca do pênalti, em jogada normal, a distância é 11 metros e o ângulo é 0,6435 radiano (36,8 graus). A conta fica z = -1,0 - 1,21 + 0,90 = -1,31 e xG = 1 / (1 + e^1,31) = 0,21. No pênalti, do mesmo lugar, os modelos profissionais usam de 0,76 a 0,79. A diferença vem de ser uma situação à parte, com bola parada e sem marcação, enquanto o modelo didático foi pensado para chutes com a bola rolando.</p>
+<p>A tabela abaixo aplica o modelo didático a chutes com o pé, em distâncias da linha de fundo (linhas) e desvios para o lado a partir do centro do gol (colunas):</p>
+<div class="scroll">
+<table>
+<thead>
+<tr><th>Distância da linha de fundo</th><th class="num">Centro</th><th class="num">5 m ao lado</th><th class="num">10 m ao lado</th><th class="num">15 m ao lado</th></tr>
+</thead>
+<tbody>
+<tr><td>3 m</td><td class="num">0,76</td><td class="num">0,38</td><td class="num">0,14</td><td class="num">0,07</td></tr>
+<tr><td>6 m</td><td class="num">0,47</td><td class="num">0,31</td><td class="num">0,14</td><td class="num">0,07</td></tr>
+<tr><td>11 m</td><td class="num">0,21</td><td class="num">0,17</td><td class="num">0,11</td><td class="num">0,06</td></tr>
+<tr><td>16,5 m</td><td class="num">0,10</td><td class="num">0,09</td><td class="num">0,06</td><td class="num">0,04</td></tr>
+<tr><td>20 m</td><td class="num">0,06</td><td class="num">0,06</td><td class="num">0,05</td><td class="num">0,03</td></tr>
+<tr><td>25 m</td><td class="num">0,03</td><td class="num">0,03</td><td class="num">0,03</td><td class="num">0,02</td></tr>
+<tr><td>30 m</td><td class="num">0,02</td><td class="num">0,02</td><td class="num">0,02</td><td class="num">0,01</td></tr>
+</tbody>
+</table>
+</div>
+<p>Duas coisas saltam da tabela. Perto do gol, o valor despenca quando a bola se afasta do centro, porque o ângulo fecha rápido. Longe do gol, o desvio lateral quase não importa, já que de 25 ou 30 metros o gol parece estreito de qualquer lugar. Treinar os pesos com chutes reais, em vez de escolhê-los à mão, é o passo seguinte, e as bases abertas de eventos com coordenadas de cada finalização servem para isso.</p>
+
+<h2>Mapa de xG: clique em um ponto do campo</h2>
+<p>O mapa mostra o mesmo modelo didático na metade de um campo de 105 × 68 metros, com o gol no alto. Quanto mais amarela a área, maior o xG. Clique em qualquer ponto ou digite as coordenadas.</p>
+<div class="mapa">
+<canvas id="xg-campo" width="408" height="315" aria-label="Mapa de xG do modelo didático em meio campo"></canvas>
+<label>Distância da linha de fundo (m) <input type="number" id="xg-x" value="11" min="0" max="52.5" step="0.5"></label>
+<label>Desvio do centro do gol (m) <input type="number" id="xg-y" value="0" min="-34" max="34" step="0.5"></label>
+<label><input type="checkbox" id="xg-cab"> Cabeceio</label>
+<p>xG do modelo didático: <span id="xg-saida">0,21</span></p>
+</div>
+<script>
+(function () {
+  var GOL = 7.32;
+  function angulo(x, y) {
+    var a = Math.atan2(GOL * x, x * x + y * y - (GOL / 2) * (GOL / 2));
+    return a >= 0 ? a : a + Math.PI;
+  }
+  function xg(x, y, cab) {
+    var d = Math.sqrt(x * x + y * y);
+    var z = -1.0 - 0.11 * d + 1.4 * angulo(x, y) - (cab ? 0.9 : 0);
+    return 1 / (1 + Math.exp(-z));
+  }
+  var cv = document.getElementById('xg-campo');
+  if (!cv || !cv.getContext) return;
+  var ctx = cv.getContext('2d');
+  var S = 6, W = 68, H = 52.5;
+  var ix = document.getElementById('xg-x'), iy = document.getElementById('xg-y');
+  var ic = document.getElementById('xg-cab'), out = document.getElementById('xg-saida');
+  function cor(p) {
+    var t = Math.min(1, Math.sqrt(p / 0.8));
+    var r = Math.round(15 + t * (255 - 15)), g = Math.round(61 + t * (212 - 61)), b = Math.round(46 + t * (0 - 46));
+    return 'rgb(' + r + ',' + g + ',' + b + ')';
+  }
+  function px(yLado) { return (W / 2 + yLado) * S; }
+  function desenhar() {
+    var cab = ic.checked;
+    for (var j = 0; j < H; j += 0.5) {
+      for (var i = 0; i < W; i += 0.5) {
+        ctx.fillStyle = cor(xg(j + 0.25, i + 0.25 - W / 2, cab));
+        ctx.fillRect(i * S, j * S, 0.5 * S + 0.5, 0.5 * S + 0.5);
+      }
+    }
+    ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 1.5;
+    ctx.strokeRect(px(-20.16), 0, 40.32 * S, 16.5 * S);
+    ctx.strokeRect(px(-9.16), 0, 18.32 * S, 5.5 * S);
+    ctx.beginPath(); ctx.arc(px(0), 11 * S, 2.5, 0, 2 * Math.PI); ctx.fillStyle = '#ffffff'; ctx.fill();
+    ctx.lineWidth = 5; ctx.beginPath(); ctx.moveTo(px(-3.66), 1); ctx.lineTo(px(3.66), 1); ctx.stroke();
+    var x = parseFloat(ix.value), y = parseFloat(iy.value);
+    if (!isNaN(x) && !isNaN(y)) {
+      ctx.beginPath(); ctx.arc(px(y), x * S, 6, 0, 2 * Math.PI);
+      ctx.lineWidth = 2; ctx.strokeStyle = '#ffffff'; ctx.stroke();
+    }
+  }
+  function atualizar() {
+    var x = parseFloat(ix.value), y = parseFloat(iy.value);
+    if (isNaN(x) || isNaN(y) || x < 0 || x > H || Math.abs(y) > W / 2) { out.textContent = 'coordenadas fora do meio campo'; desenhar(); return; }
+    out.textContent = xg(x, y, ic.checked).toFixed(2).replace('.', ',') + ' (distância ' + Math.sqrt(x * x + y * y).toFixed(1).replace('.', ',') +
+      ' m, ângulo ' + (angulo(x, y) * 180 / Math.PI).toFixed(1).replace('.', ',') + '°)';
+    desenhar();
+  }
+  cv.addEventListener('click', function (e) {
+    var r = cv.getBoundingClientRect();
+    var mx = (e.clientX - r.left) * cv.width / r.width, my = (e.clientY - r.top) * cv.height / r.height;
+    ix.value = (Math.round(my / S * 2) / 2).toString();
+    iy.value = (Math.round((mx / S - W / 2) * 2) / 2).toString();
+    atualizar();
+  });
+  ix.addEventListener('input', atualizar); iy.addEventListener('input', atualizar); ic.addEventListener('change', atualizar);
+  atualizar();
+})();
+</script>
+<p>Marque a opção de cabeceio e o mapa inteiro escurece. Na pequena área, de frente para o gol, o valor cai de 0,47 para 0,26, porque o peso de -0,9 desconta a mesma quantidade de z em qualquer ponto do campo.</p>
+
+<h2>Um jogo inventado: 10 chutes e xG 1,29</h2>
+<p>Imagine um time que finalizou 10 vezes numa partida. A lista abaixo é inventada para o exemplo, e cada valor sai do mesmo modelo.</p>
+<div class="scroll">
+<table>
+<thead>
+<tr><th>Chute</th><th class="num">Linha de fundo</th><th class="num">Ao lado</th><th class="num">xG</th></tr>
+</thead>
+<tbody>
+<tr><td>Pé, na pequena área</td><td class="num">6 m</td><td class="num">1 m</td><td class="num">0,46</td></tr>
+<tr><td>Cabeça, após cruzamento</td><td class="num">5 m</td><td class="num">3 m</td><td class="num">0,26</td></tr>
+<tr><td>Cabeça, perto da marca do pênalti</td><td class="num">9 m</td><td class="num">4 m</td><td class="num">0,11</td></tr>
+<tr><td>Pé, dentro da área</td><td class="num">14 m</td><td class="num">6 m</td><td class="num">0,11</td></tr>
+<tr><td>Pé, dentro da área</td><td class="num">12 m</td><td class="num">9 m</td><td class="num">0,11</td></tr>
+<tr><td>Pé, na entrada da área</td><td class="num">18 m</td><td class="num">2 m</td><td class="num">0,08</td></tr>
+<tr><td>Pé, perto da linha da área</td><td class="num">17 m</td><td class="num">11 m</td><td class="num">0,06</td></tr>
+<tr><td>Pé, de fora da área</td><td class="num">22 m</td><td class="num">8 m</td><td class="num">0,04</td></tr>
+<tr><td>Pé, de longe</td><td class="num">25 m</td><td class="num">0 m</td><td class="num">0,03</td></tr>
+<tr><td>Pé, de muito longe</td><td class="num">28 m</td><td class="num">5 m</td><td class="num">0,02</td></tr>
+</tbody>
+</table>
+</div>
+<p>A soma dá 1,29. Os valores da tabela estão arredondados, e a soma sem arredondar é 1,288. Isso não quer dizer que o time "merecia" fazer um gol e pouco. Se você tratar cada chute como um sorteio independente com a sua probabilidade, dá para calcular a chance de cada placar para esse time:</p>
+<div class="scroll">
+<table>
+<thead>
+<tr><th>Gols do time</th><th class="num">Probabilidade</th></tr>
+</thead>
+<tbody>
+<tr><td>0</td><td class="num">22,1%</td></tr>
+<tr><td>1</td><td class="num">40,3%</td></tr>
+<tr><td>2</td><td class="num">26,7%</td></tr>
+<tr><td>3 ou mais</td><td class="num">11,0%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Em mais de um quinto das vezes, chances desse tamanho terminam sem gol, e em uma de cada nove o time faz três ou mais. É por isso que um jogo isolado diz pouco, e o xG ganha valor quando se soma ao longo de uma temporada. Sortear gols a partir de uma média, jogo a jogo, é também o que faz o <a href="../simulador-brasileirao/">simulador do Brasileirão com modelo de Poisson</a>, que roda as 38 rodadas e conta as chances de título e de queda.</p>
+<pre><code># continua o código anterior, com as funções angulo() e xg()
+chutes = [xg(6, 1), xg(5, 3, True), xg(9, 4, True), xg(14, 6), xg(12, 9),
+          xg(18, 2), xg(17, 11), xg(22, 8), xg(25, 0), xg(28, 5)]
+dist = [1.0]                        # dist[k] = chance de exatamente k gols
+for p in chutes:
+    nova = [0.0] * (len(dist) + 1)
+    for k, v in enumerate(dist):
+        nova[k] += v * (1 - p)      # chute não entra
+        nova[k + 1] += v * p        # chute entra
+    dist = nova
+print(round(sum(chutes), 3))                       # 1.288
+print([round(v, 3) for v in dist[:3]])             # [0.221, 0.403, 0.267]
+print(round(sum(dist[3:]), 3))                     # 0.11</code></pre>
+
+<h2>xG e chutes no alvo não medem a mesma coisa</h2>
+<p>Chute no alvo é algo que se registra depois da batida, quando a bola vai na direção do gol e é defendida ou entra. O xG olha para antes da batida e pergunta quão boa era a chance, sem saber onde a bola foi parar. Por isso os dois números podem apontar para lados opostos.</p>
+<p>Um chute de 30 metros, de frente, que o goleiro encaixa, conta como chute no alvo e vale cerca de 0,02 no modelo didático. Uma bola isolada por cima de dentro da pequena área não entra na conta de chutes no alvo, mas vale perto de 0,47. Um time que chuta muito de longe pode somar vários chutes no gol e pouco xG, e um time que chega na cara do goleiro e erra pode ter poucos chutes no alvo e xG alto.</p>
+<p>Nas nove ligas europeias de 2025/26 reunidas nas nossas <a href="../estatisticas-futebol/">estatísticas de futebol com média de gols e finalizações</a>, foram 81.899 finalizações, 27.909 delas no alvo, e 8.887 gols em 3.222 jogos. Dá cerca de 25,4 chutes por jogo e 10,9 gols a cada 100 finalizações. A taxa real dos chutes é um pouco menor, porque o total de gols inclui gols contra, que não saem de finalização do time que marcou. Essa média de 0,11 por chute esconde a distância entre um chute de 0,02 e um de 0,47, e o xG existe justamente para separar uma coisa da outra.</p>
+<p>Há ainda uma métrica que junta as duas ideias. O xG pós-chute, também chamado de xGOT ou post-shot xG, é calculado depois da batida e leva em conta para onde a bola foi dentro do gol. Ele vale 0 para chute para fora e é usado principalmente para avaliar goleiros. Um goleiro que sofre menos gols do que o xG pós-chute dos chutes que enfrentou está, em geral, defendendo acima do esperado. Se você lê relatórios em inglês, os nomes shots, shots on target e expected goals aparecem traduzidos na página de termos de estatística de futebol em inglês.</p>
+
+<h2>O que o xG não vê</h2>
+<p>O modelo trata todo chute como se fosse de um jogador médio. Um centroavante que finaliza muito bem pode marcar acima do seu xG, e o contrário também acontece, mas separar talento de sorte exige uma amostra grande de chutes. Em poucos jogos, a diferença entre gols e xG costuma ser mais acaso que qualidade.</p>
+<p>O xG também só conta o que virou finalização. Um contra-ataque de três contra um que termina com passe errado na última hora vale zero, por mais perigoso que tenha sido. E cada provedor usa variáveis e dados próprios, então o xG de um site não se compara com o de outro, nem com o de um modelo caseiro como o desta página.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>O que significa xG no futebol?</h3>
+<p>xG é a sigla de expected goals, gols esperados. É a probabilidade, de 0 a 1, de que uma finalização vire gol, calculada a partir de milhares de chutes parecidos do passado. Um chute de xG 0,25 entra, em média, uma vez a cada quatro tentativas iguais.</p>
+<h3>Como funciona o xG no futebol?</h3>
+<p>Cada finalização recebe um valor conforme a distância até o gol, o ângulo de visão entre as traves, a parte do corpo usada e o tipo de jogada. Os modelos profissionais acrescentam a posição do goleiro e dos defensores. O xG de um time na partida é a soma dos valores de todas as suas finalizações.</p>
+<h3>Qual a diferença entre xG e chutes no alvo?</h3>
+<p>O chute no alvo registra o que aconteceu depois da batida, se a bola ia para dentro do gol. O xG mede a qualidade da chance antes da batida, então um chute de 30 metros defendido conta como chute no alvo com xG perto de 0,02, e uma bola isolada da pequena área não conta no alvo, mas pode valer quase 0,5 de xG.</p>
+<h3>Quanto vale o xG de um pênalti?</h3>
+<p>Os provedores usam um valor fixo, igual à taxa histórica de conversão. A Opta atribui 0,79 de xG ao pênalti. A Hudl StatsBomb informa que a maioria dos modelos usa 0,76 e que o seu passou a usar 0,78 depois da atualização de 2022.</p>
+<h3>Um time com xG 2,0 deveria ter feito dois gols?</h3>
+<p>Não necessariamente. O xG é uma média, e o placar de um jogo varia muito em torno dela. No exemplo desta página, um time com 10 chutes e xG 1,29 termina sem gol em 22% dos casos e com três ou mais gols em 11%. O xG fica mais útil quando somado ao longo de muitas partidas.</p>
+
+</body>
+</html>

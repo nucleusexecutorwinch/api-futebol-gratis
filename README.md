@@ -135,10 +135,12 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 ## Estatísticas futebol
 
 - [Estatísticas futebol: médias de gols, escanteios e cartões](docs/estatisticas-futebol/index.html): Série A 2026 com 2,66 gols por jogo na CBF, e médias de escanteios e cartões em nove ligas de 2025/26.
+- [O que é xG no futebol: gols esperados explicados](docs/o-que-e-xg-no-futebol/index.html): a chance de cada chute virar gol, com modelo didático em Python, mapa de xG e a diferença para chutes no alvo.
 
 ## Escanteios
 
 - [Escanteios: regra e estatísticas](docs/escanteios/index.html): Lei 17 da IFAB e a média de 9,76 escanteios por jogo em nove ligas da temporada 2025/26.
+- [Média de escanteios por jogo: 9 ligas em 2025/26](docs/media-de-escanteios-por-jogo/index.html): média, mediana e distribuição dos totais por liga, com JSON e CSV por time.
 
 ## Simulador do Brasileirão
 
@@ -157,6 +159,11 @@ python3 simular.py 10000 20261208 1 0.68
 ## Handicap asiático
 
 - [Handicap asiático 1: o que significa +1 e -1](docs/handicap-asiatico-1/index.html): a linha com devolução quando a diferença é de um gol, tabela de resultados e calculadora.
+- [Handicap asiático 0.5: o que significa +0.5 e -0.5](docs/handicap-asiatico-0-5/index.html): a linha de meio gol e a dupla chance, empates do Brasileirão e calculadora.
+- [Tabela handicap asiático: todas as linhas e resultados](docs/tabela-handicap-asiatico/index.html): grade de 29 linhas de −3,5 a +3,5 por diferença de gols, com filtro e versão para imprimir.
+- [Handicap asiático 1.5](docs/handicap-asiatico-1-5/index.html): +1,5 e −1,5, vitórias por dois gols no Brasileirão e na Europa, calculadora em reais.
+- [Over under: o que é e como ler a linha de gols](docs/over-under/index.html): linhas de gols, Série A 2022-2026 e calculadora.
+- [Ambos marcam: o que significa e frequência por liga](docs/ambos-marcam/index.html): placar por placar e a porcentagem de jogos com os dois times marcando na Série A 2022-2026 e em nove ligas europeias.
 - [Handicap asiático: o que é e como funciona](docs/handicap-asiatico/index.html): linhas inteiras, de meio gol e de quarto, tabela de −2 a +2 e calculadora de pagamento em reais.
 
 ## Em espanhol
@@ -164,3 +171,4 @@ python3 simular.py 10000 20261208 1 0.68
 - [Goleadores del Mundial](docs/es/goleadores-del-mundial/index.html): tabela histórica de artilheiros da Copa do Mundo em CSV, de 1930 ao jogo de 19.07.2026.
 - [Hándicap asiático](docs/es/handicap-asiatico/index.html): o que é o handicap asiático, tabela de linhas de −2 a +2 e calculadora de pagamento, em espanhol.
 - [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
+- [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
