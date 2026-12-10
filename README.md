@@ -140,6 +140,9 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 ## Escanteios
 
 - [Escanteios: regra e estatísticas](docs/escanteios/index.html): Lei 17 da IFAB e a média de 9,76 escanteios por jogo em nove ligas da temporada 2025/26.
+- [Escanteios em inglês: corner, short corner e mais termos](docs/escanteios-em-ingles/index.html): termos da regra da IFAB e as colunas HC e AC das planilhas.
+- [Mais de 8.5 escanteios: o que significa](docs/mais-de-8-5-escanteios/index.html): 9 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de margem.
+- [Menos de 9.5 escanteios: o que significa](docs/menos-de-9-5-escanteios/index.html): 9 ou menos contra 10 ou mais, frequência da linha 9,5 em nove ligas de 2025/26 e calculadora com gráfico.
 - [Média de escanteios por jogo: 9 ligas em 2025/26](docs/media-de-escanteios-por-jogo/index.html): média, mediana e distribuição dos totais por liga, com JSON e CSV por time.
 
 ## Simulador do Brasileirão
@@ -158,11 +161,15 @@ python3 simular.py 10000 20261208 1 0.68
 
 ## Handicap asiático
 
+- [Handicap asiático 0.75](docs/handicap-asiatico-0-75/index.html): a linha 0,5 + 1, quanto paga a vitória por um gol, frequência no Brasileirão e calculadora em reais.
 - [Handicap asiático 1: o que significa +1 e -1](docs/handicap-asiatico-1/index.html): a linha com devolução quando a diferença é de um gol, tabela de resultados e calculadora.
+- [Handicap asiático 0.25: o que significa e exemplos](docs/handicap-asiatico-0-25/index.html): a linha 0 + 0,5, meia devolução no empate e calculadora em reais.
 - [Handicap asiático 0.5: o que significa +0.5 e -0.5](docs/handicap-asiatico-0-5/index.html): a linha de meio gol e a dupla chance, empates do Brasileirão e calculadora.
 - [Tabela handicap asiático: todas as linhas e resultados](docs/tabela-handicap-asiatico/index.html): grade de 29 linhas de −3,5 a +3,5 por diferença de gols, com filtro e versão para imprimir.
 - [Handicap asiático 1.5](docs/handicap-asiatico-1-5/index.html): +1,5 e −1,5, vitórias por dois gols no Brasileirão e na Europa, calculadora em reais.
+- [Handicap 2.5](docs/handicap-asiatico-2-5/index.html): −2,5 e +2,5, vitórias por três gols no Brasileirão e na Europa, odd justa e calculadora em reais.
 - [Over under: o que é e como ler a linha de gols](docs/over-under/index.html): linhas de gols, Série A 2022-2026 e calculadora.
+- [Handicap asiático gols: total asiático explicado](docs/handicap-asiatico-gols/index.html): todas as linhas de 1,5 a 4,5, odd mínima pela Série A 2022 a 2026 e calculadora em reais.
 - [Ambos marcam: o que significa e frequência por liga](docs/ambos-marcam/index.html): placar por placar e a porcentagem de jogos com os dois times marcando na Série A 2022-2026 e em nove ligas europeias.
 - [Handicap asiático: o que é e como funciona](docs/handicap-asiatico/index.html): linhas inteiras, de meio gol e de quarto, tabela de −2 a +2 e calculadora de pagamento em reais.
 
@@ -172,3 +179,4 @@ python3 simular.py 10000 20261208 1 0.68
 - [Hándicap asiático](docs/es/handicap-asiatico/index.html): o que é o handicap asiático, tabela de linhas de −2 a +2 e calculadora de pagamento, em espanhol.
 - [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
 - [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
+- [Corners futbol](docs/es/corners-futbol/index.html): regra do escanteio e médias de nove ligas de 2025/26, em espanhol.

@@ -242,9 +242,9 @@ pre { background: #f4f1e8; padding: 0.8rem; overflow-x: auto; font-size: 0.85rem
 
 <h2>O que a tabela mostra</h2>
 <p>Das 261 casas da tabela, 240 são ganho ou perda inteiros. Sobram 7 devoluções, 7 meios ganhos e 7 meias perdas, e cada linha tem no máximo uma dessas casas. O resultado parcial fica sempre na fronteira entre o placar que ganha e o que perde.</p>
-<p>As linhas de meio gol (0,5, 1,5, 2,5 e 3,5) não têm casa do meio. No −2,5, o seu time precisa vencer por três, e a vitória por dois já perde. O raciocínio completo dessa linha está na página do handicap 2,5.</p>
+<p>As linhas de meio gol (0,5, 1,5, 2,5 e 3,5) não têm casa do meio. No −2,5, o seu time precisa vencer por três, e a vitória por dois já perde. O raciocínio completo dessa linha está na página do <a href="../handicap-asiatico-2-5/">handicap 2,5</a>.</p>
 <p>As linhas inteiras (0, 1, 2 e 3) devolvem o valor quando a diferença de gols é igual à linha com o sinal trocado. O −3 devolve na vitória por exatamente três gols, e o +3 devolve na derrota por três. Os placares do +1 e do −1 estão explicados um a um no <a href="../handicap-asiatico-1/">handicap asiático 1</a>.</p>
-<p>Nas linhas de quarto o resultado parcial cai numa só coluna. O −2,25 dá meia perda na vitória por dois gols, e o −2,75 dá meio ganho na vitória por três. Com o sinal de mais é o contrário: o +2,25 dá meio ganho na derrota por dois, e o +2,75 dá meia perda na derrota por três. O pagamento desse meio ganho, passo a passo, está no handicap asiático 0,75.</p>
+<p>Nas linhas de quarto o resultado parcial cai numa só coluna. O −2,25 dá meia perda na vitória por dois gols, e o −2,75 dá meio ganho na vitória por três. Com o sinal de mais é o contrário: o +2,25 dá meio ganho na derrota por dois, e o +2,75 dá meia perda na derrota por três. O pagamento desse meio ganho, passo a passo, está no <a href="../handicap-asiatico-0-75/">handicap asiático 0,75</a>.</p>
 <p>De uma linha para a seguinte a fronteira anda um quarto de gol, e a cada gol inteiro ela pula uma coluna. É esse degrau que aparece na grade.</p>
 
 <h2>Quartos de gol escritos com duas linhas</h2>
@@ -285,7 +285,7 @@ def resultado(q, d):
 for q in range(-14, 15):   # de −3,5 a +3,5
     print(q / 4, [resultado(q, d) for d in (4, 3, 2, 1, 0, -1, -2, -3, -4)])</code></pre>
 <p>Antes de virar tabela, o script passou por três testes. As colunas das pontas foram comparadas com diferenças de até 14 gols e não mudaram. Cada casa foi conferida contra o lado oposto, com linha e diferença de sinal trocado. E as 119 casas da faixa de −2 a +2 batem com a tabela do guia de handicap asiático. O filtro desta página usa a mesma regra escrita em JavaScript, e as 261 casas conferem com as do Python. A liquidação em duas metades com a mesma odd segue o verbete <a href="https://en.wikipedia.org/wiki/Asian_handicap">Asian handicap da Wikipédia</a>.</p>
-<p>A tabela diz o que acontece com a aposta, não se o preço é bom. A odd de cada lado já traz a margem de quem a publica, e nenhuma linha da grade tira essa margem. Por isso, na média, apostar em qualquer uma delas custa dinheiro. Se a dúvida for o total de gols da partida e não a vantagem de um time, a lógica de quartos é a mesma, mas a tabela é outra, e está no handicap asiático de gols.</p>
+<p>A tabela diz o que acontece com a aposta, não se o preço é bom. A odd de cada lado já traz a margem de quem a publica, e nenhuma linha da grade tira essa margem. Por isso, na média, apostar em qualquer uma delas custa dinheiro. Se a dúvida for o total de gols da partida e não a vantagem de um time, a lógica de quartos é a mesma, mas a tabela é outra, e está no <a href="../handicap-asiatico-gols/">handicap asiático de gols</a>.</p>
 
 <h2>Perguntas frequentes</h2>
 <h3>Onde ver a tabela de handicap asiático completa?</h3>
