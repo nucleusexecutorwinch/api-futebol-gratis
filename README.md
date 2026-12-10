@@ -149,6 +149,7 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 - [Menos de 9.5 escanteios: o que significa](docs/menos-de-9-5-escanteios/index.html): 9 ou menos contra 10 ou mais, frequência da linha 9,5 em nove ligas de 2025/26 e calculadora com gráfico.
 - [Mais de 10.5 escanteios: o que significa](docs/mais-de-10-5-escanteios/index.html): 11 ou mais escanteios, frequência da linha 10,5 em nove ligas de 2025/26 e calculadora das linhas 10 a 11.
 - [Média de escanteios por jogo: 9 ligas em 2025/26](docs/media-de-escanteios-por-jogo/index.html): média, mediana e distribuição dos totais por liga, com JSON e CSV por time.
+- [Estatísticas de escanteios: tabela por liga e time 2026/27](docs/estatisticas-de-escanteios/index.html): escanteios a favor e contra de 174 times em nove ligas.
 
 ## Simulador do Brasileirão
 
@@ -168,6 +169,7 @@ python3 simular.py 10000 20261208 1 0.68
 
 - [Handicap asiático 0.75](docs/handicap-asiatico-0-75/index.html): a linha 0,5 + 1, quanto paga a vitória por um gol, frequência no Brasileirão e calculadora em reais.
 - [Handicap asiático 1: o que significa +1 e -1](docs/handicap-asiatico-1/index.html): a linha com devolução quando a diferença é de um gol, tabela de resultados e calculadora.
+- [Handicap asiático 1.25: o que significa](docs/handicap-asiatico-1-25/index.html): a linha dividida entre 1 e 1,5, pagamento por placar e calculadora.
 - [Handicap asiático 0.25: o que significa e exemplos](docs/handicap-asiatico-0-25/index.html): a linha 0 + 0,5, meia devolução no empate e calculadora em reais.
 - [Handicap asiático 0.5: o que significa +0.5 e -0.5](docs/handicap-asiatico-0-5/index.html): a linha de meio gol e a dupla chance, empates do Brasileirão e calculadora.
 - [Tabela handicap asiático: todas as linhas e resultados](docs/tabela-handicap-asiatico/index.html): grade de 29 linhas de −3,5 a +3,5 por diferença de gols, com filtro e versão para imprimir.
