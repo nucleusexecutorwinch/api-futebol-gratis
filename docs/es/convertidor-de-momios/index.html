@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Convertidor de momios: americano, decimal y fraccional</title>
+<meta name="description" content="Convertidor de momios: escribe un momio americano, una cuota decimal, una fraccionaria o una probabilidad y ve los otros formatos, con fórmulas y tabla.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/convertidor-de-momios/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Convertidor de momios: americano, decimal y fraccional">
+<meta property="og:description" content="Convertidor de momios: escribe un momio americano, una cuota decimal, una fraccionaria o una probabilidad y ve los otros formatos, con fórmulas y tabla.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/convertidor-de-momios/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/convertidor-de-momios/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Convertidor de momios: americano, decimal y fraccional">
+<meta name="twitter:description" content="Convertidor de momios: escribe un momio americano, una cuota decimal, una fraccionaria o una probabilidad y ve los otros formatos, con fórmulas y tabla.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/convertidor-de-momios/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Convertidor de momios",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "es-MX",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/convertidor-de-momios/",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "MXN"
+      },
+      "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/convertidor-de-momios/cover.webp",
+      "description": "Convierte un precio entre momio americano, cuota decimal, cuota fraccionaria y probabilidad implícita, con fracciones exactas para no acumular redondeos."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es un conversor de momios?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Es una herramienta que pasa un mismo precio entre momio americano, cuota decimal, cuota fraccionaria y probabilidad implícita. Escribes el número en el formato que tienes y ves los otros tres. El precio no cambia, así que +150, 2.50, 3/2 y 40% pagan lo mismo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo convertir momios americanos a decimales?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Con un momio positivo +A, la cuota decimal es 1 + A/100, así que +150 es 2.50. Con un momio negativo -A, es 1 + 100/A, así que -200 es 1.50 y -110 es 1.909, que a dos decimales queda en 1.91."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo paso una cuota fraccionaria a momio americano?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "La fracción ya es la ganancia por cada peso apostado. Si vale 1 o más, multiplícala por 100 y ponle signo más, así que 5/2 es +250. Si vale menos de 1, divide 100 entre ella y ponle signo menos, así que 10/11 es -110."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Un conversor de cuotas de apuestas cambia lo que cobro?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. El pago depende del precio, no del formato en que lo leas. Lo único que puede moverlo un poco es el redondeo. Con 1,000 pesos, -110 paga 1,909.09 y una cuota de 1.91 pagaría 1,910."
+          }
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+td.num, th.num { text-align: right; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+pre { background: #f4f1e8; padding: 0.8rem 1rem; overflow: auto; }
+code { font-family: ui-monospace, monospace; }
+form.conv { background: #f7f4ec; padding: 0.8rem 1rem; margin: 1rem 0; }
+.campos { display: grid; grid-template-columns: repeat(auto-fit, minmax(9.5rem, 1fr)); gap: 0.6rem 1rem; }
+form.conv label { display: block; font-weight: bold; }
+form.conv label span { display: block; font-weight: normal; font-size: 0.9rem; color: #3d5146; }
+form.conv input { margin-top: 0.25rem; padding: 0.4rem; width: 100%; box-sizing: border-box; font-size: 1.05rem; }
+form.conv input.fuente { outline: 2px solid #0F3D2E; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.7rem; }
+.salida { background: #fff; border: 1px solid #ddd; padding: 0.2rem 0.8rem; margin-top: 0.8rem; }
+.salida p { margin: 0.55rem 0; }
+</style>
+</head>
+<body>
+<p class="meta"><a href="../">Páginas en español</a> · actualizado el 8 de diciembre de 2026</p>
+<h1>Convertidor de momios</h1>
+<p>Este convertidor de momios pasa un mismo precio entre los cuatro formatos que vas a ver en una línea de apuestas: momio americano (+150, -110), cuota decimal (2.50, 1.91), cuota fraccionaria (3/2, 10/11) y probabilidad implícita en por ciento. Escribe el número en el campo que tengas y los otros tres se llenan solos.</p>
+<p>Cambiar de formato no cambia lo que cobras. +150, 2.50, 3/2 y 40% son la misma apuesta escrita de cuatro maneras.</p>
+<img src="cover.webp" alt="Convertidor de momios: un balón en el centro de un patio con arcos iluminados de noche" width="1200" height="675">
+
+<h2>Conversor de momios en línea</h2>
+<form class="conv" id="conv" autocomplete="off">
+<div class="campos">
+<label for="americano">Americano <span>+150, -110</span>
+<input id="americano" type="text" inputmode="text" value="-110"></label>
+<label for="decimal">Decimal <span>2.50, 1.91</span>
+<input id="decimal" type="text" inputmode="decimal" value=""></label>
+<label for="fraccion">Fraccionario <span>3/2, 10/11</span>
+<input id="fraccion" type="text" inputmode="text" value=""></label>
+<label for="probabilidad">Probabilidad % <span>40, 52.38</span>
+<input id="probabilidad" type="text" inputmode="decimal" value=""></label>
+</div>
+<div class="acciones">
+<button type="submit">Convertir</button>
+<button type="button" data-campo="americano" data-valor="-110">-110</button>
+<button type="button" data-campo="americano" data-valor="+150">+150</button>
+<button type="button" data-campo="decimal" data-valor="1.91">1.91</button>
+<button type="button" data-campo="fraccion" data-valor="6/4">6/4</button>
+<button type="button" data-campo="probabilidad" data-valor="25">25%</button>
+</div>
+<div id="salida" class="salida" aria-live="polite"></div>
+</form>
+<noscript><p>Sin JavaScript, el ejemplo queda así: -110 es 1.91 en decimal (exacto, 21/11), 10/11 en fraccionario y 52.38% de probabilidad implícita.</p></noscript>
+<p>El campo que editas queda marcado y es el que manda; los otros tres se calculan a partir de él. Puedes escribir el momio con o sin el signo más, la cuota decimal con punto o con coma, y la fracción con diagonal o con guion (6-4 se lee como 6/4).</p>
+<p>Debajo de los campos aparece la cuota exacta como fracción y lo que cobras por cada 100 pesos. Si el momio no sale entero, el convertidor te avisa que el número que escribiste pudo venir redondeado.</p>
+
+<h2>Cómo convertir cuotas de apuestas de un formato a otro</h2>
+<p>Para convertir cuotas de apuestas conviene pasar primero todo a decimal. La cuota decimal es lo que te regresa cada peso apostado si ganas, con ese peso incluido, así que el pago es una sola multiplicación. Desde ahí cualquier otro formato sale con una resta o una división.</p>
+<div class="scroll">
+<table>
+<caption>Fórmulas de conversión, con A como el número del momio sin signo</caption>
+<thead>
+<tr><th>De</th><th>A decimal</th><th>Desde decimal D</th></tr>
+</thead>
+<tbody>
+<tr><td>Momio positivo +A</td><td>1 + A/100</td><td>+100 × (D - 1), si D es 2 o más</td></tr>
+<tr><td>Momio negativo -A</td><td>1 + 100/A</td><td>-100 / (D - 1), si D es menor que 2</td></tr>
+<tr><td>Fraccionario a/b</td><td>1 + a/b</td><td>D - 1, escrito como fracción</td></tr>
+<tr><td>Probabilidad p%</td><td>100 / p</td><td>100 / D</td></tr>
+</tbody>
+</table>
+</div>
+<h3>De momio americano a decimal</h3>
+<p>Con signo más, el momio dice cuánto ganas por cada 100 pesos: +150 son 150 de ganancia, así que la cuota decimal es 1 + 150/100 = 2.50. Con signo menos, dice cuánto tienes que apostar para ganar 100: -200 pide 200 pesos por 100 de ganancia, y la cuota queda en 1 + 100/200 = 1.50. Si no recuerdas qué lado es el favorito, nuestra <a href="../momios/">guía de los momios con más y con menos</a> lo explica con un partido completo.</p>
+<h3>De cuota decimal a momio americano</h3>
+<p>Resta 1 a la cuota. Si lo que queda es 1 o más, multiplícalo por 100 y ponle signo más: 3.40 da +240. Si queda menos de 1, divide 100 entre ese resto y ponle signo menos: 1.80 deja 0.80, y 100/0.80 da -125. La cuota 2.00 es el punto donde se cruzan los dos casos, por eso +100 y -100 son el mismo precio parejo. Y por eso no hay momios entre -100 y +100: una cuota de 1.50 no se escribe +50 sino -200.</p>
+<h3>Cuota fraccionaria a decimal y a momio</h3>
+<p>La cuota fraccionaria anota solo la ganancia neta contra lo apostado: 5/2 quiere decir 5 de ganancia por cada 2 apostados. Súmale 1 y tienes la decimal, 3.50. Para llegar al momio, la fracción ya es el resto de la cuota menos 1, así que 5/2 da +250 y 10/11 da -110. Las fracciones se escriben con números enteros y no siempre se simplifican. En la <a href="https://en.wikipedia.org/wiki/Odds_(gambling)#Fractional_odds" rel="noopener">descripción de las cuotas fraccionarias</a> aparece el caso de 6/4, que se deja así para compararla con 5/4 y 7/4 aunque valga lo mismo que 3/2.</p>
+<h3>De cualquier formato a probabilidad implícita</h3>
+<p>La probabilidad implícita es 100 entre la cuota decimal: 2.50 da 40% y 1.91 da 52.36%. Es la frecuencia con la que tendrías que acertar a ese precio para quedar en cero, no la probabilidad de que gane el equipo. Al revés, 100 entre la probabilidad te regresa la cuota: 25% es 4.00, o sea +300 y 3/1. Cómo se reparte el margen cuando sumas los precios de un mercado lo explicamos en nuestra guía de probabilidad implícita.</p>
+
+<h2>Tabla de conversión de momios</h2>
+<p>La tabla va desde un favorito claro a -500 hasta un equipo con pocas opciones a +500. La cuota decimal y la probabilidad van redondeadas a dos decimales; la fracción es exacta.</p>
+<div class="scroll">
+<table>
+<caption>Momio americano, cuota decimal, cuota fraccionaria y probabilidad implícita</caption>
+<thead>
+<tr><th class="num">Americano</th><th class="num">Decimal</th><th class="num">Fraccionario</th><th class="num">Probabilidad</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">-500</td><td class="num">1.20</td><td class="num">1/5</td><td class="num">83.33%</td></tr>
+<tr><td class="num">-300</td><td class="num">1.33</td><td class="num">1/3</td><td class="num">75.00%</td></tr>
+<tr><td class="num">-250</td><td class="num">1.40</td><td class="num">2/5</td><td class="num">71.43%</td></tr>
+<tr><td class="num">-200</td><td class="num">1.50</td><td class="num">1/2</td><td class="num">66.67%</td></tr>
+<tr><td class="num">-150</td><td class="num">1.67</td><td class="num">2/3</td><td class="num">60.00%</td></tr>
+<tr><td class="num">-125</td><td class="num">1.80</td><td class="num">4/5</td><td class="num">55.56%</td></tr>
+<tr><td class="num">-110</td><td class="num">1.91</td><td class="num">10/11</td><td class="num">52.38%</td></tr>
+<tr><td class="num">-105</td><td class="num">1.95</td><td class="num">20/21</td><td class="num">51.22%</td></tr>
+<tr><td class="num">+100</td><td class="num">2.00</td><td class="num">1/1</td><td class="num">50.00%</td></tr>
+<tr><td class="num">+110</td><td class="num">2.10</td><td class="num">11/10</td><td class="num">47.62%</td></tr>
+<tr><td class="num">+125</td><td class="num">2.25</td><td class="num">5/4</td><td class="num">44.44%</td></tr>
+<tr><td class="num">+150</td><td class="num">2.50</td><td class="num">3/2</td><td class="num">40.00%</td></tr>
+<tr><td class="num">+200</td><td class="num">3.00</td><td class="num">2/1</td><td class="num">33.33%</td></tr>
+<tr><td class="num">+250</td><td class="num">3.50</td><td class="num">5/2</td><td class="num">28.57%</td></tr>
+<tr><td class="num">+300</td><td class="num">4.00</td><td class="num">3/1</td><td class="num">25.00%</td></tr>
+<tr><td class="num">+500</td><td class="num">6.00</td><td class="num">5/1</td><td class="num">16.67%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Del lado negativo, cada paso de momio mueve poco la cuota, y de -110 a -105 la decimal apenas sube de 1.91 a 1.95. Del lado positivo pasa lo contrario: de +300 a +500 la cuota brinca de 4.00 a 6.00. Para leer líneas completas con sus tres resultados tenemos una tabla de cuotas para apuestas deportivas.</p>
+
+<h2>Por qué -110 no es exactamente 1.91</h2>
+<p>Un convertidor de cuotas de apuestas solo es exacto si no redondea a medio camino. -110 es 1 + 100/110, es decir 21/11, y en decimal eso es 1.90909..., un número que no termina. Si tomas como precio el 1.91 que ves en pantalla, ya es otro precio, un poco distinto. Y si conviertes ese 1.91 de regreso a americano, no vuelves a -110 sino a -109.89.</p>
+<div class="scroll">
+<table>
+<caption>Momio original, decimal redondeado a dos cifras y lo que sale al regresar a americano</caption>
+<thead>
+<tr><th class="num">Momio</th><th class="num">Decimal exacto</th><th class="num">Redondeado</th><th class="num">De regreso</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">-110</td><td class="num">1.90909...</td><td class="num">1.91</td><td class="num">-109.89</td></tr>
+<tr><td class="num">-120</td><td class="num">1.83333...</td><td class="num">1.83</td><td class="num">-120.48</td></tr>
+<tr><td class="num">-150</td><td class="num">1.66666...</td><td class="num">1.67</td><td class="num">-149.25</td></tr>
+<tr><td class="num">-300</td><td class="num">1.33333...</td><td class="num">1.33</td><td class="num">-303.03</td></tr>
+</tbody>
+</table>
+</div>
+<p>En dinero la diferencia es chica pero existe. Con 1,000 pesos a -110 cobras 1,909.09 si ganas; a 1.91 cobrarías 1,910. Con 1,000 pesos a -150 el pago es 1,666.67, y a 1.67 sería 1,670. La probabilidad implícita también se mueve: 52.38% para -110 contra 52.36% para 1.91.</p>
+<p>Los momios cuya cuota decimal cabe exacta en dos cifras no tienen este problema. +150, -125, -200 o +300 dan 2.50, 1.80, 1.50 y 4.00, y la ida y vuelta regresa al mismo número. El convertidor de arriba trabaja con fracciones exactas y solo redondea lo que te muestra. Si tu boleto dice un precio, el pago se calcula con ese precio, en el formato en que viene.</p>
+<p>Con las fracciones pasa algo parecido. 1.91 escrito como fracción es 91/100, y la fracción sencilla más cercana es 10/11, que en realidad es -110. Cuando el convertidor encuentra una fracción con denominador grande, te muestra también la más cercana con denominador de hasta 20, marcada como aproximada.</p>
+
+<h2>El convertidor de cuotas no cambia el margen</h2>
+<p>Pasar un precio de un formato a otro no lo hace mejor ni peor. En un mercado de dos resultados, como un over/under con los dos lados a -110, en decimal los dos quedan en 1.91 y en probabilidad cada uno vale 52.38%. La suma da 104.76%, y ese 4.76% por encima de 100 es el margen que trae la línea, se escriba como se escriba. Para sacar el pago de un monto concreto y el margen de un mercado completo usa nuestra <a href="../calculadora-de-momios/">calculadora de momios con pago y margen</a>.</p>
+<p>La cuota decimal sí tiene una ventaja práctica cuando juntas selecciones: en un parlay la cuota total sale de multiplicar las cuotas decimales, algo que no puedes hacer directo con momios americanos. Si vas a armar uno, pásalos primero a decimal o usa la calculadora de momios para parlay, que también muestra cómo crece el margen con cada partido.</p>
+
+<h2>La función que hace la conversión</h2>
+<p>Si quieres revisar las cuentas o llevarlas a tu propio código, estas son las tres fórmulas en JavaScript, sin librerías. Es una versión corta que usa números decimales normales, por eso 1.91 regresa como -109.89. El convertidor de arriba hace las mismas cuentas con fracciones exactas.</p>
+<pre><code>function decimalDesdeAmericano(a) {        // a = -110, 150...
+  return a &gt; 0 ? 1 + a / 100 : 1 + 100 / -a;
+}
+function americanoDesdeDecimal(d) {        // d = 1.91, 2.5...
+  var g = d - 1;
+  return g &gt;= 1 ? 100 * g : -100 / g;
+}
+function fraccionDesdeDecimal(d) {         // regresa la ganancia neta
+  var den = 10000, num = Math.round((d - 1) * den);
+  var a = num, b = den;
+  while (b) { var t = a % b; a = b; b = t; }
+  return (num / a) + "/" + (den / a);
+}
+console.log(decimalDesdeAmericano(-110));  // 1.9090909090909092
+console.log(americanoDesdeDecimal(1.91));  // -109.8901098901099
+console.log(fraccionDesdeDecimal(2.5));    // 3/2
+console.log(100 / decimalDesdeAmericano(150)); // 40</code></pre>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es un conversor de momios?</h3>
+<p>Es una herramienta que pasa un mismo precio entre momio americano, cuota decimal, cuota fraccionaria y probabilidad implícita. Escribes el número en el formato que tienes y ves los otros tres. El precio no cambia, así que +150, 2.50, 3/2 y 40% pagan lo mismo.</p>
+<h3>¿Cómo convertir momios americanos a decimales?</h3>
+<p>Con un momio positivo +A, la cuota decimal es 1 + A/100, así que +150 es 2.50. Con un momio negativo -A, es 1 + 100/A, así que -200 es 1.50 y -110 es 1.909, que a dos decimales queda en 1.91.</p>
+<h3>¿Cómo paso una cuota fraccionaria a momio americano?</h3>
+<p>La fracción ya es la ganancia por cada peso apostado. Si vale 1 o más, multiplícala por 100 y ponle signo más, así que 5/2 es +250. Si vale menos de 1, divide 100 entre ella y ponle signo menos, así que 10/11 es -110.</p>
+<h3>¿Un conversor de cuotas de apuestas cambia lo que cobro?</h3>
+<p>No. El pago depende del precio, no del formato en que lo leas. Lo único que puede moverlo un poco es el redondeo. Con 1,000 pesos, -110 paga 1,909.09 y una cuota de 1.91 pagaría 1,910.</p>
+<p class="note">18+. Convertir un momio no cambia el precio ni el margen que trae, y ninguna conversión vuelve favorable una apuesta. Si apostar deja de ser dinero que puedes perder, busca ayuda en <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  function gcd(a, b) {
+    a = Math.abs(a);
+    b = Math.abs(b);
+    while (b) { var t = a % b; a = b; b = t; }
+    return a || 1;
+  }
+  function frac(n, d) {
+    if (d < 0) { n = -n; d = -d; }
+    var g = gcd(n, d);
+    return {n: n / g, d: d / g};
+  }
+  function limpiar(raw) {
+    return String(raw).trim().replace(/\s/g, "").replace(/[−–]/g, "-").replace(/,/g, ".");
+  }
+  // número con hasta "dec" decimales como fracción exacta
+  function leerNumero(s, dec, conSigno) {
+    var rx = conSigno ? /^[+-]?\d+(\.\d+)?$/ : /^\d+(\.\d+)?$/;
+    if (!rx.test(s)) return null;
+    var neg = s.charAt(0) === "-";
+    s = s.replace(/^[+-]/, "");
+    var p = s.split(".");
+    if (p[1] && p[1].length > dec) return null;
+    var den = Math.pow(10, p[1] ? p[1].length : 0);
+    var num = Number(p[0]) * den + (p[1] ? Number(p[1]) : 0);
+    return frac(neg ? -num : num, den);
+  }
+  // cada lector devuelve la cuota decimal como fracción exacta {n, d}, o {error}
+  function desdeAmericano(raw) {
+    var t = String(raw).trim().replace(/\s/g, "");
+    if (/^[+\-−–]?\d{1,3}(,\d{3})+$/.test(t)) t = t.replace(/,/g, "");
+    var x = leerNumero(limpiar(t), 2, true);
+    if (!x) return {error: "Escribe el momio americano como número, por ejemplo -110 o +150."};
+    var a = Math.abs(x.n) / x.d;
+    if (a < 100) return {error: "El momio americano va de 100 hacia arriba, con más o con menos. Una cuota de 1.50 se escribe -200."};
+    if (a > 100000) return {error: "Ese momio es demasiado grande para convertirlo aquí."};
+    if (x.n > 0) return frac(x.n + 100 * x.d, 100 * x.d);   // 1 + A/100
+    return frac(-x.n + 100 * x.d, -x.n);                  // 1 + 100/|A|
+  }
+  function desdeDecimal(raw) {
+    var x = leerNumero(limpiar(raw), 4, false);
+    if (!x) return {error: "Escribe la cuota decimal con punto y hasta 4 decimales, por ejemplo 2.50."};
+    if (x.n <= x.d) return {error: "La cuota decimal tiene que ser mayor que 1."};
+    if (x.n / x.d > 1001) return {error: "Esa cuota es demasiado grande para convertirla aquí."};
+    return x;
+  }
+  function desdeFraccion(raw) {
+    var s = String(raw).trim().replace(/\s/g, "").replace(/[:\-]/g, "/");
+    var m = /^(\d+)(?:\/(\d+))?$/.exec(s);
+    if (!m) return {error: "Escribe la cuota fraccionaria como dos enteros, por ejemplo 5/2 o 10/11."};
+    var a = Number(m[1]), b = m[2] === undefined ? 1 : Number(m[2]);
+    if (a === 0 || b === 0) return {error: "Los dos números de la fracción tienen que ser mayores que 0."};
+    if (a / b > 1000) return {error: "Esa cuota es demasiado grande para convertirla aquí."};
+    return frac(a + b, b);                                // 1 + a/b
+  }
+  function desdeProbabilidad(raw) {
+    var x = leerNumero(limpiar(raw).replace(/%$/, ""), 2, false);
+    if (!x) return {error: "Escribe la probabilidad en por ciento, con hasta 2 decimales, por ejemplo 40 o 52.38."};
+    if (x.n <= 0 || x.n >= 100 * x.d) return {error: "La probabilidad tiene que estar entre 0 y 100%, sin llegar a ninguno de los dos."};
+    if (x.n * 1000 < x.d) return {error: "Con menos de 0.1% la cuota sale demasiado grande para convertirla aquí."};
+    return frac(100 * x.d, x.n);                          // 100 / p
+  }
+  function redondear(fr, dec) {
+    var f = Math.pow(10, dec);
+    var v = Math.round(Math.abs(fr.n) * f / fr.d);
+    var s = String(Math.floor(v / f));
+    if (dec) s += "." + String(v % f).padStart(dec, "0");
+    return (fr.n < 0 && v !== 0 ? "-" : "") + s;
+  }
+  // fracción con denominador de 1 a 20 más cercana (en empate, la de denominador menor)
+  function fraccionSimple(fr) {
+    var mejor = null;
+    for (var b = 1; b <= 20; b++) {
+      var a = Math.round(fr.n * b / fr.d);
+      if (a < 1) continue;
+      var err = Math.abs(a / b - fr.n / fr.d);
+      if (!mejor || err < mejor.err - 1e-12) mejor = {n: a, d: b, err: err};
+    }
+    return mejor ? frac(mejor.n, mejor.d) : null;
+  }
+  function convertir(cuota) {
+    var ganancia = frac(cuota.n - cuota.d, cuota.d);    // cuota - 1
+    var americano, signo;
+    if (ganancia.n >= ganancia.d) { americano = frac(100 * ganancia.n, ganancia.d); signo = "+"; }
+    else { americano = frac(100 * ganancia.d, ganancia.n); signo = "-"; }
+    var amTexto = signo + (americano.d === 1 ? String(americano.n) : redondear(americano, 2));
+    var frTexto = ganancia.n + "/" + ganancia.d;
+    var aprox = null;
+    if (ganancia.d > 40) {
+      var s = fraccionSimple(ganancia);
+      if (s) aprox = s.n + "/" + s.d;
+    }
+    var prob = frac(100 * cuota.d, cuota.n);
+    return {
+      americano: amTexto,
+      americanoExacto: americano.d === 1,
+      decimal: redondear(cuota, 2),
+      decimalExacto: (cuota.d === 1 || 100 % cuota.d === 0),
+      decimal3: redondear(cuota, 3),
+      fraccion: frTexto,
+      fraccionAprox: aprox,
+      probabilidad: redondear(prob, 2),
+      cuota: cuota
+    };
+  }
+
+  function dinero(v) {
+    var c = Math.round(v * 100);
+    var s = String(Math.floor(c / 100)).replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+    return "$" + s + "." + String(c % 100).padStart(2, "0");
+  }
+  var ids = ["americano", "decimal", "fraccion", "probabilidad"];
+  var lectores = {americano: desdeAmericano, decimal: desdeDecimal, fraccion: desdeFraccion, probabilidad: desdeProbabilidad};
+  var fuente = "americano";
+  function $(id) { return document.getElementById(id); }
+  function escribir(lineas) {
+    var caja = $("salida");
+    caja.textContent = "";
+    lineas.forEach(function (t) {
+      var p = document.createElement("p");
+      p.textContent = t;
+      caja.appendChild(p);
+    });
+  }
+  function marcar() {
+    ids.forEach(function (id) { $(id).classList.toggle("fuente", id === fuente); });
+  }
+  function vaciarOtros() {
+    ids.forEach(function (id) { if (id !== fuente) $(id).value = ""; });
+  }
+  function calcular() {
+    marcar();
+    var raw = $(fuente).value;
+    if (String(raw).trim() === "") { vaciarOtros(); escribir(["Escribe un precio en cualquiera de los cuatro campos."]); return; }
+    var cuota = lectores[fuente](raw);
+    if (cuota.error) { vaciarOtros(); escribir([cuota.error]); return; }
+    var r = convertir(cuota);
+    if (fuente !== "americano") $("americano").value = r.americano;
+    if (fuente !== "decimal") $("decimal").value = r.decimal;
+    if (fuente !== "fraccion") $("fraccion").value = r.fraccion;
+    if (fuente !== "probabilidad") $("probabilidad").value = r.probabilidad;
+    var exacta = cuota.d === 1 ? String(cuota.n) : cuota.n + "/" + cuota.d;
+    var pago = 100 * cuota.n / cuota.d;
+    var lineas = [
+      "Cuota decimal exacta " + exacta + (r.decimalExacto ? "" : ", " + r.decimal3 + " a tres decimales") + ".",
+      "Por cada 100 pesos: ganancia " + dinero(pago - 100) + ", pago " + dinero(pago) + " si la selección gana.",
+      "Probabilidad implícita " + r.probabilidad + "%: la tasa de aciertos con la que ese precio queda en cero."
+    ];
+    if (!r.americanoExacto) lineas.push("El momio americano no sale entero (" + r.americano + "). Si tu tablero muestra un decimal redondeado, el momio original pudo ser un número cerrado, como -110 para 1.91.");
+    if (r.fraccionAprox) lineas.push("La fracción exacta es " + r.fraccion + "; la más cercana con denominador de hasta 20 es " + r.fraccionAprox + " (aproximada).");
+    escribir(lineas);
+  }
+  ids.forEach(function (id) {
+    $(id).addEventListener("input", function () { fuente = id; calcular(); });
+  });
+  $("conv").addEventListener("submit", function (e) { e.preventDefault(); calcular(); });
+  Array.prototype.forEach.call(document.querySelectorAll("[data-campo]"), function (b) {
+    b.addEventListener("click", function () {
+      fuente = b.getAttribute("data-campo");
+      $(fuente).value = b.getAttribute("data-valor");
+      calcular();
+    });
+  });
+  calcular();
+})();
+</script>
+</body>
+</html>

@@ -142,7 +142,10 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 - [Escanteios: regra e estatísticas](docs/escanteios/index.html): Lei 17 da IFAB e a média de 9,76 escanteios por jogo em nove ligas da temporada 2025/26.
 - [Escanteios em inglês: corner, short corner e mais termos](docs/escanteios-em-ingles/index.html): termos da regra da IFAB e as colunas HC e AC das planilhas.
 - [Mais de 8.5 escanteios: o que significa](docs/mais-de-8-5-escanteios/index.html): 9 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de margem.
+- [Mais de 5.5 escanteios: o que significa](docs/mais-de-5-5-escanteios/index.html): 6 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de risco da odd baixa.
+- [Mais de 3.5 escanteios: o que significa](docs/mais-de-3-5-escanteios/index.html): a linha 3,5 no jogo, no time e no tempo, com frequência em nove ligas de 2025/26 e ferramenta de frequência.
 - [Menos de 9.5 escanteios: o que significa](docs/menos-de-9-5-escanteios/index.html): 9 ou menos contra 10 ou mais, frequência da linha 9,5 em nove ligas de 2025/26 e calculadora com gráfico.
+- [Mais de 10.5 escanteios: o que significa](docs/mais-de-10-5-escanteios/index.html): 11 ou mais escanteios, frequência da linha 10,5 em nove ligas de 2025/26 e calculadora das linhas 10 a 11.
 - [Média de escanteios por jogo: 9 ligas em 2025/26](docs/media-de-escanteios-por-jogo/index.html): média, mediana e distribuição dos totais por liga, com JSON e CSV por time.
 
 ## Simulador do Brasileirão
@@ -177,6 +180,11 @@ python3 simular.py 10000 20261208 1 0.68
 
 - [Goleadores del Mundial](docs/es/goleadores-del-mundial/index.html): tabela histórica de artilheiros da Copa do Mundo em CSV, de 1930 ao jogo de 19.07.2026.
 - [Hándicap asiático](docs/es/handicap-asiatico/index.html): o que é o handicap asiático, tabela de linhas de −2 a +2 e calculadora de pagamento, em espanhol.
+- [Qué es over y under](docs/es/over-under/index.html): linhas de gols, frequências em dez ligas e calculadoras, em espanhol.
+- [Hándicap asiático 0.5](docs/es/handicap-asiatico-0-5/index.html): a linha de meio gol em espanhol, empates da Liga MX e calculadora em momios.
+- [Hándicap asiático 1.5](docs/es/handicap-asiatico-1-5/index.html): o que significam +1.5 e −1.5, frequências de vitória por dois gols em nove ligas e calculadora, em espanhol.
+- [Hándicap asiático 2.5](docs/es/handicap-asiatico-2-5/index.html): o que significam +2.5 e −2.5, vitórias por três gols na Liga MX e na Europa e calculadora em momios, em espanhol.
 - [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
 - [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
+- [Convertidor de momios](docs/es/convertidor-de-momios/index.html): americano, decimal, fracionário e probabilidade implícita, com tabela, em espanhol.
 - [Corners futbol](docs/es/corners-futbol/index.html): regra do escanteio e médias de nove ligas de 2025/26, em espanhol.
