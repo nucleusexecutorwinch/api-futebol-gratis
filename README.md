@@ -134,6 +134,7 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 
 ## Estatísticas futebol
 
+- [API futebol: jogos e tabela do Brasileirão em JSON](docs/api-futebol/index.html): os 380 jogos da Série A 2026 com placar num endereço sem chave e tabela calculada em Python.
 - [Estatísticas futebol: médias de gols, escanteios e cartões](docs/estatisticas-futebol/index.html): Série A 2026 com 2,66 gols por jogo na CBF, e médias de escanteios e cartões em nove ligas de 2025/26.
 - [O que é xG no futebol: gols esperados explicados](docs/o-que-e-xg-no-futebol/index.html): a chance de cada chute virar gol, com modelo didático em Python, mapa de xG e a diferença para chutes no alvo.
 
@@ -144,6 +145,7 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 - [Mais de 8.5 escanteios: o que significa](docs/mais-de-8-5-escanteios/index.html): 9 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de margem.
 - [Mais de 5.5 escanteios: o que significa](docs/mais-de-5-5-escanteios/index.html): 6 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de risco da odd baixa.
 - [Mais de 3.5 escanteios: o que significa](docs/mais-de-3-5-escanteios/index.html): a linha 3,5 no jogo, no time e no tempo, com frequência em nove ligas de 2025/26 e ferramenta de frequência.
+- [Mais de 4.5 escanteios: o que significa e quando bate](docs/mais-de-4-5-escanteios/index.html): frequência da linha 4,5 no jogo e por time em nove ligas de 2025/26, com ferramenta por clube.
 - [Menos de 9.5 escanteios: o que significa](docs/menos-de-9-5-escanteios/index.html): 9 ou menos contra 10 ou mais, frequência da linha 9,5 em nove ligas de 2025/26 e calculadora com gráfico.
 - [Mais de 10.5 escanteios: o que significa](docs/mais-de-10-5-escanteios/index.html): 11 ou mais escanteios, frequência da linha 10,5 em nove ligas de 2025/26 e calculadora das linhas 10 a 11.
 - [Média de escanteios por jogo: 9 ligas em 2025/26](docs/media-de-escanteios-por-jogo/index.html): média, mediana e distribuição dos totais por liga, com JSON e CSV por time.

@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>API futebol grátis: jogos e tabela do Brasileirão em JSON</title>
+<meta name="description" content="API futebol grátis e sem chave: os 380 jogos da Série A 2026 com placar e a tabela final em JSON, com exemplos em Python e JavaScript e teste no navegador.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/">
+<link rel="alternate" hreflang="pt" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/">
+<link rel="alternate" hreflang="pt-BR" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/">
+<link rel="alternate" hreflang="x-default" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="API futebol grátis: jogos e tabela do Brasileirão em JSON">
+<meta property="og:description" content="API futebol grátis e sem chave: os 380 jogos da Série A 2026 com placar e a tabela final em JSON, com exemplos em Python e JavaScript e teste no navegador.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "TechArticle",
+      "headline": "API futebol: jogos e tabela do Brasileirão em JSON, sem chave",
+      "inLanguage": "pt-BR",
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "description": "API futebol grátis e sem chave: os 380 jogos da Série A 2026 com placar e a tabela final em JSON, com exemplos em Python e JavaScript e teste no navegador.",
+      "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/cover.webp",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/api-futebol/",
+      "proficiencyLevel": "Beginner",
+      "isPartOf": {"@type": "WebSite", "name": "API de futebol grátis", "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/"},
+      "isBasedOn": [
+        "https://github.com/openfootball/football.json",
+        "https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026"
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual API de futebol é grátis e não pede cadastro?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Os arquivos JSON do repositório simulador-brasileirao, servidos pelo GitHub Pages, respondem sem chave e sem conta: os 380 jogos da Série A 2026 e da Série A 2025 e a tabela final de 2026. O openfootball também publica o Brasileirão em JSON sob CC0, mas o arquivo de 2026 tem placar em 277 dos 380 jogos."}
+        },
+        {
+          "@type": "Question",
+          "name": "Como pegar os jogos do Brasileirão em JSON?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Faça um GET em https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json. A resposta traz a lista jogos, com rodada, data, mandante, visitante e gols de cada lado, e funciona com curl, com urllib do Python ou com fetch no navegador."}
+        },
+        {
+          "@type": "Question",
+          "name": "Tem API de futebol no GitHub?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Tem. O openfootball/football.json publica ligas em JSON com licença CC0, incluindo o Brasileiro Série A. O repositório simulador-brasileirao parte desses arquivos e completa os 103 placares que faltavam na Série A 2026 com as súmulas da CBF, e o api-futebol-brasileiro lê o openfootball em Python."}
+        },
+        {
+          "@type": "Question",
+          "name": "Dá para chamar essa API de futebol direto no JavaScript do site?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Dá. O GitHub Pages responde com o cabeçalho Access-Control-Allow-Origin: *, então um fetch feito de qualquer domínio lê o JSON sem proxy e sem chave escondida no código."}
+        },
+        {
+          "@type": "Question",
+          "name": "Essa API de futebol tem jogo ao vivo?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Não. Os arquivos guardam jogos encerrados, e a Série A 2026 terminou em 2 de dezembro de 2026. Placar minuto a minuto exige um provedor com plano pago ou com cota diária."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+code, pre { font-family: ui-monospace, monospace; }
+pre { background: #f4f1e8; padding: 1rem; overflow: auto; font-size: 0.9rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.45rem; text-align: left; vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+p.meta, .note { color: #3d5146; }
+button, select { font: inherit; }
+label { display: inline-block; margin: 0.6rem 1rem 0 0; }
+button { margin-top: 0.8rem; }
+@media (max-width: 480px) { table { font-size: 0.88rem; } td code { font-size: 0.75rem; word-break: break-all; } }
+p code, li code, td code { overflow-wrap: anywhere; }
+p, li { overflow-wrap: break-word; }
+</style>
+</head>
+<body>
+<p class="meta"><a href="../">API de futebol grátis</a> · Atualizado em 10 de dezembro de 2026</p>
+<h1>API futebol: jogos e tabela do Brasileirão em JSON, sem chave</h1>
+<p>Para ter os jogos do Brasileirão em JSON sem token e sem cadastro, chame <code>https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json</code>, um endereço público que funciona como API futebol. Ele devolve os 380 jogos da Série A 2026 com placar, da rodada 1 à 38.</p>
+<p>O arquivo fica no GitHub Pages, que serve JSON com CORS aberto, então o mesmo link funciona no Python, no curl e no JavaScript de uma página. Abaixo estão os endereços disponíveis, o formato de cada campo, o código para montar a classificação a partir dos jogos e um teste que busca a rodada no seu navegador.</p>
+<img src="cover.webp" alt="API futebol: túnel de acesso ao gramado com bolas alinhadas e o estádio iluminado ao fundo" width="1200" height="675">
+
+<h2>Os endereços JSON que respondem sem chave</h2>
+<p>Todos aceitam um GET simples. Nos três primeiros, some o caminho à base <code>https://nucleusexecutorwinch.github.io/simulador-brasileirao</code>. Eles vêm do repositório <a href="https://github.com/nucleusexecutorwinch/simulador-brasileirao">simulador-brasileirao</a>, publicado no GitHub Pages. O quarto é a tabela com artilharia que a <a href="../">página inicial deste site</a> explica em detalhe, lida direto do repositório.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Endereço</th><th>O que vem</th><th class="num">Tamanho</th></tr></thead>
+<tbody>
+<tr><td><code>/data/serie-a-2026.json</code></td><td>380 jogos da Série A 2026, rodadas 1 a 38</td><td class="num">67 KB</td></tr>
+<tr><td><code>/data/serie-a-2025.json</code></td><td>380 jogos da Série A 2025</td><td class="num">61 KB</td></tr>
+<tr><td><code>/data/classificacao-final-2026-cbf.json</code></td><td>Tabela final de 2026 com pontos, V, E, D, gols e cartões</td><td class="num">4 KB</td></tr>
+<tr><td><code>raw.githubusercontent.com/nucleusexecutorwinch/api-futebol-gratis/main/dados/serie-a-2026.json</code></td><td>Tabela, dez artilheiros e forma recente</td><td class="num">16 KB</td></tr>
+</tbody>
+</table>
+</div>
+<p>Um índice das temporadas fica em <code>/data/temporadas.json</code>. Ele aponta, para cada ano, o arquivo de jogos e o da classificação, e é o lugar certo para o seu código descobrir sozinho quando 2027 entrar.</p>
+<p>Quem testa pelo terminal pode olhar a resposta antes de escrever código:</p>
+<pre><code>curl -s https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json | python3 -m json.tool | head -20</code></pre>
+
+<h2>API futebol em JSON: o formato de cada jogo</h2>
+<p>O arquivo começa com <code>temporada</code>, <code>competicao</code>, a lista <code>clubes</code> e o bloco <code>fontes</code>. Os jogos ficam em <code>jogos</code>, um objeto por partida:</p>
+<pre><code>{
+  "rodada": 1,
+  "data": "2026-01-28",
+  "casa": "Atlético-MG",
+  "fora": "Palmeiras",
+  "gols_casa": 2,
+  "gols_fora": 2,
+  "fonte": "openfootball"
+}</code></pre>
+<div class="scroll">
+<table>
+<thead><tr><th>Campo</th><th>Tipo</th><th>Para que serve</th></tr></thead>
+<tbody>
+<tr><td><code>rodada</code></td><td>inteiro</td><td>De 1 a 38, dez jogos em cada</td></tr>
+<tr><td><code>data</code></td><td>texto <code>AAAA-MM-DD</code></td><td>Dia do jogo, sem horário</td></tr>
+<tr><td><code>casa</code>, <code>fora</code></td><td>texto</td><td>Mandante e visitante, com o mesmo nome usado em <code>clubes</code></td></tr>
+<tr><td><code>gols_casa</code>, <code>gols_fora</code></td><td>inteiro</td><td>Placar final</td></tr>
+<tr><td><code>fonte</code></td><td>texto</td><td><code>openfootball</code> ou <code>cbf</code></td></tr>
+<tr><td><code>sumula</code></td><td>URL</td><td>Só nos jogos de fonte <code>cbf</code>: o PDF da súmula oficial</td></tr>
+</tbody>
+</table>
+</div>
+<p>Os nomes são curtos e fixos (<code>Athletico-PR</code>, <code>Bragantino</code>, <code>Vasco</code>), diferentes dos nomes longos que a CBF usa na tabela. Se você cruzar este arquivo com outra base, crie um dicionário de nomes uma vez e reutilize.</p>
+<p>A data não traz horário nem fuso. Para ordenar partidas isso basta, mas um calendário com hora de início vai precisar de outra fonte.</p>
+
+<h2>Exemplo em Python: a tabela a partir dos jogos</h2>
+<p>O script usa só a biblioteca padrão (<code>urllib</code> e <code>json</code>), então roda em qualquer Python 3 sem <code>pip install</code>. Ele soma 3 pontos por vitória e 1 por empate, ordena por pontos e, no empate, por vitórias, saldo e gols pró, os três primeiros critérios de desempate do regulamento da Série A 2026.</p>
+<pre><code>import json
+from urllib.request import urlopen
+
+URL = "https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json"
+
+with urlopen(URL, timeout=20) as resposta:
+    dados = json.load(resposta)
+
+tabela = {}
+for jogo in dados["jogos"]:
+    if jogo["gols_casa"] is None:
+        continue  # jogo ainda sem placar
+    lados = ((jogo["casa"], jogo["gols_casa"], jogo["gols_fora"]),
+             (jogo["fora"], jogo["gols_fora"], jogo["gols_casa"]))
+    for time, gp, gc in lados:
+        t = tabela.setdefault(time, {"P": 0, "J": 0, "V": 0, "E": 0, "D": 0, "GP": 0, "GC": 0})
+        t["J"] += 1
+        t["GP"] += gp
+        t["GC"] += gc
+        if gp &gt; gc:
+            t["V"] += 1
+            t["P"] += 3
+        elif gp == gc:
+            t["E"] += 1
+            t["P"] += 1
+        else:
+            t["D"] += 1
+
+def criterio(item):
+    t = item[1]
+    return (-t["P"], -t["V"], -(t["GP"] - t["GC"]), -t["GP"])
+
+for pos, (time, t) in enumerate(sorted(tabela.items(), key=criterio)[:5], start=1):
+    print(f'{pos:&gt;2} {time:&lt;14} {t["P"]:&gt;3} pts  {t["V"]:&gt;2}V  saldo {t["GP"] - t["GC"]:+d}')</code></pre>
+<p>A saída bate com a classificação final da CBF:</p>
+<pre><code> 1 Flamengo        82 pts  24V  saldo +43
+ 2 Palmeiras       75 pts  21V  saldo +35
+ 3 Cruzeiro        72 pts  22V  saldo +11
+ 4 Fluminense      63 pts  18V  saldo +13
+ 5 Bahia           60 pts  16V  saldo +6</code></pre>
+<p>Rodando a conta para os 20 clubes, pontos, vitórias, empates, derrotas e gols conferem linha a linha com <code>classificacao-final-2026-cbf.json</code>. Esses critérios só não separam Mirassol e Grêmio, que terminaram com 44 pontos, 11 vitórias, 42 gols pró e 50 contra e venceram um jogo cada no confronto direto. Os dois também tiveram 10 cartões vermelhos, e a CBF pôs o Mirassol em 15º pelos amarelos, 96 contra 97. Como cartão não está no arquivo de jogos, puxe essa ordem da tabela oficial em vez de recalcular.</p>
+
+<h2>Uma rodada, um clube e alguns números da temporada</h2>
+<p>Filtrar a lista é o uso mais comum. Este trecho imprime a última rodada e conta os jogos de um clube:</p>
+<pre><code>import json
+from urllib.request import urlopen
+
+URL = "https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json"
+jogos = json.load(urlopen(URL, timeout=20))["jogos"]
+
+for j in jogos:
+    if j["rodada"] == 38:
+        print(j["data"], j["casa"], j["gols_casa"], "x", j["gols_fora"], j["fora"])
+
+campanha = [j for j in jogos if "Cruzeiro" in (j["casa"], j["fora"])]
+print(len(campanha), "jogos do Cruzeiro")</code></pre>
+<p>A 38ª rodada foi toda em 2 de dezembro de 2026, uma quarta-feira, com 26 gols nos dez jogos. O Santos fez 4 a 0 no Botafogo, e o Flamengo, já campeão, ficou no 0 a 0 com a Chapecoense.</p>
+<p>Com a lista inteira dá para tirar números que a tabela não mostra. Estas contagens saem do próprio arquivo de 2026:</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Medida na Série A 2026</th><th class="num">Valor</th></tr></thead>
+<tbody>
+<tr><td>Gols no campeonato</td><td class="num">1.011</td></tr>
+<tr><td>Gols dos mandantes / dos visitantes</td><td class="num">583 / 428</td></tr>
+<tr><td>Vitórias do mandante / empates / vitórias do visitante</td><td class="num">185 / 100 / 95</td></tr>
+<tr><td>Placar mais repetido</td><td class="num">1 a 1, em 55 jogos</td></tr>
+</tbody>
+</table>
+</div>
+<p>Médias de gols, escanteios e cartões, da Série A e de ligas europeias, estão nas <a href="../estatisticas-futebol/">estatísticas de futebol por liga</a>. Para transformar os gols em previsão da próxima temporada, o <a href="../simulador-brasileirao/">simulador do Brasileirão 2027</a> usa esses mesmos jogos.</p>
+
+<h2>Teste o endpoint no navegador</h2>
+<p>Escolha a rodada, o clube ou os dois e clique no botão. A página faz um <code>fetch</code> no endereço da Série A 2026 na hora, sem chave, e monta a lista com o resumo do clube escolhido.</p>
+<label>Rodada
+<select id="rodada">
+<option value="0">Todas</option>
+</select>
+</label>
+<label>Clube
+<select id="time">
+<option value="">Todos</option>
+</select>
+</label>
+<br>
+<button type="button" id="buscar">Buscar jogos no JSON</button>
+<p id="status" class="note">Clique no botão para chamar a API. O JSON é baixado uma vez e reaproveitado nas buscas seguintes.</p>
+<div class="scroll" id="resultado"></div>
+<p>O código por trás é o mesmo que você colaria no seu projeto:</p>
+<pre><code>const URL = "https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json";
+const dados = await (await fetch(URL)).json();
+const rodada38 = dados.jogos.filter(j =&gt; j.rodada === 38);
+console.log(rodada38.length, "jogos");</code></pre>
+
+<h2>API futebol no GitHub: de onde vêm os placares</h2>
+<p>A base é o <a href="https://github.com/openfootball/football.json">openfootball/football.json</a>, um projeto que publica ligas de vários países em JSON com licença CC0, ou seja, em domínio público. A Série A fica em <code>2026/br.1.json</code> e pode ser lida direto pelo <code>raw.githubusercontent.com</code>. Em 10 de dezembro de 2026, esse arquivo tinha os 380 jogos, mas placar em só 277 deles. Faltavam três jogos da rodada 21 e tudo da rodada 29 em diante.</p>
+<p>O arquivo de jogos do simulador completa esses 103 placares com as súmulas da CBF, e cada um traz o link do PDF no campo <code>sumula</code>. Os outros 277 seguem como no openfootball. Depois de juntar tudo, a classificação calculada fechou com a <a href="https://www.cbf.com.br/futebol-brasileiro/tabelas/campeonato-brasileiro/serie-a/2026">tabela da Série A 2026 na CBF</a> nas 20 linhas.</p>
+<p>Se você preferir ler o openfootball direto, cuidado com o campo <code>score</code>. Na maioria dos jogos ele é um objeto com <code>ht</code> e <code>ft</code>, mas em 16 jogos vem como lista simples, e nos jogos sem placar ele nem aparece:</p>
+<pre><code>def placar(m):
+    s = m.get("score")
+    if isinstance(s, dict):
+        return s.get("ft")   # {"ht": [1, 1], "ft": [2, 2]}
+    if isinstance(s, list):
+        return s             # [0, 0]
+    return None              # jogo sem placar no arquivo</code></pre>
+<p>Três repositórios abertos ajudam a ir além. O <a href="https://github.com/nucleusexecutorwinch/api-futebol-brasileiro">api-futebol-brasileiro</a> é um cliente Python que devolve Séries A e B em DataFrame do pandas, e o guia da API de futebol brasileiro em Python mostra o passo a passo. O <a href="https://github.com/nucleusexecutorwinch/simulador-brasileirao">simulador-brasileirao</a> guarda os JSON desta página e o modelo de Poisson. O <a href="https://github.com/nucleusexecutorwinch/dados-futebol">dados-futebol</a> lista bases e APIs abertas com licença e cobertura conferidas, e o banco de dados de futebol gratuito organiza essas opções por tipo de uso.</p>
+
+<h2>Grátis até onde: limites e cache</h2>
+<p>Essa API futebol grátis não pede chave em nenhum dos endereços, e não existe cota de chamadas por conta. O limite é o do próprio GitHub. A <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits">documentação de limites do GitHub Pages</a> fala em 100 GB de banda por mês, um limite flexível, e avisa que um excesso de pedidos pode receber resposta HTTP 429. Com o arquivo de 2026 em 68.922 bytes, 100 GB dão mais de 1,4 milhão de downloads por mês.</p>
+<p>O jeito certo de usar é baixar uma vez e guardar. O Pages responde com <code>Cache-Control: max-age=600</code> e um <code>ETag</code>. Um app que pede o JSON a cada visita deve guardar a cópia no servidor ou no navegador e consultar de novo só de tempos em tempos, porque temporada encerrada não muda. Se o seu código receber 429, espere e tente de novo mais tarde, sem repetir em laço.</p>
+<p>Quem procura uma API futebol free costuma encontrar cadastro, chave e cota diária. A tabela compara uma API de futebol gratuita como esta com duas que pedem chave:</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Serviço</th><th>Chave</th><th>O que o plano sem custo ou o mais barato dá</th></tr></thead>
+<tbody>
+<tr><td>JSON desta página</td><td>Não</td><td>Série A 2025 e 2026 completas, sem jogo ao vivo</td></tr>
+<tr><td><a href="https://docs.football-data.org/general/v4/policies.html">football-data.org</a></td><td>Sim, no cabeçalho <code>X-Auth-Token</code></td><td>Com registro, 10 pedidos por minuto no plano gratuito; sem registro, só a lista de áreas e competições</td></tr>
+<tr><td><a href="https://www.api-futebol.com.br/planos">API Futebol</a></td><td>Sim, <code>Authorization: Bearer</code></td><td>Plano Flexível a partir de R$ 99 por mês por campeonato; a chave de testes devolve dados fictícios</td></tr>
+</tbody>
+</table>
+</div>
+
+<h2>Quando vale pagar por uma API de futebol</h2>
+<p>Um arquivo estático resolve tabela, histórico, rodadas, gráficos e modelos estatísticos. Ele não resolve placar durante a partida, escalação, eventos minuto a minuto nem campeonatos fora da Série A. Para isso, uma API com plano pago ou cota diária é o caminho, e as opções com jogo em andamento estão reunidas na página sobre API de futebol ao vivo.</p>
+<p>Também conta quem vai manter os dados. Os arquivos desta página são atualizados por commit, sem robô agendado. Se o seu produto precisa de dados novos todo dia, com garantia de entrega por contrato, um provedor pago faz mais sentido do que um JSON no GitHub.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Qual API de futebol é grátis e não pede cadastro?</h3>
+<p>Os arquivos JSON do repositório simulador-brasileirao, servidos pelo GitHub Pages, respondem sem chave e sem conta: os 380 jogos da Série A 2026 e da Série A 2025 e a tabela final de 2026. O openfootball também publica o Brasileirão em JSON sob CC0, mas o arquivo de 2026 tem placar em 277 dos 380 jogos.</p>
+<h3>Como pegar os jogos do Brasileirão em JSON?</h3>
+<p>Faça um GET em https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json. A resposta traz a lista jogos, com rodada, data, mandante, visitante e gols de cada lado, e funciona com curl, com urllib do Python ou com fetch no navegador.</p>
+<h3>Tem API de futebol no GitHub?</h3>
+<p>Tem. O openfootball/football.json publica ligas em JSON com licença CC0, incluindo o Brasileiro Série A. O repositório simulador-brasileirao parte desses arquivos e completa os 103 placares que faltavam na Série A 2026 com as súmulas da CBF, e o api-futebol-brasileiro lê o openfootball em Python.</p>
+<h3>Dá para chamar essa API de futebol direto no JavaScript do site?</h3>
+<p>Dá. O GitHub Pages responde com o cabeçalho Access-Control-Allow-Origin: *, então um fetch feito de qualquer domínio lê o JSON sem proxy e sem chave escondida no código.</p>
+<h3>Essa API de futebol tem jogo ao vivo?</h3>
+<p>Não. Os arquivos guardam jogos encerrados, e a Série A 2026 terminou em 2 de dezembro de 2026. Placar minuto a minuto exige um provedor com plano pago ou com cota diária.</p>
+
+<script>
+(function () {
+  var URL = "https://nucleusexecutorwinch.github.io/simulador-brasileirao/data/serie-a-2026.json";
+  var CLUBES = ["Athletico-PR", "Atlético-MG", "Bahia", "Botafogo", "Bragantino", "Chapecoense", "Corinthians", "Coritiba", "Cruzeiro", "Flamengo", "Fluminense", "Grêmio", "Internacional", "Mirassol", "Palmeiras", "Remo", "Santos", "São Paulo", "Vasco", "Vitória"];
+  var selRodada = document.getElementById("rodada");
+  var selTime = document.getElementById("time");
+  var btn = document.getElementById("buscar");
+  var status = document.getElementById("status");
+  var out = document.getElementById("resultado");
+  var cache = null;
+  for (var i = 1; i <= 38; i++) {
+    var o = document.createElement("option");
+    o.value = String(i); o.textContent = String(i);
+    if (i === 38) o.selected = true;
+    selRodada.appendChild(o);
+  }
+  CLUBES.forEach(function (c) {
+    var o = document.createElement("option");
+    o.value = c; o.textContent = c;
+    selTime.appendChild(o);
+  });
+  function filtrarJogos(jogos, rodada, time) {
+    return jogos.filter(function (j) {
+      var okRodada = !rodada || j.rodada === rodada;
+      var okTime = !time || j.casa === time || j.fora === time;
+      return okRodada && okTime;
+    });
+  }
+  function resumo(lista, time) {
+    var gols = 0, v = 0, e = 0, d = 0;
+    lista.forEach(function (j) {
+      if (j.gols_casa === null || j.gols_fora === null) return;
+      gols += j.gols_casa + j.gols_fora;
+      if (time) {
+        var gp = j.casa === time ? j.gols_casa : j.gols_fora;
+        var gc = j.casa === time ? j.gols_fora : j.gols_casa;
+        if (gp > gc) v++; else if (gp === gc) e++; else d++;
+      }
+    });
+    return { jogos: lista.length, gols: gols, v: v, e: e, d: d, pontos: 3 * v + e };
+  }
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", "\"": "&quot;" }[c]; });
+  }
+  function data(s) {
+    var p = s.split("-");
+    return p[2] + "/" + p[1] + "/" + p[0];
+  }
+  function mostrar(dados) {
+    var rodada = parseInt(selRodada.value, 10) || 0;
+    var time = selTime.value;
+    var lista = filtrarJogos(dados.jogos, rodada, time);
+    var r = resumo(lista, time);
+    function pl(n, um, varios) { return n + " " + (n === 1 ? um : varios); }
+    var txt = pl(r.jogos, "jogo", "jogos") + ", " + pl(r.gols, "gol", "gols") + ".";
+    if (time) txt += " " + time + ": " + pl(r.v, "vitória", "vitórias") + ", " + pl(r.e, "empate", "empates") + ", " + pl(r.d, "derrota", "derrotas") + ", " + pl(r.pontos, "ponto", "pontos") + " nesse recorte.";
+    status.textContent = txt;
+    var html = "<table><thead><tr><th class=\"num\">Rod.</th><th>Data</th><th>Mandante</th><th class=\"num\">Placar</th><th>Visitante</th></tr></thead><tbody>";
+    lista.forEach(function (j) {
+      html += "<tr><td class=\"num\">" + j.rodada + "</td><td>" + data(j.data) + "</td><td>" + esc(j.casa) + "</td><td class=\"num\">" + j.gols_casa + " x " + j.gols_fora + "</td><td>" + esc(j.fora) + "</td></tr>";
+    });
+    html += "</tbody></table>";
+    out.innerHTML = lista.length ? html : "";
+  }
+  btn.addEventListener("click", function () {
+    if (cache) { mostrar(cache); return; }
+    status.textContent = "Chamando a API...";
+    btn.disabled = true;
+    fetch(URL).then(function (resp) {
+      if (!resp.ok) throw new Error("HTTP " + resp.status);
+      return resp.json();
+    }).then(function (dados) {
+      cache = dados;
+      mostrar(dados);
+    }).catch(function (err) {
+      status.textContent = "A chamada falhou (" + err.message + "). Tente de novo em alguns minutos.";
+    }).then(function () {
+      btn.disabled = false;
+    });
+  });
+})();
+</script>
+</body>
+</html>
