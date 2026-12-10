@@ -172,6 +172,7 @@ python3 simular.py 10000 20261208 1 0.68
 - [Handicap asiático 1.5](docs/handicap-asiatico-1-5/index.html): +1,5 e −1,5, vitórias por dois gols no Brasileirão e na Europa, calculadora em reais.
 - [Handicap 2.5](docs/handicap-asiatico-2-5/index.html): −2,5 e +2,5, vitórias por três gols no Brasileirão e na Europa, odd justa e calculadora em reais.
 - [Over under: o que é e como ler a linha de gols](docs/over-under/index.html): linhas de gols, Série A 2022-2026 e calculadora.
+- [Gestão de banca: o que é e por que não vira lucro](docs/gestao-de-banca/index.html): stake fixa, percentual e martingale simulados em reais, sequências de derrotas e simulador.
 - [Handicap asiático gols: total asiático explicado](docs/handicap-asiatico-gols/index.html): todas as linhas de 1,5 a 4,5, odd mínima pela Série A 2022 a 2026 e calculadora em reais.
 - [Ambos marcam: o que significa e frequência por liga](docs/ambos-marcam/index.html): placar por placar e a porcentagem de jogos com os dois times marcando na Série A 2022-2026 e em nove ligas europeias.
 - [Handicap asiático: o que é e como funciona](docs/handicap-asiatico/index.html): linhas inteiras, de meio gol e de quarto, tabela de −2 a +2 e calculadora de pagamento em reais.
@@ -187,4 +188,5 @@ python3 simular.py 10000 20261208 1 0.68
 - [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
 - [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
 - [Convertidor de momios](docs/es/convertidor-de-momios/index.html): americano, decimal, fracionário e probabilidade implícita, com tabela, em espanhol.
+- [1X2 en apuestas](docs/es/1x2-apuestas/index.html): o 1, o X e o 2, margem e probabilidade justa com momios reais da Liga MX, em espanhol.
 - [Corners futbol](docs/es/corners-futbol/index.html): regra do escanteio e médias de nove ligas de 2025/26, em espanhol.

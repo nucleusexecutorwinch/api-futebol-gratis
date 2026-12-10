@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gestão de banca: o que é e por que não vira lucro</title>
+<meta name="description" content="Gestão de banca limita quanto você perde, mas não muda a margem da casa. Veja stake fixa, percentual e martingale simulados em reais e um simulador grátis.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Gestão de banca: o que é e por que não vira lucro">
+<meta property="og:description" content="Gestão de banca limita quanto você perde, mas não muda a margem da casa. Veja stake fixa, percentual e martingale simulados em reais e um simulador grátis.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Gestão de banca: o que é e por que não vira lucro">
+<meta name="twitter:description" content="Gestão de banca limita quanto você perde, mas não muda a margem da casa. Veja stake fixa, percentual e martingale simulados em reais e um simulador grátis.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Gestão de banca: limites, unidades e por que não dá lucro",
+      "description": "Gestão de banca limita quanto você perde, mas não muda a margem da casa. Veja stake fixa, percentual e martingale simulados em reais e um simulador grátis.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/",
+      "author": {"@type": "Organization", "name": "nucleusexecutorwinch"},
+      "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/cover.webp"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Simulador de gestão de banca",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "pt-BR",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/gestao-de-banca/",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+      "description": "Simula 5.000 sequências de apostas com stake fixa, stake percentual ou martingale e mostra, em reais, a banca média e mediana no fim, a chance de terminar no lucro e a chance de a regra travar."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "O que é gestão de banca?",
+          "acceptedAnswer": {"@type": "Answer", "text": "É a regra que define quanto dinheiro vai para as apostas, quanto entra em cada uma e em que ponto você para. Ela controla o tamanho e a velocidade das perdas, mas não muda a margem que a casa coloca nas odds."}
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona gestão de banca?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Você separa um valor fixo, divide em unidades e aposta sempre uma fração pequena dele. A perda esperada é a margem vezes o total apostado, então a regra funciona reduzindo o total que passa pela banca, e não trocando o sinal da conta."}
+        },
+        {
+          "@type": "Question",
+          "name": "Como fazer gestão de banca?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Separe só um dinheiro que pode sumir sem afetar contas do mês, defina a stake antes de olhar os jogos, combine um limite de perda e um prazo, registre cada aposta e nunca aumente o valor para recuperar uma derrota."}
+        },
+        {
+          "@type": "Question",
+          "name": "Gestão de banca dá lucro?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Não por si só. Com odd 1,90 num evento de 50%, cada real apostado perde 5 centavos em média, com qualquer regra de stake. Nas 100.000 simulações desta página, com stake fixa, percentual e martingale, só 8% a 15% das bancas terminaram 500 apostas no lucro."}
+        },
+        {
+          "@type": "Question",
+          "name": "Quanto é 1% da banca?",
+          "acceptedAnswer": {"@type": "Answer", "text": "É a banca dividida por 100. Numa banca de R$ 1.000, 1% são R$ 10. Na stake percentual esse valor é recalculado a cada aposta, e se a banca cai para R$ 800, 1% passa a ser R$ 8."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+td.n, th.n { text-align: right; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+form.calc { background: #0F3D2E; color: #fff; padding: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.4rem 1rem; }
+form.calc label { display: flex; flex-direction: column; font-size: 0.95rem; }
+form.calc input, form.calc select { margin-top: 0.25rem; padding: 0.35rem; max-width: 100%; }
+form.calc .acoes { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; margin-top: 0.4rem; }
+form.calc button { background: #FFD400; color: #0F3D2E; border: 0; padding: 0.5rem 0.8rem; font-weight: 700; }
+.saida { background: #f4f1e8; padding: 0.2rem 1rem; margin-top: 0.8rem; }
+@media (max-width: 36rem) { form.calc { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<p class="meta"><a href="../">API de futebol grátis</a> · atualizado em 9 de dezembro de 2026</p>
+<h1>Gestão de banca: limites, unidades e por que não dá lucro</h1>
+<p>Gestão de banca é a regra que decide quanto dinheiro vai para as apostas, quanto entra em cada uma e em que ponto você para. Ela controla o tamanho e a velocidade das perdas, mas não transforma uma aposta com valor esperado negativo em lucro, porque a margem da casa continua dentro de cada odd, qualquer que seja a stake.</p>
+<p>Por isso a pergunta útil não é qual método ganha, e sim quanto cada método deixa você perder e em quanto tempo. Abaixo, três regras comuns rodam 100.000 vezes com o mesmo jogo e a mesma banca de R$ 1.000, e o simulador no fim da página repete a conta com os seus números.</p>
+<img src="cover.webp" alt="Gestão de banca: bola e caderno de anotações sobre o calçadão à beira-mar à noite" width="1200" height="675">
+
+<h2>Como funciona gestão de banca e onde ela para</h2>
+<p>Pense num jogo em que os dois lados têm a mesma chance e a casa paga odd 1,90 para cada um. A probabilidade implícita de cada lado é 1 ÷ 1,90 ≈ 52,63%, e os dois somam 105,26%. Os 5,26 pontos acima de 100% são a margem. Se a chance real é 50%, cada real apostado devolve em média 0,50 × 1,90 = 0,95, ou seja, perde 5 centavos.</p>
+<p>Esses 5 centavos não dependem do valor apostado nem da ordem das apostas. Somando tudo, a perda esperada é a margem vezes o total que passou pela banca. Com 5% de margem, R$ 10.000 apostados significam R$ 500 a menos, seja em 500 apostas de R$ 20, seja em 100 de R$ 100. O que a gestão de banca consegue mexer é esse total apostado e a chance de a banca zerar no caminho. O sinal da conta continua negativo.</p>
+<p>O critério de Kelly, que muita gente cita como método avançado, mostra o mesmo limite pela fórmula. A fração ideal é f = (b × p − q) ÷ b, com b = odd − 1, p a chance de ganhar e q a de perder. Com odd 1,90 e p = 50%, f = (0,9 × 0,5 − 0,5) ÷ 0,9 ≈ −0,056. Kelly negativo quer dizer stake zero, ou seja, a própria fórmula diz que nenhum tamanho de aposta vale a pena.</p>
+
+<h2>Três regras de stake com a mesma banca de R$ 1.000</h2>
+<p>A simulação usa sempre odd 1,90, chance real de 50%, 500 apostas e 100.000 repetições. A stake fixa aposta R$ 20 todas as vezes, ou 2% da banca inicial. A stake percentual aposta 2% da banca do momento, então o valor cai depois das perdas e sobe depois das vitórias. O martingale começa em R$ 10, dobra depois de cada derrota e volta aos R$ 10 depois de uma vitória. "Travou" quer dizer que a banca ficou menor que a próxima aposta pedida pela regra, ou menor que R$ 1 no caso da percentual.</p>
+<div class="scroll">
+<table>
+<caption>500 apostas a odd 1,90 num evento de 50%, banca inicial de R$ 1.000</caption>
+<thead>
+<tr><th scope="col">Resultado</th><th scope="col" class="n">Fixa, R$ 20</th><th scope="col" class="n">Percentual, 2%</th><th scope="col" class="n">Martingale, R$ 10</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Total apostado, média</th><td class="n">R$ 9.595</td><td class="n">R$ 7.867</td><td class="n">R$ 5.722</td></tr>
+<tr><th scope="row">Banca final, média</th><td class="n">R$ 520</td><td class="n">R$ 606</td><td class="n">R$ 712</td></tr>
+<tr><th scope="row">Banca final, mediana</th><td class="n">R$ 500</td><td class="n">R$ 554</td><td class="n">R$ 492</td></tr>
+<tr><th scope="row">Terminou no lucro</th><td class="n">11%</td><td class="n">8%</td><td class="n">15%</td></tr>
+<tr><th scope="row">Terminou abaixo de R$ 500</th><td class="n">48%</td><td class="n">41%</td><td class="n">51%</td></tr>
+<tr><th scope="row">A regra travou</th><td class="n">18%</td><td class="n">0%</td><td class="n">89%</td></tr>
+</tbody>
+</table>
+</div>
+<p>A média de cada coluna bate com a conta da margem. Na stake fixa, R$ 1.000 − 5% × R$ 9.595 ≈ R$ 520. Na percentual, R$ 1.000 − 5% × R$ 7.867 ≈ R$ 607. No martingale, a conta dá R$ 714 e a simulação R$ 712, diferença que vem do sorteio. Nenhuma das três mudou o preço da aposta. A diferença entre elas está só em quanto dinheiro cada uma pôs em jogo.</p>
+<p>A stake fixa é a mais fácil de acompanhar, mas não se adapta. Depois de uma sequência ruim ela continua pedindo R$ 20 de uma banca que já encolheu, e em 18% dos casos a banca não chegou ao fim das 500 apostas. Na conferência exata, sem sorteio, a fixa termina com média de R$ 520,37 e trava em 17,97% das vezes, o mesmo que a tabela mostra.</p>
+<p>O martingale parece o melhor na média e tem a maior fatia de bancas no lucro, e é exatamente aí que ele engana. Seis derrotas seguidas custam 10 + 20 + 40 + 80 + 160 + 320 = R$ 630, e a sétima aposta pediria R$ 640. Num jogo de 50%, seis derrotas seguidas têm chance de 1 em 64 a cada início de ciclo, e em 500 apostas isso quase sempre acontece. A média dele só fica acima das outras porque 89% das bancas pararam no meio do caminho e deixaram de apostar. E com odd 1,90 a vitória que fecha o ciclo nem sempre cobre o prejuízo. Depois de quatro derrotas, que somam R$ 150, a quinta aposta de R$ 160 rende só R$ 144 de lucro se ganhar. A conta completa da progressão está na simulação do martingale nas apostas.</p>
+
+<h2>Por que a stake percentual perde mais devagar</h2>
+<p>A stake percentual é a única das três que nunca travou. Como cada aposta é 2% do que sobrou, a banca encolhe junto com a stake e, em teoria, nunca chega a zero. Isso faz o total apostado cair quando as coisas vão mal, e a perda esperada cai junto. É por isso que ela termina com média de R$ 606, acima dos R$ 520 da stake fixa.</p>
+<p>O preço é que a banca também volta mais devagar. Depois de cair para R$ 500, 2% são R$ 10, e uma vitória a 1,90 rende só R$ 9. Por isso só 8% das bancas percentuais terminaram no lucro, contra 11% da fixa. Ela não cria lucro, só desacelera a queda. A ideia de que a percentual faz a banca crescer em juros compostos só funcionaria com valor esperado positivo, e a página sobre gestão de banca com juros compostos mostra o que acontece quando ele é negativo.</p>
+<p>O tamanho da fração pesa mais que o método. Com as mesmas 500 apostas, subir a stake de 2% para 5% piora todos os números da tabela abaixo.</p>
+<div class="scroll">
+<table>
+<caption>Regras fixa e percentual com 2% e 5% da banca, mesmas condições</caption>
+<thead>
+<tr><th scope="col">Regra</th><th scope="col" class="n">Banca final, mediana</th><th scope="col" class="n">Terminou no lucro</th><th scope="col" class="n">Terminou abaixo de R$ 500</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">Fixa R$ 20 (2%)</th><td class="n">R$ 500</td><td class="n">11%</td><td class="n">48%</td></tr>
+<tr><th scope="row">Fixa R$ 50 (5%)</th><td class="n">R$ 35</td><td class="n">10%</td><td class="n">80%</td></tr>
+<tr><th scope="row">Percentual 2%</th><td class="n">R$ 554</td><td class="n">8%</td><td class="n">41%</td></tr>
+<tr><th scope="row">Percentual 5%</th><td class="n">R$ 162</td><td class="n">4%</td><td class="n">85%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Com R$ 50 fixos, 76% das bancas não chegaram ao fim das 500 apostas. Quem quer ver o mesmo cálculo para uma banca menor encontra a calculadora de stake para banca de 100 reais.</p>
+
+<h2>Sequências de derrotas fazem parte da conta</h2>
+<p>Mesmo num evento de 50%, sequências longas de derrotas aparecem com frequência, e boa parte da gestão de banca é saber disso antes que elas cheguem. A tabela traz a chance exata de haver pelo menos uma sequência do tamanho indicado em 100 e em 500 apostas.</p>
+<div class="scroll">
+<table>
+<caption>Chance de pelo menos uma sequência de derrotas seguidas, evento de 50%</caption>
+<thead>
+<tr><th scope="col">Derrotas seguidas</th><th scope="col" class="n">Em 100 apostas</th><th scope="col" class="n">Em 500 apostas</th></tr>
+</thead>
+<tbody>
+<tr><th scope="row">5 ou mais</th><td class="n">81%</td><td class="n">99,98%</td></tr>
+<tr><th scope="row">6 ou mais</th><td class="n">55%</td><td class="n">98%</td></tr>
+<tr><th scope="row">7 ou mais</th><td class="n">32%</td><td class="n">86%</td></tr>
+<tr><th scope="row">8 ou mais</th><td class="n">17%</td><td class="n">63%</td></tr>
+<tr><th scope="row">10 ou mais</th><td class="n">4%</td><td class="n">21%</td></tr>
+</tbody>
+</table>
+</div>
+<p>Com stake fixa de 2%, dez derrotas seguidas levam 20% da banca. Com 10% por aposta, levariam a banca inteira. Uma sequência ruim não significa que a análise piorou, e uma sequência boa não significa que melhorou. Nos dois casos, a tentação de mudar a stake é o que mais estraga a regra.</p>
+
+<h2>Como fazer gestão de banca sem se enganar</h2>
+<p>Se você já aposta, a gestão de banca serve para pôr um teto no prejuízo. Os passos que fazem diferença são poucos.</p>
+<ol>
+<li>Separe um valor que pode sumir inteiro sem afetar aluguel, contas ou comida, e não complete esse valor no meio do mês.</li>
+<li>Defina a unidade antes de olhar os jogos. Uma unidade de 1% a 2% da banca perde mais devagar que uma de 5%, como mostra a tabela da stake percentual. O que conta como unidade e como ajustar está no guia de gestão de banca em unidades.</li>
+<li>Combine um limite de perda e um prazo, o chamado stop loss. Chegou ao limite, a banca daquele período acabou.</li>
+<li>Anote cada aposta com data, odd, stake e resultado. Uma planilha de gestão de banca mostra o total apostado e o ROI real, sem depender da memória.</li>
+<li>Nunca aumente a stake para recuperar uma derrota. É o mesmo mecanismo do martingale, só que sem regra escrita.</li>
+</ol>
+<p>Nenhum desses passos aumenta o retorno esperado. Eles reduzem a quantidade de dinheiro exposta à margem e deixam visível, em números, quanto ela já levou. A única forma de a conta não ser negativa é não apostar.</p>
+
+<h2>Gestão de banca na bet e a lei em 2026</h2>
+<p>Quem procura gestão de banca bet geralmente quer saber se a regra muda de uma casa para outra. Não muda, porque a conta da margem vale para qualquer odd, e uma margem menor só deixa a perda esperada menor, sem trocar o sinal. No Brasil, a <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm">Medida Provisória nº 1.394, de 25 de setembro de 2026</a>, proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa, inclusive as esportivas, e segue em tramitação no Congresso.</p>
+
+<h2>Simulador de gestão de banca</h2>
+<p>O simulador repete a conta da tabela com a banca, a regra, o valor da stake, a odd, a chance real e o número de apostas que você escolher. Ele roda 5.000 sequências com uma semente fixa, então os mesmos dados dão sempre o mesmo resultado, e no exemplo padrão os números ficam perto dos da tabela, que usou 100.000. A chance real é o ponto fraco de qualquer análise. Se você colocar 55% numa odd 1,90, o simulador vai mostrar lucro, mas isso só vale se a chance for mesmo essa, e o mercado já tenta precificar exatamente isso.</p>
+<form class="calc" id="calc" action="#calc">
+<label>Banca inicial em reais
+<input id="banca" type="number" min="10" max="10000000" step="0.01" value="1000" inputmode="decimal">
+</label>
+<label>Regra de stake
+<select id="metodo">
+<option value="fixa">Fixa (valor em R$)</option>
+<option value="pct" selected>Percentual (% da banca atual)</option>
+<option value="mart">Martingale (R$ inicial, dobra após derrota)</option>
+</select>
+</label>
+<label><span id="rotulo">Percentual da banca</span>
+<input id="valor" type="number" min="0.01" max="1000000" step="0.01" value="2" inputmode="decimal">
+</label>
+<label>Odd decimal
+<input id="odd" type="number" min="1.01" max="100" step="0.01" value="1.90" inputmode="decimal">
+</label>
+<label>Chance real de ganhar (%)
+<input id="prob" type="number" min="0.1" max="99.9" step="0.1" value="50" inputmode="decimal">
+</label>
+<label>Número de apostas
+<input id="n" type="number" min="1" max="2000" step="1" value="500" inputmode="numeric">
+</label>
+<div class="acoes">
+<button type="submit">Simular</button>
+<button type="button" id="exemplo">Voltar ao exemplo da tabela</button>
+</div>
+</form>
+<div id="saida" class="saida" aria-live="polite"></div>
+<noscript><p>Sem JavaScript, use as tabelas acima, calculadas com odd 1,90, chance de 50% e 500 apostas.</p></noscript>
+<p>Cada aposta mínima é de R$ 1, os ganhos são arredondados ao centavo e uma simulação para quando a banca não cobre a próxima aposta pedida pela regra. A perda esperada mostrada é a conta da margem sobre o total apostado em média, a mesma usada na tabela.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>O que é gestão de banca?</h3>
+<p>É a regra que define quanto dinheiro vai para as apostas, quanto entra em cada uma e em que ponto você para. Ela controla o tamanho e a velocidade das perdas, mas não muda a margem que a casa coloca nas odds.</p>
+<h3>Como funciona gestão de banca?</h3>
+<p>Você separa um valor fixo, divide em unidades e aposta sempre uma fração pequena dele. A perda esperada é a margem vezes o total apostado, então a regra funciona reduzindo o total que passa pela banca, e não trocando o sinal da conta.</p>
+<h3>Como fazer gestão de banca?</h3>
+<p>Separe só um dinheiro que pode sumir sem afetar contas do mês, defina a stake antes de olhar os jogos, combine um limite de perda e um prazo, registre cada aposta e nunca aumente o valor para recuperar uma derrota.</p>
+<h3>Gestão de banca dá lucro?</h3>
+<p>Não por si só. Com odd 1,90 num evento de 50%, cada real apostado perde 5 centavos em média, com qualquer regra de stake. Nas 100.000 simulações desta página, com stake fixa, percentual e martingale, só 8% a 15% das bancas terminaram 500 apostas no lucro.</p>
+<h3>Quanto é 1% da banca?</h3>
+<p>É a banca dividida por 100. Numa banca de R$ 1.000, 1% são R$ 10. Na stake percentual esse valor é recalculado a cada aposta, e se a banca cai para R$ 800, 1% passa a ser R$ 8.</p>
+
+<p class="note">18+. Gestão de banca limita o prejuízo, não o elimina. Se apostar deixou de ser dinheiro que você pode perder, procure ajuda em <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  function mulberry32(a) {
+    return function () {
+      a |= 0; a = (a + 0x6D2B79F5) | 0;
+      var t = Math.imul(a ^ (a >>> 15), 1 | a);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  }
+  function simular(o) {
+    var rnd = mulberry32(o.seed || 12345);
+    var b0 = Math.round(o.banca * 100);
+    var base = o.metodo === "pct" ? 0 : Math.round(o.valor * 100);
+    var minimo = 100;
+    var finais = [], giro = 0, quebras = 0, metade = 0, lucro = 0;
+    for (var s = 0; s < o.sims; s++) {
+      var b = b0, prox = base, quebrou = false;
+      for (var i = 0; i < o.n; i++) {
+        var st;
+        if (o.metodo === "fixa") st = base;
+        else if (o.metodo === "pct") st = Math.floor(b * o.valor / 100);
+        else st = prox;
+        if (st < minimo || st > b) { quebrou = true; break; }
+        giro += st;
+        if (rnd() < o.p) { b += Math.round(st * (o.odd - 1)); prox = base; }
+        else { b -= st; prox = st * 2; }
+      }
+      if (!quebrou) {
+        var fim = o.metodo === "fixa" ? base : o.metodo === "pct" ? Math.floor(b * o.valor / 100) : prox;
+        if (fim < minimo || fim > b) quebrou = true;
+      }
+      if (quebrou) quebras++;
+      if (b < b0 / 2) metade++;
+      if (b > b0) lucro++;
+      finais.push(b);
+    }
+    finais.sort(function (x, y) { return x - y; });
+    var soma = 0;
+    for (var k = 0; k < finais.length; k++) soma += finais[k];
+    return {
+      media: soma / finais.length / 100,
+      mediana: finais[Math.floor(finais.length / 2)] / 100,
+      pQuebra: quebras / o.sims,
+      pMetade: metade / o.sims,
+      pLucro: lucro / o.sims,
+      giroMedio: giro / o.sims / 100,
+      evPorReal: o.p * o.odd - 1
+    };
+  }
+  window.simularBanca = simular;
+
+  var $ = function (id) { return document.getElementById(id); };
+  var num = function (id) { return Number(String($(id).value).replace(",", ".")); };
+  var saida = $("saida");
+  function reais(v) { return v.toLocaleString("pt-BR", {style: "currency", currency: "BRL"}); }
+  function pct(v) { return (v * 100).toLocaleString("pt-BR", {maximumFractionDigits: 1}) + "%"; }
+  function rotulo() {
+    $("rotulo").textContent = $("metodo").value === "pct" ? "Percentual da banca" : ($("metodo").value === "fixa" ? "Valor por aposta em reais" : "Aposta inicial em reais");
+  }
+  function erro(t) { saida.textContent = ""; var p = document.createElement("p"); p.textContent = t; saida.appendChild(p); }
+  function calc() {
+    var o = {banca: num("banca"), metodo: $("metodo").value, valor: num("valor"), odd: num("odd"), p: num("prob") / 100, n: Math.round(num("n")), sims: 5000, seed: 2026};
+    if (!(o.banca >= 10) || o.banca > 10000000) return erro("Informe uma banca entre R$ 10 e R$ 10.000.000.");
+    if (!(o.valor > 0)) return erro("Informe um valor de stake maior que zero.");
+    if (o.metodo === "pct" && o.valor > 100) return erro("O percentual precisa ficar entre 0,01% e 100%.");
+    if (o.metodo !== "pct" && o.valor > o.banca) return erro("A stake não pode ser maior que a banca.");
+    if (!(o.odd > 1) || o.odd > 100) return erro("A odd decimal precisa ficar entre 1,01 e 100.");
+    if (!(o.p > 0) || o.p >= 1) return erro("A chance real precisa ficar entre 0,1% e 99,9%.");
+    if (!(o.n >= 1) || o.n > 2000) return erro("Use de 1 a 2.000 apostas.");
+    var r = simular(o);
+    var linhas = [
+      "Valor esperado por real apostado: " + (r.evPorReal >= 0 ? "+" : "−") + reais(Math.abs(r.evPorReal)) + " (" + (r.evPorReal >= 0 ? "+" : "−") + pct(Math.abs(r.evPorReal)) + ").",
+      "Total apostado, média: " + reais(r.giroMedio) + ". Resultado esperado pela margem: " + (r.evPorReal * r.giroMedio >= 0 ? "+" : "−") + reais(Math.abs(r.evPorReal * r.giroMedio)) + ".",
+      "Banca final: média " + reais(r.media) + ", mediana " + reais(r.mediana) + ".",
+      "Terminou no lucro: " + pct(r.pLucro) + ". Terminou abaixo da metade da banca: " + pct(r.pMetade) + ". A regra travou: " + pct(r.pQuebra) + "."
+    ];
+    saida.textContent = "";
+    linhas.forEach(function (t) { var p = document.createElement("p"); p.textContent = t; saida.appendChild(p); });
+  }
+  $("metodo").addEventListener("change", function () {
+    var m = $("metodo").value;
+    $("valor").value = m === "pct" ? "2" : (m === "fixa" ? "20" : "10");
+    rotulo();
+  });
+  $("calc").addEventListener("submit", function (e) { e.preventDefault(); calc(); });
+  $("exemplo").addEventListener("click", function () {
+    $("banca").value = "1000"; $("metodo").value = "pct"; $("valor").value = "2";
+    $("odd").value = "1.90"; $("prob").value = "50"; $("n").value = "500";
+    rotulo(); calc();
+  });
+  rotulo();
+  calc();
+})();
+</script>
+</body>
+</html>
