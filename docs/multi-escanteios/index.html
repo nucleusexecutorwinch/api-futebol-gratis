@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Multi escanteios: como funciona o cálculo da linha</title>
+<meta name="description" content="Multi escanteios multiplica os escanteios do 1º tempo pelos do 2º e compara com a linha. Veja a conta, a frequência real e uma calculadora de probabilidade.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Multi escanteios: como funciona o cálculo da linha">
+<meta property="og:description" content="Multi escanteios multiplica os escanteios do 1º tempo pelos do 2º e compara com a linha. Veja a conta, a frequência real e uma calculadora de probabilidade.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Multi escanteios: como funciona o cálculo da linha">
+<meta name="twitter:description" content="Multi escanteios multiplica os escanteios do 1º tempo pelos do 2º e compara com a linha. Veja a conta, a frequência real e uma calculadora de probabilidade.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/cover.webp">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Multi escanteios: como funciona o cálculo da linha",
+   "description": "Multi escanteios multiplica os escanteios do 1º tempo pelos do 2º e compara com a linha. Veja a conta, a frequência real e uma calculadora de probabilidade.",
+   "inLanguage": "pt-BR",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "mainEntityOfPage": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/",
+   "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/cover.webp",
+   "author": {
+    "@type": "Organization",
+    "name": "nucleusexecutorwinch"
+   },
+   "isBasedOn": "https://github.com/statsbomb/open-data"
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Calculadora de multi escanteios",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Web",
+   "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/multi-escanteios/#calculadora",
+   "inLanguage": "pt-BR",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "description": "Informe a média de escanteios do primeiro e do segundo tempo e a linha do multi escanteios. A calculadora estima a chance do mais e do menos, a odd sem margem e, com as duas odds da casa, a margem embutida."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "O que é multi escanteios?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "É um mercado em que os escanteios do primeiro tempo são multiplicados pelos do segundo tempo. Você aposta se esse produto vai ficar acima ou abaixo da linha da casa. Com 4 escanteios no primeiro tempo e 6 no segundo, o resultado é 24."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Quantos escanteios precisa para bater o multi escanteios 21.5?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No mínimo 10 escanteios no jogo, e ainda assim só se a divisão for 5 e 5 (25) ou 4 e 6 (24). Com 9 escanteios o maior produto possível é 4 vezes 5, igual a 20. Com 10 escanteios divididos em 3 e 7, o produto é 21 e o mais de 21.5 perde."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Se não sair escanteio no primeiro tempo, o multi escanteios perde?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "O mais perde, porque qualquer número multiplicado por zero dá zero. Na Premier League 2015/16, Sunderland x West Bromwich teve 12 escanteios, todos no segundo tempo, e o multi ficou em 0. Para quem pegou o menos, um tempo sem escanteio garante o resultado."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Qual a média de escanteios por tempo?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Na Premier League 2015/16, com dados de evento abertos da StatsBomb, o primeiro tempo teve 4,93 escanteios por jogo e o segundo 5,88. O produto médio foi 29,4, mas a mediana ficou em 24, porque poucos jogos com produto muito alto puxam a média para cima."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.45rem; text-align: left; vertical-align: top; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+.scroll { overflow-x: auto; }
+pre { background: #f4f1e8; padding: 0.8rem; overflow-x: auto; font-size: 0.85rem; line-height: 1.4; }
+p.meta, p.note { color: #3d5146; }
+form.calc { background: #0F3D2E; color: #fff; padding: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem; }
+form.calc label { display: flex; flex-direction: column; font-size: 0.95rem; }
+form.calc input, form.calc select { margin-top: 0.25rem; padding: 0.35rem; max-width: 100%; }
+form.calc .acoes { grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: 0.5rem; }
+form.calc button { background: #FFD400; color: #0F3D2E; border: 0; padding: 0.5rem 0.8rem; font-weight: 700; }
+.saida { background: #f4f1e8; padding: 0.2rem 1rem; margin-top: 0.8rem; }
+@media (max-width: 36rem) { form.calc { grid-template-columns: 1fr; } }
+</style>
+<script data-goatcounter="https://gh-sites-stats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<p class="meta"><a href="../">API de futebol grátis</a> · atualizado em 25 de dezembro de 2026</p>
+<h1>Multi escanteios: como funciona o cálculo da linha</h1>
+<p>No multi escanteios, o número de escanteios do primeiro tempo é multiplicado pelo número do segundo tempo, e você aposta se esse produto passa ou não da linha. Um jogo com 4 escanteios até o intervalo e 6 depois dele vale 4 × 6 = 24, então o mais de 21.5 ganha e o mais de 24.5 perde.</p>
+<p>Parece um total de escanteios com outra roupa, mas a multiplicação muda tudo. O mesmo número de escanteios pode dar produtos muito diferentes, e um tempo sem nenhum zera a conta. Abaixo você vê a regra, a frequência real das linhas mais comuns num campeonato inteiro, o modelo que permite estimar a chance de cada lado e uma calculadora que faz a conta por você.</p>
+<img src="cover.webp" alt="Multi escanteios: grade de escanteios do primeiro tempo contra o segundo, com a curva da linha 24,5" width="1200" height="675">
+
+<h2>A conta do multi escanteios, passo a passo</h2>
+<p>O mercado olha dois números separados. O primeiro é a soma dos escanteios dos dois times até o fim do primeiro tempo, com os acréscimos. O segundo é a mesma soma no segundo tempo. Multiplique um pelo outro e compare com a linha. Como a linha sempre termina em .5, não existe empate nem devolução.</p>
+<p>Três jogos com 10 escanteios cada mostram por que o total sozinho não basta:</p>
+<div class="scroll">
+<table>
+<thead><tr><th>1º tempo</th><th>2º tempo</th><th class="num">Total</th><th class="num">Multi (produto)</th></tr></thead>
+<tbody>
+<tr><td>5</td><td>5</td><td class="num">10</td><td class="num">25</td></tr>
+<tr><td>3</td><td>7</td><td class="num">10</td><td class="num">21</td></tr>
+<tr><td>1</td><td>9</td><td class="num">10</td><td class="num">9</td></tr>
+</tbody>
+</table>
+</div>
+<p>O produto é maior quando os escanteios se dividem por igual entre os tempos e despenca quando um dos tempos fica parado. Por isso, quem acompanha o mercado pensa em duas médias, a do primeiro e a do segundo tempo, e não na média do jogo. O que conta como escanteio é o que a <a href="https://www.theifab.com/laws/latest/the-corner-kick/" rel="noopener">Lei 17 da IFAB</a> define, e a regra geral do escanteio está explicada na página sobre <a href="../escanteios/">escanteios no futebol</a>.</p>
+
+<h2>Quantos escanteios cada linha exige</h2>
+<p>Para um total fixo de escanteios, o maior produto possível sai da divisão mais equilibrada. Daí dá para saber o mínimo de escanteios no jogo para o mais de cada linha ter alguma chance. Com 9 escanteios, o melhor caso é 4 × 5 = 20, então o mais de 21.5 precisa de pelo menos 10. E com 10 ainda depende da divisão: 5 e 5 ou 4 e 6 passam, 3 e 7 dá 21 e não passa. No mais de 24.5, os mesmos 10 escanteios só servem divididos em 5 e 5.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Linha</th><th class="num">Mínimo de escanteios no jogo</th><th class="num">Mais passou em 2015/16</th><th class="num">Modelo de Poisson</th></tr></thead>
+<tbody>
+<tr><td>15.5</td><td class="num">8 (4 + 4)</td><td class="num">75,0%</td><td class="num">74,7%</td></tr>
+<tr><td>20.5</td><td class="num">10 (3 + 7 ou melhor)</td><td class="num">57,1%</td><td class="num">60,8%</td></tr>
+<tr><td>21.5</td><td class="num">10 (4 + 6 ou melhor)</td><td class="num">54,2%</td><td class="num">57,9%</td></tr>
+<tr><td>24.5</td><td class="num">10 (5 + 5)</td><td class="num">48,7%</td><td class="num">50,7%</td></tr>
+<tr><td>30.5</td><td class="num">12 (6 + 6)</td><td class="num">34,5%</td><td class="num">36,8%</td></tr>
+<tr><td>35.5</td><td class="num">12 (6 + 6)</td><td class="num">27,4%</td><td class="num">29,8%</td></tr>
+<tr><td>40.5</td><td class="num">13 (6 + 7)</td><td class="num">23,9%</td><td class="num">22,0%</td></tr>
+</tbody>
+</table>
+</div>
+<p>A diferença entre 20.5 e 21.5 está toda no produto 21, que na prática só sai com 3 e 7 (ou 7 e 3) e apareceu em 11 jogos da temporada. A coluna do modelo é explicada mais abaixo.</p>
+
+<h2>O que os dados mostram sobre o produto dos tempos</h2>
+<p>As bases de partidas mais usadas trazem só o total de escanteios do jogo. Para separar os tempos, usamos os <a href="https://github.com/statsbomb/open-data" rel="noopener">dados de evento abertos da StatsBomb</a>, que registram cada cobrança com o período. A temporada completa disponível é a Premier League 2015/16, com os 380 jogos. É uma liga só e de dez anos atrás, então serve para entender a forma da distribuição, não como taxa atual de uma liga.</p>
+<p>Nessa temporada, o primeiro tempo teve 4,93 escanteios por jogo e o segundo 5,88, um total de 10,81. Para comparar, a <a href="../media-de-escanteios-por-jogo/">média de escanteios por jogo</a> nas nove principais ligas europeias de 2025/26 foi 9,76. O produto médio dos tempos chegou a 29,4, mas a mediana foi 24, e metade dos jogos ficou entre 16 e 40.</p>
+<p>A média engana porque a distribuição tem uma cauda longa para cima. O recorde da temporada foi West Bromwich 1 x 0 Newcastle, numa segunda-feira, 28 de dezembro de 2015, com 12 escanteios em cada tempo e produto 144. Um jogo assim pesa na média como seis jogos de produto 24. Na outra ponta, 7 dos 380 jogos (1,8%) tiveram produto zero. O caso mais claro foi Sunderland 0 x 0 West Bromwich, em 2 de abril de 2016, com 12 escanteios, todos depois do intervalo.</p>
+<p>Também vale saber que total alto não garante o mais. Dos 181 jogos com 11 escanteios ou mais, 12 ficaram com produto igual ou abaixo de 24, por causa de um tempo muito mais movimentado que o outro.</p>
+
+<h2>Um modelo simples para o multi escanteios</h2>
+<p>Para estimar a chance de uma linha num jogo específico, o caminho mais direto é tratar os escanteios de cada tempo como uma contagem de Poisson com a média daquele tempo e supor que os dois tempos são independentes. A chance do mais é a soma das probabilidades de todos os pares de 1º e 2º tempo cujo produto passa da linha.</p>
+<p>A independência é uma aproximação razoável aqui. Na temporada de 2015/16, a correlação entre os escanteios do primeiro e do segundo tempo foi de apenas 0,07. Já a variância ficou um pouco acima da média (5,43 contra 4,93 no primeiro tempo, 6,70 contra 5,88 no segundo), o que indica jogos mais espalhados do que a Poisson prevê. Uma binomial negativa corrige isso com um parâmetro de dispersão, a razão entre variância e média, que nessa temporada foi de cerca de 1,1 nos dois tempos.</p>
+<p>O código abaixo é o núcleo da calculadora desta página. Com dispersão 1 ele usa Poisson, e acima de 1 passa para a binomial negativa.</p>
+<pre><code>function pmf(mu, v, kmax) {
+  var p = [], i;
+  if (v &lt;= 1.0001) {                 // Poisson
+    p[0] = Math.exp(-mu);
+    for (i = 1; i &lt;= kmax; i++) p[i] = p[i - 1] * mu / i;
+  } else {                           // binomial negativa, variância = v × média
+    var r = mu / (v - 1), q = r / (r + mu);
+    p[0] = Math.pow(q, r);
+    for (i = 1; i &lt;= kmax; i++) p[i] = p[i - 1] * (i - 1 + r) / i * (1 - q);
+  }
+  return p;
+}
+function multi(m1, m2, linha, v) {
+  var K = 60, a = pmf(m1, v, K), b = pmf(m2, v, K), mais = 0, i, j;
+  for (i = 0; i &lt;= K; i++)
+    for (j = 0; j &lt;= K; j++)
+      if (i * j &gt; linha) mais += a[i] * b[j];
+  return { mais: mais, menos: 1 - mais };
+}
+multi(4.93, 5.88, 24.5, 1);   // mais ≈ 0,508</code></pre>
+<p>Na tabela das linhas, a coluna do modelo vem dessa função com as médias da própria temporada. O erro fica em até 4 pontos percentuais. A Poisson exagera um pouco o mais nas linhas do meio e o subestima na linha alta de 40.5, justamente onde a cauda longa aparece. Num jogo real, a dificuldade está menos na fórmula e mais nas médias que você coloca nela. Os números do <a href="../mais-de-4-5-escanteios/">mais de 4.5 escanteios no primeiro tempo</a> dão uma ideia de quanto essa média varia entre mandante e visitante.</p>
+
+<h2>Calculadora de multi escanteios</h2>
+<p>Digite a média de escanteios esperada para cada tempo e a linha. Se quiser, coloque também as odds do mais e do menos que você está vendo. A calculadora devolve a chance estimada de cada lado, a odd sem margem e a margem embutida nas duas odds. Os valores iniciais são os da Premier League 2015/16.</p>
+<form class="calc" id="calculadora" action="#calculadora">
+<label>Média do 1º tempo<input id="c-m1" type="number" step="0.01" min="0.1" max="15" value="4.93"></label>
+<label>Média do 2º tempo<input id="c-m2" type="number" step="0.01" min="0.1" max="15" value="5.88"></label>
+<label>Linha<input id="c-linha" type="number" step="1" min="0.5" max="200.5" value="24.5"></label>
+<label>Dispersão (1 = Poisson)<input id="c-v" type="number" step="0.01" min="1" max="3" value="1"></label>
+<label>Odd do mais (opcional)<input id="c-om" type="number" step="0.01" min="1.01" placeholder="ex.: 1,83"></label>
+<label>Odd do menos (opcional)<input id="c-on" type="number" step="0.01" min="1.01" placeholder="ex.: 1,83"></label>
+<div class="acoes"><button type="submit">Calcular</button><button type="button" id="c-reset">Voltar ao exemplo</button></div>
+</form>
+<div class="saida" id="c-saida" aria-live="polite"></div>
+<p>Se você só sabe a média total do jogo, divida mais ou menos 46% para o primeiro tempo e 54% para o segundo, que foi a proporção de 2015/16. Para 9,76 escanteios, isso dá algo como 4,45 e 5,31. Se você digitar uma linha inteira, a calculadora usa o .5 logo acima (24 vira 24.5), porque o produto é sempre um número inteiro.</p>
+
+<h2>Como ler a odd e a margem neste mercado</h2>
+<p>Odd sem margem é simplesmente 1 dividido pela probabilidade. Se o modelo dá 50,8% para o mais de 24.5, a odd justa é 1,97. Quando a casa oferece as duas pontas, a soma das probabilidades implícitas (1/odd do mais + 1/odd do menos) passa de 100%, e o excesso é a margem. Num exemplo com 1,83 dos dois lados, a soma dá 109,3%, ou seja, 9,3% de margem.</p>
+<p>No multi escanteios essa conta pesa mais do que parece, porque a incerteza do próprio modelo é grande. Com as médias de 2015/16, a chance do mais de 24.5 é 50,8%. Meio escanteio a mais na média do primeiro tempo leva a 56,9%, e meio a menos derruba para 44,0%, porque o erro de cada média se multiplica junto com o produto. Uma diferença de dois ou três pontos entre o seu modelo e a odd da casa está dentro desse ruído e não é sinal de aposta boa. A mesma lógica de linha com .5, mais e menos, vale para o <a href="../over-under/">over under de gols</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>O que é multi escanteios?</h3>
+<p>É um mercado em que os escanteios do primeiro tempo são multiplicados pelos do segundo tempo. Você aposta se esse produto vai ficar acima ou abaixo da linha da casa. Com 4 escanteios no primeiro tempo e 6 no segundo, o resultado é 24.</p>
+<h3>Quantos escanteios precisa para bater o multi escanteios 21.5?</h3>
+<p>No mínimo 10 escanteios no jogo, e ainda assim só se a divisão for 5 e 5 (25) ou 4 e 6 (24). Com 9 escanteios o maior produto possível é 4 vezes 5, igual a 20. Com 10 escanteios divididos em 3 e 7, o produto é 21 e o mais de 21.5 perde.</p>
+<h3>Se não sair escanteio no primeiro tempo, o multi escanteios perde?</h3>
+<p>O mais perde, porque qualquer número multiplicado por zero dá zero. Na Premier League 2015/16, Sunderland x West Bromwich teve 12 escanteios, todos no segundo tempo, e o multi ficou em 0. Para quem pegou o menos, um tempo sem escanteio garante o resultado.</p>
+<h3>Qual a média de escanteios por tempo?</h3>
+<p>Na Premier League 2015/16, com dados de evento abertos da StatsBomb, o primeiro tempo teve 4,93 escanteios por jogo e o segundo 5,88. O produto médio foi 29,4, mas a mediana ficou em 24, porque poucos jogos com produto muito alto puxam a média para cima.</p>
+
+<p class="note">18+. Esta página explica como o mercado é calculado e usa dados de uma temporada encerrada. Ela não indica aposta, e a margem da casa deixa a expectativa de quem aposta negativa no longo prazo, em qualquer linha. Se for apostar, defina antes quanto pode perder, como explicado em <a href="../gestao-de-banca/">gestão de banca</a>. Se apostar deixou de ser lazer, procure ajuda na <a href="https://www.gamblingtherapy.org/" rel="nofollow noopener">Gambling Therapy</a>.</p>
+
+<script>
+(function () {
+  function pmf(mu, v, kmax) {
+    var p = [], i;
+    if (v <= 1.0001) {
+      p[0] = Math.exp(-mu);
+      for (i = 1; i <= kmax; i++) p[i] = p[i - 1] * mu / i;
+    } else {
+      var r = mu / (v - 1), q = r / (r + mu);
+      p[0] = Math.pow(q, r);
+      for (i = 1; i <= kmax; i++) p[i] = p[i - 1] * (i - 1 + r) / i * (1 - q);
+    }
+    return p;
+  }
+  function multi(m1, m2, linha, v) {
+    var K = 60, a = pmf(m1, v, K), b = pmf(m2, v, K), mais = 0, zero = 0, i, j;
+    for (i = 0; i <= K; i++) for (j = 0; j <= K; j++) {
+      var pr = a[i] * b[j];
+      if (i * j > linha) mais += pr;
+      if (i * j === 0) zero += pr;
+    }
+    return { mais: mais, menos: 1 - mais, zero: zero };
+  }
+  function $(id) { return document.getElementById(id); }
+  function num(id) { var s = String($(id).value).replace(",", "."); return s === "" ? NaN : parseFloat(s); }
+  function pct(x) { return (x * 100).toFixed(1).replace(".", ",") + "%"; }
+  function dec(x) { return x.toFixed(2).replace(".", ","); }
+  function calcular(ev) {
+    if (ev) ev.preventDefault();
+    var m1 = num("c-m1"), m2 = num("c-m2"), linha = num("c-linha"), v = num("c-v"), om = num("c-om"), on = num("c-on"), out = $("c-saida");
+    if (!(m1 > 0 && m2 > 0 && m1 <= 15 && m2 <= 15) || !(linha >= 0)) { out.innerHTML = "<p>Informe médias entre 0,1 e 15 e uma linha positiva.</p>"; return; }
+    if (!(v >= 1)) v = 1;
+    linha = Math.floor(linha) + 0.5;
+    var r = multi(m1, m2, linha, v);
+    var h = "<p>Linha " + String(linha).replace(".", ",") + ": mais com " + pct(r.mais) + " de chance, menos com " + pct(r.menos) + ". ";
+    h += "Odd sem margem: " + (r.mais > 0.0005 ? dec(1 / r.mais) : "acima de 2000") + " no mais e " + (r.menos > 0.0005 ? dec(1 / r.menos) : "acima de 2000") + " no menos.</p>";
+    h += "<p>Chance de um tempo sem escanteio (produto zero): " + pct(r.zero) + ". Produto esperado pelas médias: " + dec(m1 * m2) + ".</p>";
+    if (om > 1 && on > 1) {
+      var soma = 1 / om + 1 / on, margem = soma - 1;
+      h += "<p>As odds " + dec(om) + " e " + dec(on) + " somam " + pct(soma) + " de probabilidade implícita, uma margem de " + pct(margem) + ". ";
+      h += "Pelo modelo, cada R$ 100 no mais retornariam em média R$ " + dec(r.mais * om * 100) + " e no menos R$ " + dec(r.menos * on * 100) + ".</p>";
+    } else if (om > 1 || on > 1) {
+      var o = om > 1 ? om : on, p = om > 1 ? r.mais : r.menos;
+      h += "<p>A odd " + dec(o) + " precisa acertar " + pct(1 / o) + " das vezes para empatar. O modelo dá " + pct(p) + ".</p>";
+    }
+    h += "<p>O resultado depende das médias que você digitou. Meio escanteio a mais ou a menos num tempo muda a chance em vários pontos.</p>";
+    out.innerHTML = h;
+  }
+  function exemplo() {
+    $("c-m1").value = "4.93"; $("c-m2").value = "5.88"; $("c-linha").value = "24.5"; $("c-v").value = "1"; $("c-om").value = ""; $("c-on").value = "";
+    calcular();
+  }
+  $("calculadora").addEventListener("submit", calcular);
+  $("c-reset").addEventListener("click", exemplo);
+  exemplo();
+})();
+</script>
+</body>
+</html>

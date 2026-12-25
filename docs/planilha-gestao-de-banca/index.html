@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Planilha de gestão de banca grátis: ROI, yield e CSV</title>
+<meta name="description" content="Planilha de gestão de banca grátis no navegador e em CSV para Excel e Google Planilhas: anote cada aposta e veja ROI, yield, maior queda e o esperado.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Planilha de gestão de banca grátis: ROI, yield e CSV">
+<meta property="og:description" content="Planilha de gestão de banca grátis no navegador e em CSV para Excel e Google Planilhas: anote cada aposta e veja ROI, yield, maior queda e o esperado.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Planilha de gestão de banca grátis: ROI, yield e CSV">
+<meta name="twitter:description" content="Planilha de gestão de banca grátis no navegador e em CSV para Excel e Google Planilhas: anote cada aposta e veja ROI, yield, maior queda e o esperado.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Planilha de gestão de banca grátis, online e para Excel",
+      "description": "Planilha de gestão de banca grátis no navegador e em CSV para Excel e Google Planilhas: anote cada aposta e veja ROI, yield, maior queda e o esperado.",
+      "inLanguage": "pt-BR",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/",
+      "author": {"@type": "Organization", "name": "nucleusexecutorwinch"},
+      "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/cover.webp"
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Planilha de gestão de banca online",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "pt-BR",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/planilha-gestao-de-banca/",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+      "description": "Registro de apostas no navegador, salvo só no seu aparelho, com lucro, ROI, yield, maior queda da banca, resultado esperado pela margem e exportação em CSV para Excel e Google Planilhas."
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como fazer uma planilha de gestão de banca?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Crie uma linha por aposta com data, evento, mercado, odd, stake e resultado. Depois some o lucro de cada linha, acompanhe a banca acumulada e divida o lucro pelo total apostado para ter o yield. As fórmulas prontas para o Excel estão nesta página."}
+        },
+        {
+          "@type": "Question",
+          "name": "Onde baixar uma planilha de gestão de banca grátis?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Nesta página há um modelo em CSV, separado por ponto e vírgula e com vírgula decimal, que abre direto no Excel configurado para o Brasil e pode ser importado no Google Planilhas. A planilha online da página também exporta os seus dados no mesmo formato."}
+        },
+        {
+          "@type": "Question",
+          "name": "Qual a diferença entre ROI e yield nas apostas?",
+          "acceptedAnswer": {"@type": "Answer", "text": "O yield é o lucro dividido pelo total apostado e mostra quanto cada real apostado rendeu. O ROI da banca é o lucro dividido pela banca inicial. Muita gente usa ROI no sentido de yield, então vale conferir qual conta a planilha faz."}
+        },
+        {
+          "@type": "Question",
+          "name": "Planilha de gestão de banca dá lucro?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Não. A planilha só mede o que já aconteceu. Com odd 1,90 dos dois lados de um jogo equilibrado, cada real apostado perde 5 centavos em média, e anotar as apostas não muda essa conta. O que ela faz é mostrar o prejuízo real, sem depender da memória."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 48rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+td.n, th.n { text-align: right; white-space: nowrap; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+pre { background: #f4f1e8; padding: 0.8rem; overflow-x: auto; font-size: 0.85rem; }
+code { font-size: 0.9em; }
+.app { background: #0F3D2E; color: #fff; padding: 1rem; }
+.app a { color: #FFD400; }
+.app fieldset { border: 1px solid #3f6b5a; margin: 0 0 0.8rem; padding: 0.6rem; display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.4rem 0.8rem; }
+.app legend { padding: 0 0.3rem; color: #FFD400; }
+.app label { display: flex; flex-direction: column; font-size: 0.9rem; }
+.app input, .app select { margin-top: 0.2rem; padding: 0.3rem; max-width: 100%; }
+.app .acoes { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0.4rem 0; }
+.app button { background: #FFD400; color: #0F3D2E; border: 0; padding: 0.45rem 0.7rem; font-weight: 700; cursor: pointer; }
+.app button.sec { background: transparent; color: #fff; border: 1px solid #FFD400; font-weight: 400; }
+.app table { background: #fff; color: #14241c; font-size: 0.88rem; }
+.app td select { padding: 0.15rem; margin: 0; }
+.app td button { padding: 0.15rem 0.4rem; }
+.painel { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; margin: 0.8rem 0; }
+.painel div { background: #14513c; padding: 0.5rem; }
+.painel b { display: block; font-size: 1.15rem; color: #FFD400; }
+.painel span { font-size: 0.85rem; }
+#leitura { background: #f4f1e8; color: #14241c; padding: 0.3rem 0.8rem; }
+#grafico { width: 100%; height: 120px; background: #14513c; display: block; margin-top: 0.5rem; }
+@media (max-width: 40rem) { .app fieldset, .painel { grid-template-columns: 1fr 1fr; } }
+</style>
+<script data-goatcounter="https://gh-sites-stats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<p class="meta"><a href="../">API de futebol grátis</a> · atualizado em 25 de dezembro de 2026</p>
+<h1>Planilha de gestão de banca grátis, online e para Excel</h1>
+<p>Esta planilha de gestão de banca registra cada aposta e calcula sozinha o lucro, o yield, o ROI sobre a banca, a maior queda e quanto você deveria ter perdido só pela margem das odds. Você pode usá-la aqui no navegador, sem cadastro, ou baixar o modelo em CSV, que abre no Excel e no Google Planilhas.</p>
+<p>Anotar tudo não transforma aposta em investimento. A planilha serve para trocar a memória, que guarda os greens e esquece os reds, por números, e para mostrar o prejuízo do jeito que ele é. As regras de quanto apostar em cada jogo estão no guia de <a href="../gestao-de-banca/">gestão de banca com simulador de stake</a>.</p>
+<img src="cover.webp" alt="Planilha de gestão de banca: grade de células e linha da banca em amarelo sobre fundo verde" width="1200" height="675">
+
+<h2>Planilha de gestão de banca online</h2>
+<p>Preencha a banca inicial, depois adicione as apostas uma a uma. Uma aposta ainda em aberto fica como "pendente" e não entra nas contas até você mudar o resultado na tabela. Os dados ficam salvos só neste navegador, no seu computador ou celular, e não são enviados a lugar nenhum. Para guardar uma cópia ou passar para outro aparelho, use "Exportar CSV".</p>
+<div class="app" id="app">
+<fieldset>
+<legend>Configuração</legend>
+<label>Banca inicial (R$)
+<input id="bancaIni" type="number" min="1" step="0.01" value="1000" inputmode="decimal">
+</label>
+<label>Margem média das odds (%)
+<input id="margem" type="number" min="0" max="30" step="0.1" value="5" inputmode="decimal">
+</label>
+</fieldset>
+<form id="nova" action="#app">
+<fieldset>
+<legend>Nova aposta</legend>
+<label>Data
+<input id="fData" type="date">
+</label>
+<label>Evento
+<input id="fEvento" type="text" maxlength="80" placeholder="Time A x Time B">
+</label>
+<label>Mercado
+<input id="fMercado" type="text" maxlength="60" placeholder="Over 2,5 gols">
+</label>
+<label>Odd decimal
+<input id="fOdd" type="number" min="1.01" max="1000" step="0.01" value="1.90" inputmode="decimal" required>
+</label>
+<label>Valor apostado (R$)
+<input id="fStake" type="number" min="0.01" step="0.01" value="20" inputmode="decimal" required>
+</label>
+<label>Resultado
+<select id="fRes"></select>
+</label>
+</fieldset>
+<div class="acoes">
+<button type="submit">Adicionar aposta</button>
+<button type="button" class="sec" id="bExport">Exportar CSV</button>
+<label class="sec" style="flex-direction:row;align-items:center;gap:0.3rem">Importar CSV <input id="bImport" type="file" accept=".csv,text/csv"></label>
+<button type="button" class="sec" id="bExemplo">Carregar exemplo</button>
+<button type="button" class="sec" id="bLimpar">Apagar tudo</button>
+</div>
+</form>
+<div class="painel" id="painel"></div>
+<div id="leitura" aria-live="polite"></div>
+<svg id="grafico" viewBox="0 0 600 120" preserveAspectRatio="none" role="img" aria-label="Evolução da banca aposta a aposta"></svg>
+<div class="scroll"><table id="lista"><thead><tr><th>#</th><th>Data</th><th>Evento / mercado</th><th class="n">Odd</th><th class="n">Valor</th><th>Resultado</th><th class="n">Lucro</th><th class="n">Banca</th><th></th></tr></thead><tbody></tbody></table></div>
+</div>
+<noscript><p>Sem JavaScript, baixe o modelo em CSV mais abaixo e use as fórmulas para Excel desta página.</p></noscript>
+<p>O resultado esperado usa a margem que você informar. Com 5%, a chance justa de cada aposta é 1 ÷ (odd × 1,05), e cada real apostado perde em média 1 − 1 ÷ 1,05 ≈ 4,76 centavos, seja qual for a odd. Apostas com meio ganho ou meio perdido, comuns no <a href="../handicap-asiatico/">handicap asiático</a>, entram nessa conta como aposta inteira, o que basta para uma estimativa.</p>
+
+<h2>O que anotar em cada aposta</h2>
+<p>Uma planilha de gestão de banca para apostas esportivas precisa de poucas colunas, mas todas preenchidas sempre, inclusive nos dias ruins. Esquecer uma linha de red distorce mais o resultado do que qualquer erro de fórmula.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Coluna</th><th>O que vai nela</th><th>Para que serve</th></tr></thead>
+<tbody>
+<tr><td>Data</td><td>Dia em que a aposta foi feita</td><td>Fechar o mês e comparar períodos</td></tr>
+<tr><td>Evento e mercado</td><td>Jogo e tipo de aposta, como over, ambos marcam ou handicap</td><td>Ver em que mercados o dinheiro some mais rápido</td></tr>
+<tr><td>Odd</td><td>Odd decimal no momento da aposta</td><td>Calcular o lucro e a chance implícita</td></tr>
+<tr><td>Valor (stake)</td><td>Quanto você apostou, em reais</td><td>Somar o total apostado, base do yield</td></tr>
+<tr><td>Resultado</td><td>ganhou, perdeu, meio ganho, meio perdido, devolvida ou pendente</td><td>Definir o lucro da linha</td></tr>
+<tr><td>Lucro e banca</td><td>Calculados pela fórmula</td><td>Mostrar a banca depois de cada aposta</td></tr>
+</tbody>
+</table>
+</div>
+<p>O lucro de cada linha segue a odd decimal. Ganhou: stake × (odd − 1). Perdeu: −stake. Devolvida: zero. Meio ganho paga metade da stake na odd e devolve a outra metade, então rende stake × (odd − 1) ÷ 2. Meio perdido devolve metade e perde metade, −stake ÷ 2. Esses dois casos aparecem nas linhas de quarto, como no <a href="../handicap-asiatico-0-25/">handicap asiático 0,25</a>.</p>
+
+<h2>Baixar a planilha de gestão de banca em CSV</h2>
+<p>O modelo para download é um arquivo CSV com as seis colunas acima e cinco linhas de exemplo com resultados diferentes: <a href="modelo-planilha-gestao-de-banca.csv" download>modelo-planilha-gestao-de-banca.csv</a>. Ele usa ponto e vírgula como separador e vírgula como decimal, o padrão do Excel em computadores configurados para o Brasil, então ele abre com dois cliques e as colunas já separadas. Apague as linhas de exemplo antes de começar.</p>
+<p>No Google Planilhas, abra uma planilha nova, vá em Arquivo, Importar, envie o arquivo e, em tipo de separador, deixe a detecção automática ou escolha Personalizado e digite ponto e vírgula. O mesmo arquivo pode ser importado de volta na planilha online desta página, e o botão "Exportar CSV" gera um arquivo no mesmo formato, já com as colunas de lucro e banca.</p>
+
+<h2>Como fazer a planilha de gestão de banca no Excel</h2>
+<p>Se preferir montar a sua do zero, use a ordem do modelo: A data, B evento, C mercado, D odd, E stake, F resultado. Escreva a banca inicial na célula M1 e cole as fórmulas abaixo na linha 2, arrastando para baixo. Elas estão com os nomes em português e o ponto e vírgula do Excel brasileiro.</p>
+<pre><code>G2 (lucro)   =SE(F2="ganhou";E2*(D2-1);SE(F2="perdeu";-E2;SE(F2="meio ganho";E2*(D2-1)/2;SE(F2="meio perdido";-E2/2;0))))
+H2 (banca)   =$M$1+SOMA($G$2:G2)
+I2 (pico)    =MÁXIMO($M$1;H2)      a partir de I3: =MÁXIMO(I2;H3)
+J2 (queda)   =I2-H2
+
+Lucro total      =SOMA(G:G)
+Total apostado   =SOMASE(F:F;"ganhou";E:E)+SOMASE(F:F;"perdeu";E:E)+SOMASE(F:F;"meio ganho";E:E)+SOMASE(F:F;"meio perdido";E:E)
+Yield            =SOMA(G:G)/total apostado
+ROI da banca     =SOMA(G:G)/M1
+Maior queda      =MÁXIMO(J:J)</code></pre>
+<p>Pendentes e devolvidas dão lucro zero na coluna G e ficam fora do total apostado, por isso a soma usa um SOMASE por resultado. No Google Planilhas configurado em português, os nomes SE, SOMA, SOMASE e MÁXIMO também funcionam.</p>
+
+<h2>Planilha de gestão de banca simples: as contas que importam</h2>
+<p>Uma planilha simples já basta se ela fizer quatro contas. Para ver cada uma com números, pegue oito apostas de R$ 20 numa banca de R$ 1.000. É o mesmo conjunto que o botão "Carregar exemplo" coloca na planilha online.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>#</th><th class="n">Odd</th><th>Resultado</th><th class="n">Lucro</th><th class="n">Banca</th></tr></thead>
+<tbody>
+<tr><td>1</td><td class="n">1,90</td><td>ganhou</td><td class="n">+18,00</td><td class="n">1.018,00</td></tr>
+<tr><td>2</td><td class="n">2,10</td><td>perdeu</td><td class="n">−20,00</td><td class="n">998,00</td></tr>
+<tr><td>3</td><td class="n">1,75</td><td>perdeu</td><td class="n">−20,00</td><td class="n">978,00</td></tr>
+<tr><td>4</td><td class="n">1,95</td><td>meio ganho</td><td class="n">+9,50</td><td class="n">987,50</td></tr>
+<tr><td>5</td><td class="n">1,85</td><td>devolvida</td><td class="n">0,00</td><td class="n">987,50</td></tr>
+<tr><td>6</td><td class="n">2,40</td><td>ganhou</td><td class="n">+28,00</td><td class="n">1.015,50</td></tr>
+<tr><td>7</td><td class="n">1,80</td><td>perdeu</td><td class="n">−20,00</td><td class="n">995,50</td></tr>
+<tr><td>8</td><td class="n">1,90</td><td>meio perdido</td><td class="n">−10,00</td><td class="n">985,50</td></tr>
+</tbody>
+</table>
+</div>
+<p><strong>Yield.</strong> O lucro foi de −R$ 14,50 sobre R$ 140 apostados, já que a devolvida não conta. Yield = −14,50 ÷ 140 ≈ −10,4%. É o número que diz quanto cada real apostado rendeu e o único que permite comparar meses com stakes diferentes.</p>
+<p><strong>ROI da banca.</strong> O mesmo lucro dividido pela banca inicial: −14,50 ÷ 1.000 = −1,45%. Ele mostra o quanto a banca encolheu, mas depende do tamanho da stake. Muitos sites chamam de ROI o que aqui é yield, então confira qual divisão a sua planilha faz antes de comparar números com alguém.</p>
+<p><strong>Maior queda.</strong> A banca chegou a R$ 1.018 depois da primeira aposta e caiu para R$ 978 depois da terceira, uma queda de R$ 40, ou 3,9% do pico. Essa conta, chamada de drawdown, mostra a pior fase pela qual você já passou, e é ela que testa se a stake cabe na banca.</p>
+<p><strong>Resultado esperado.</strong> Com margem de 5%, as sete apostas liquidadas deveriam perder em média 140 × 0,0476 ≈ R$ 6,67. O resultado real foi R$ 7,83 pior que isso.</p>
+
+<h2>Por que poucas apostas não dizem nada</h2>
+<p>A diferença de R$ 7,83 no exemplo não quer dizer que essas apostas foram piores que a média, e a planilha online mostra por quê. Ela calcula também o desvio padrão do lucro, a medida de quanto o resultado costuma variar só por sorte. Nas oito apostas do exemplo, ele é de R$ 52,13, quase sete vezes a diferença encontrada.</p>
+<p>Um caso mais longo deixa isso claro. Imagine 100 apostas de R$ 10 com odd 1,90 em eventos de 50%, como as duas pontas de um <a href="../over-under/">over/under</a> equilibrado. A perda esperada é de R$ 50, e o desvio padrão é de R$ 95. Isso quer dizer que terminar entre −R$ 240 e +R$ 140 está dentro da variação comum, sem habilidade nenhuma. Pela distribuição binomial, quem aposta assim fecha as 100 apostas no lucro em cerca de 31% das vezes, porque basta acertar 53.</p>
+<p>Por isso um mês positivo na planilha não prova que o método funciona, e um mês negativo não prova que ele quebrou. Se o seu yield estiver dentro de dois desvios do esperado, a explicação mais simples é a sorte. Para sair dessa faixa por mérito seria preciso registrar centenas ou milhares de apostas, e mesmo assim o mercado já tenta colocar nas odds a mesma informação que você usa.</p>
+
+<h2>O que a planilha não faz</h2>
+<p>Ela não escolhe apostas, não prevê resultados e não melhora a odd. Cada real apostado continua carregando a margem da casa, e a planilha só deixa essa perda à vista. Se o total apostado no mês cresce enquanto o yield fica parecido, o prejuízo em reais cresce junto, e é isso que vale olhar primeiro.</p>
+<p>No Brasil, a <a href="https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/mpv/mpv1394.htm" rel="noopener">Medida Provisória nº 1.394, de 25 de setembro de 2026</a>, proíbe a exploração, a oferta, a intermediação e a publicidade de apostas de quota fixa, incluindo as esportivas. A planilha vale para revisar o que você já apostou e para decidir parar.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Como fazer uma planilha de gestão de banca?</h3>
+<p>Crie uma linha por aposta com data, evento, mercado, odd, stake e resultado. Depois some o lucro de cada linha, acompanhe a banca acumulada e divida o lucro pelo total apostado para ter o yield. As fórmulas prontas para o Excel estão nesta página.</p>
+<h3>Onde baixar uma planilha de gestão de banca grátis?</h3>
+<p>Nesta página há um modelo em CSV, separado por ponto e vírgula e com vírgula decimal, que abre direto no Excel configurado para o Brasil e pode ser importado no Google Planilhas. A planilha online da página também exporta os seus dados no mesmo formato.</p>
+<h3>Qual a diferença entre ROI e yield nas apostas?</h3>
+<p>O yield é o lucro dividido pelo total apostado e mostra quanto cada real apostado rendeu. O ROI da banca é o lucro dividido pela banca inicial. Muita gente usa ROI no sentido de yield, então vale conferir qual conta a planilha faz.</p>
+<h3>Planilha de gestão de banca dá lucro?</h3>
+<p>Não. A planilha só mede o que já aconteceu. Com odd 1,90 dos dois lados de um jogo equilibrado, cada real apostado perde 5 centavos em média, e anotar as apostas não muda essa conta. O que ela faz é mostrar o prejuízo real, sem depender da memória.</p>
+
+<p class="note">18+. Uma planilha mostra o prejuízo, mas não o evita. Se apostar deixou de ser dinheiro que você pode perder, procure ajuda em <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  var CHAVE = "planilha-gestao-de-banca-v1";
+  var RES = ["pendente", "ganhou", "perdeu", "meio ganho", "meio perdido", "devolvida"];
+  var EXEMPLO = [
+    ["2026-12-01", "Jogo 1", "Over 2,5 gols", 1.90, 20, "ganhou"],
+    ["2026-12-02", "Jogo 2", "Resultado final", 2.10, 20, "perdeu"],
+    ["2026-12-03", "Jogo 3", "Ambos marcam", 1.75, 20, "perdeu"],
+    ["2026-12-04", "Jogo 4", "Handicap asiático -0,75", 1.95, 20, "meio ganho"],
+    ["2026-12-05", "Jogo 5", "Handicap asiático 0", 1.85, 20, "devolvida"],
+    ["2026-12-06", "Jogo 6", "Resultado final", 2.40, 20, "ganhou"],
+    ["2026-12-07", "Jogo 7", "Under 2,5 gols", 1.80, 20, "perdeu"],
+    ["2026-12-08", "Jogo 8", "Handicap asiático -0,25", 1.90, 20, "meio perdido"]
+  ];
+  function $(id) { return document.getElementById(id); }
+
+  function lucroDe(r) {
+    var s = r.stake, o = r.odd;
+    switch (r.resultado) {
+      case "ganhou": return s * (o - 1);
+      case "perdeu": return -s;
+      case "meio ganho": return s * (o - 1) / 2;
+      case "meio perdido": return -s / 2;
+      case "devolvida": return 0;
+      default: return null;
+    }
+  }
+  function resumo(linhas, bancaIni, margemPct) {
+    var m = margemPct / 100, apostado = 0, lucro = 0, esp = 0, vari = 0;
+    var banca = bancaIni, pico = bancaIni, queda = 0, quedaPct = 0, n = 0, g = 0, saldo = [];
+    linhas.forEach(function (r) {
+      var l = lucroDe(r);
+      if (l === null) { saldo.push(null); return; }
+      lucro += l; banca += l; saldo.push(banca);
+      if (banca > pico) pico = banca;
+      if (pico - banca > queda) { queda = pico - banca; quedaPct = queda / pico; }
+      if (r.resultado === "devolvida") return;
+      n++; apostado += r.stake;
+      if (r.resultado === "ganhou" || r.resultado === "meio ganho") g++;
+      var p = 1 / (r.odd * (1 + m));
+      esp += r.stake * (p * r.odd - 1);
+      vari += p * (1 - p) * Math.pow(r.stake * r.odd, 2);
+    });
+    var dp = Math.sqrt(vari);
+    return { n: n, apostado: apostado, lucro: lucro, yld: apostado ? lucro / apostado : 0, roi: bancaIni ? lucro / bancaIni : 0,
+      banca: banca, queda: queda, quedaPct: quedaPct, esperado: esp, dp: dp, z: dp ? (lucro - esp) / dp : 0,
+      acerto: n ? g / n : 0, saldo: saldo };
+  }
+
+  var estado = { bancaIni: 1000, margem: 5, linhas: [] };
+  try { var salvo = JSON.parse(localStorage.getItem(CHAVE)); if (salvo && salvo.linhas) estado = salvo; } catch (e) {}
+  function salvar() { try { localStorage.setItem(CHAVE, JSON.stringify(estado)); } catch (e) {} }
+
+  var fmt = new Intl.NumberFormat("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  function reais(v) { return (v < 0 ? "−R$ " : "R$ ") + fmt.format(Math.abs(v)); }
+  function sinal(v) { return (v > 0 ? "+" : v < 0 ? "−" : "") + fmt.format(Math.abs(v)); }
+  function pct(v) { return (v < 0 ? "−" : "") + fmt.format(Math.abs(v) * 100).replace(/,(\d)0$/, ",$1") + "%"; }
+  function num(t) {
+    t = String(t || "").trim().replace(/\s/g, "");
+    if (t.indexOf(",") >= 0) t = t.replace(/\./g, "").replace(",", ".");
+    return parseFloat(t);
+  }
+  function opcoes(sel, atual) {
+    RES.forEach(function (r) { var o = document.createElement("option"); o.value = r; o.textContent = r; if (r === atual) o.selected = true; sel.appendChild(o); });
+  }
+  function cel(tr, txt, cls) { var td = document.createElement("td"); td.textContent = txt; if (cls) td.className = cls; tr.appendChild(td); return td; }
+  function dataBr(d) { var m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(d || ""); return m ? m[3] + "/" + m[2] + "/" + m[1] : (d || ""); }
+  function dataIso(d) { var m = /^(\d{2})\/(\d{2})\/(\d{4})$/.exec(d || ""); return m ? m[3] + "-" + m[2] + "-" + m[1] : (d || ""); }
+
+  function desenhar() {
+    var r = resumo(estado.linhas, estado.bancaIni, estado.margem);
+    var tb = $("lista").tBodies[0]; tb.textContent = "";
+    estado.linhas.forEach(function (l, i) {
+      var tr = document.createElement("tr");
+      cel(tr, String(i + 1)); cel(tr, dataBr(l.data)); cel(tr, [l.evento, l.mercado].filter(Boolean).join(" · "));
+      cel(tr, fmt.format(l.odd), "n"); cel(tr, fmt.format(l.stake), "n");
+      var td = document.createElement("td"); var sel = document.createElement("select");
+      sel.setAttribute("aria-label", "Resultado da aposta " + (i + 1)); opcoes(sel, l.resultado);
+      sel.addEventListener("change", function () { l.resultado = sel.value; salvar(); desenhar(); });
+      td.appendChild(sel); tr.appendChild(td);
+      var lu = lucroDe(l); cel(tr, lu === null ? "" : sinal(lu), "n");
+      cel(tr, r.saldo[i] === null ? "" : fmt.format(r.saldo[i]), "n");
+      var tdx = document.createElement("td"); var bx = document.createElement("button"); bx.type = "button"; bx.textContent = "×";
+      bx.setAttribute("aria-label", "Remover aposta " + (i + 1));
+      bx.addEventListener("click", function () { estado.linhas.splice(i, 1); salvar(); desenhar(); });
+      tdx.appendChild(bx); tr.appendChild(tdx); tb.appendChild(tr);
+    });
+    var itens = [
+      [reais(r.lucro), "lucro"], [pct(r.yld), "yield (lucro ÷ apostado)"], [pct(r.roi), "ROI da banca"],
+      [reais(r.banca), "banca atual"], [reais(r.queda) + " (" + pct(r.quedaPct) + ")", "maior queda desde o pico"], [reais(r.apostado), "total apostado em " + r.n + " apostas"]
+    ];
+    var p = $("painel"); p.textContent = "";
+    itens.forEach(function (it) { var d = document.createElement("div"); var b = document.createElement("b"); b.textContent = it[0]; var s = document.createElement("span"); s.textContent = it[1]; d.appendChild(b); d.appendChild(s); p.appendChild(d); });
+    var t = [];
+    if (r.n === 0) {
+      t.push("Adicione apostas liquidadas para ver o resultado comparado com o esperado.");
+    } else {
+      t.push("Pela margem de " + fmt.format(estado.margem).replace(/,00$/, "") + "%, o esperado para essas " + r.n + " apostas era " + reais(r.esperado) + ". O resultado real foi " + reais(r.lucro) + ", diferença de " + sinal(r.lucro - r.esperado) + ".");
+      t.push("O desvio padrão é de " + reais(r.dp) + ", então a diferença equivale a " + fmt.format(Math.abs(r.z)) + " desvio" + (Math.abs(r.z) >= 2 ? "s" : "") + " " + (r.z >= 0 ? "acima" : "abaixo") + " do esperado. " +
+        (Math.abs(r.z) < 2 ? "Isso cabe na variação normal da sorte." : "É uma diferença grande, mas ainda pode ser sorte, e um erro de anotação também produz isso."));
+      t.push("Taxa de acerto: " + pct(r.acerto) + ".");
+    }
+    var le = $("leitura"); le.textContent = "";
+    t.forEach(function (x) { var pp = document.createElement("p"); pp.textContent = x; le.appendChild(pp); });
+    grafico([estado.bancaIni].concat(r.saldo.filter(function (v) { return v !== null; })));
+  }
+  function grafico(v) {
+    var svg = $("grafico"), ns = "http://www.w3.org/2000/svg"; svg.textContent = "";
+    if (v.length < 2) return;
+    var mi = Math.min.apply(null, v), ma = Math.max.apply(null, v); if (ma === mi) { ma += 1; mi -= 1; }
+    function y(x) { return 110 - (x - mi) / (ma - mi) * 100; }
+    var base = document.createElementNS(ns, "line");
+    base.setAttribute("x1", 0); base.setAttribute("x2", 600); base.setAttribute("y1", y(v[0])); base.setAttribute("y2", y(v[0]));
+    base.setAttribute("stroke", "#ffffff"); base.setAttribute("stroke-opacity", "0.4"); base.setAttribute("stroke-dasharray", "4 4");
+    svg.appendChild(base);
+    var pts = v.map(function (b, i) { return (i / (v.length - 1) * 600).toFixed(1) + "," + y(b).toFixed(1); }).join(" ");
+    var pl = document.createElementNS(ns, "polyline");
+    pl.setAttribute("points", pts); pl.setAttribute("fill", "none"); pl.setAttribute("stroke", "#FFD400"); pl.setAttribute("stroke-width", "2.5");
+    pl.setAttribute("vector-effect", "non-scaling-stroke"); svg.appendChild(pl);
+  }
+
+  function csvCampo(x) { x = String(x); return /[;"\n]/.test(x) ? '"' + x.replace(/"/g, '""') + '"' : x; }
+  function exportar() {
+    var r = resumo(estado.linhas, estado.bancaIni, estado.margem);
+    var linhas = ["data;evento;mercado;odd;stake;resultado;lucro;banca"];
+    estado.linhas.forEach(function (l, i) {
+      var lu = lucroDe(l);
+      linhas.push([dataBr(l.data), l.evento, l.mercado, fmt.format(l.odd).replace(/\./g, ""), fmt.format(l.stake).replace(/\./g, ""), l.resultado,
+        lu === null ? "" : fmt.format(lu).replace(/\./g, ""), r.saldo[i] === null ? "" : fmt.format(r.saldo[i]).replace(/\./g, "")].map(csvCampo).join(";"));
+    });
+    var blob = new Blob(["\ufeff" + linhas.join("\r\n") + "\r\n"], { type: "text/csv;charset=utf-8" });
+    var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "planilha-gestao-de-banca.csv";
+    document.body.appendChild(a); a.click(); setTimeout(function () { URL.revokeObjectURL(a.href); a.remove(); }, 500);
+  }
+  function lerCsv(texto) {
+    texto = texto.replace(/^\ufeff/, "");
+    var sep = texto.split(/\r?\n/)[0].indexOf(";") >= 0 ? ";" : ",";
+    var rows = [], row = [], f = "", q = false;
+    for (var i = 0; i < texto.length; i++) {
+      var c = texto[i];
+      if (q) { if (c === '"') { if (texto[i + 1] === '"') { f += '"'; i++; } else q = false; } else f += c; }
+      else if (c === '"') q = true;
+      else if (c === sep) { row.push(f); f = ""; }
+      else if (c === "\n") { row.push(f.replace(/\r$/, "")); rows.push(row); row = []; f = ""; }
+      else f += c;
+    }
+    if (f || row.length) { row.push(f.replace(/\r$/, "")); rows.push(row); }
+    var novas = [];
+    rows.slice(1).forEach(function (c) {
+      if (c.length < 6) return;
+      var odd = num(c[3]), stake = num(c[4]), res = String(c[5]).trim().toLowerCase();
+      if (!(odd > 1) || !(stake > 0)) return;
+      if (RES.indexOf(res) < 0) res = "pendente";
+      novas.push({ data: dataIso(c[0].trim()), evento: c[1].trim(), mercado: c[2].trim(), odd: odd, stake: stake, resultado: res });
+    });
+    return novas;
+  }
+
+  opcoes($("fRes"), "pendente");
+  (function () { var d = new Date(); function z(n) { return (n < 10 ? "0" : "") + n; } $("fData").value = d.getFullYear() + "-" + z(d.getMonth() + 1) + "-" + z(d.getDate()); })();
+  $("bancaIni").value = estado.bancaIni; $("margem").value = estado.margem;
+  $("bancaIni").addEventListener("input", function () { var v = num(this.value); if (v > 0) { estado.bancaIni = v; salvar(); desenhar(); } });
+  $("margem").addEventListener("input", function () { var v = num(this.value); if (v >= 0 && v <= 30) { estado.margem = v; salvar(); desenhar(); } });
+  $("nova").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var odd = num($("fOdd").value), stake = num($("fStake").value);
+    if (!(odd > 1) || !(stake > 0)) return;
+    estado.linhas.push({ data: $("fData").value, evento: $("fEvento").value.trim(), mercado: $("fMercado").value.trim(), odd: odd, stake: stake, resultado: $("fRes").value });
+    $("fEvento").value = ""; $("fMercado").value = "";
+    salvar(); desenhar();
+  });
+  $("bExport").addEventListener("click", exportar);
+  $("bImport").addEventListener("change", function () {
+    var arq = this.files && this.files[0]; if (!arq) return;
+    var fr = new FileReader();
+    fr.onload = function () {
+      var novas = lerCsv(String(fr.result));
+      if (!novas.length) { alert("Nenhuma aposta válida encontrada no arquivo."); return; }
+      estado.linhas = estado.linhas.concat(novas); salvar(); desenhar();
+    };
+    fr.readAsText(arq, "utf-8"); this.value = "";
+  });
+  $("bExemplo").addEventListener("click", function () {
+    if (estado.linhas.length && !confirm("Trocar as apostas atuais pelo exemplo?")) return;
+    estado.bancaIni = 1000; estado.margem = 5; $("bancaIni").value = 1000; $("margem").value = 5;
+    estado.linhas = EXEMPLO.map(function (x) { return { data: x[0], evento: x[1], mercado: x[2], odd: x[3], stake: x[4], resultado: x[5] }; });
+    salvar(); desenhar();
+  });
+  $("bLimpar").addEventListener("click", function () {
+    if (!confirm("Apagar todas as apostas deste navegador? Exporte um CSV antes se quiser guardar.")) return;
+    estado.linhas = []; salvar(); desenhar();
+  });
+  desenhar();
+})();
+</script>
+</body>
+</html>

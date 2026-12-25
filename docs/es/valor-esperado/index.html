@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Valor esperado fórmula: ejemplos con apuestas</title>
+<meta name="description" content="La fórmula del valor esperado suma cada resultado por su probabilidad. Calculadora, ejemplos con momios de futbol y por qué el margen deja el EV en negativo.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Valor esperado fórmula: ejemplos con apuestas">
+<meta property="og:description" content="La fórmula del valor esperado suma cada resultado por su probabilidad. Calculadora, ejemplos con momios de futbol y por qué el margen deja el EV en negativo.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Valor esperado fórmula: ejemplos con apuestas">
+<meta name="twitter:description" content="La fórmula del valor esperado suma cada resultado por su probabilidad. Calculadora, ejemplos con momios de futbol y por qué el margen deja el EV en negativo.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/cover.webp">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Valor esperado: fórmula, calculadora y ejemplos",
+      "description": "La fórmula del valor esperado suma cada resultado por su probabilidad. Calculadora, ejemplos con momios de futbol y por qué el margen deja el EV en negativo.",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/",
+      "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/cover.webp",
+      "inLanguage": "es-MX",
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "author": {"@type": "Organization", "name": "nucleusexecutorwinch"},
+      "publisher": {"@type": "Organization", "name": "nucleusexecutorwinch"}
+    },
+    {
+      "@type": "SoftwareApplication",
+      "name": "Calculadora de valor esperado",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Cualquiera con navegador",
+      "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/valor-esperado/",
+      "inLanguage": "es-MX",
+      "isAccessibleForFree": true,
+      "offers": {"@type": "Offer", "price": "0", "priceCurrency": "MXN"}
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Qué es el valor esperado?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Es el promedio que darían los resultados de un experimento si lo repitieras muchísimas veces. Se calcula multiplicando cada resultado por su probabilidad y sumando todo: E(X) = x1·p1 + x2·p2 + … + xn·pn."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Cómo calcular el valor esperado de una apuesta?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Con cuota decimal c, monto M y probabilidad p de que tu selección gane, el valor esperado es M·(p·c − 1). Con 100 pesos a +150 (cuota 2.50) y p = 38%, da 100·(0.38·2.50 − 1) = −5 pesos."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Qué significa valor esperado positivo?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Que p·c es mayor que 1: la probabilidad real de ganar supera la probabilidad que marca el precio. Depende por completo de que tu p sea más exacta que la del mercado, y a +150 cada punto de probabilidad mal estimado mueve el resultado 2.50 pesos por cada 100 apostados."}
+        },
+        {
+          "@type": "Question",
+          "name": "¿Valor esperado o esperanza matemática?",
+          "acceptedAnswer": {"@type": "Answer", "text": "Son el mismo concepto con dos nombres. En los libros de probabilidad se escribe E(X) o μ y se le llama esperanza matemática, media o valor esperado; en apuestas se abrevia EV, del inglés expected value."}
+        }
+      ]
+    }
+  ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+td.num, th.num { text-align: right; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+pre { background: #f4f1e8; padding: 0.8rem 1rem; overflow: auto; }
+code { font-family: ui-monospace, monospace; }
+form.calc { background: #f7f4ec; padding: 0.8rem 1rem; margin: 1rem 0; }
+form.calc label { display: block; margin: 0.55rem 0; }
+form.calc input, form.calc select { margin-top: 0.25rem; padding: 0.35rem; max-width: 100%; }
+.filas { display: grid; grid-template-columns: 1fr 1fr; gap: 0.3rem 0.8rem; }
+.filas input { width: 100%; box-sizing: border-box; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+.salida { background: #fff; border: 1px solid #ddd; padding: 0.2rem 0.8rem; margin-top: 0.8rem; }
+.salida p { margin: 0.55rem 0; }
+</style>
+<script data-goatcounter="https://gh-sites-stats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<p class="meta"><a href="../">Páginas en español</a> · actualizado el 25 de diciembre de 2026</p>
+<h1>Valor esperado: fórmula, calculadora y ejemplos</h1>
+<p>La fórmula del valor esperado es E(X) = x<sub>1</sub>·p<sub>1</sub> + x<sub>2</sub>·p<sub>2</sub> + … + x<sub>n</sub>·p<sub>n</sub>: multiplicas cada resultado posible por su probabilidad y sumas. En una apuesta, eso se reduce a monto × (probabilidad × cuota − 1), y con los momios que ofrece el mercado el número casi siempre sale negativo por el margen que trae el precio.</p>
+<p>Abajo tienes dos calculadoras, una para cualquier tabla de resultados y otra para una apuesta de futbol, y ejemplos con momios inventados para que veas de dónde sale cada peso.</p>
+<img src="cover.webp" alt="Valor esperado fórmula: balanza de probabilidades sobre un campo de futbol" width="1200" height="675">
+
+<h2>Qué es el valor esperado</h2>
+<p>El valor esperado es el promedio de un resultado al azar si repitieras la misma situación una enorme cantidad de veces. No es el resultado más probable ni el que va a salir la próxima vez. Un dado normal tiene valor esperado 3.5, aunque ningún lanzamiento da 3.5. Es el promedio al que se acercan muchos lanzamientos seguidos.</p>
+<p>La cuenta del dado es (1 + 2 + 3 + 4 + 5 + 6) × 1/6 = 21/6 = 3.5. Cada cara vale su número y tiene la misma probabilidad, así que el valor esperado coincide con el promedio simple de las seis caras. Cuando las probabilidades son distintas, cada resultado pesa según su probabilidad, y eso es todo lo que hace la fórmula.</p>
+
+<h2>Valor esperado o esperanza matemática: el mismo número</h2>
+<p>Valor esperado, esperanza matemática, media de la variable aleatoria y EV (de <em>expected value</em>) son nombres del mismo concepto. En los libros se escribe E(X) o μ. Para una variable discreta, la que toma valores sueltos como el número de goles o lo que cobras en una apuesta, la definición es la suma de arriba; para una variable continua la suma se cambia por una integral, E(X) = ∫ x·f(x) dx, donde f es la función de densidad.</p>
+<p>Una propiedad que usarás seguido es la linealidad: E(aX + b) = a·E(X) + b, y el valor esperado de una suma es la suma de los valores esperados. Si haces diez apuestas con EV de −5 pesos cada una, el valor esperado del total es −50 pesos, sin importar si los partidos tienen algo que ver entre sí. La definición y esta propiedad, con su demostración, están en el capítulo de valor esperado del libro abierto <a href="https://espanol.libretexts.org/Bookshelves/Estadisticas/Teoria_de_Probabilidad/Libro%3A_Probabilidad_Introductoria_(Grinstead_y_Snell)/06%3A_Valor_esperado_y_varianza/6.01%3A_Valor_esperado_de_variables_aleatorias_discretas" rel="noopener">Probabilidad introductoria de Grinstead y Snell</a>.</p>
+
+<h2>Calculadora de valor esperado para cualquier tabla</h2>
+<p>Escribe hasta cinco resultados con su probabilidad en porcentaje. Las ganancias van en positivo y las pérdidas con signo menos. Las probabilidades tienen que sumar 100%, porque la fórmula supone que estás listando todo lo que puede pasar.</p>
+<form class="calc" id="tabla">
+<div class="filas">
+<span>Resultado (pesos)</span><span>Probabilidad (%)</span>
+<input id="x1" type="text" inputmode="decimal" value="40" aria-label="Resultado 1" autocomplete="off"><input id="p1" type="text" inputmode="decimal" value="16.6667" aria-label="Probabilidad 1" autocomplete="off">
+<input id="x2" type="text" inputmode="decimal" value="-10" aria-label="Resultado 2" autocomplete="off"><input id="p2" type="text" inputmode="decimal" value="83.3333" aria-label="Probabilidad 2" autocomplete="off">
+<input id="x3" type="text" inputmode="decimal" value="" aria-label="Resultado 3" autocomplete="off"><input id="p3" type="text" inputmode="decimal" value="" aria-label="Probabilidad 3" autocomplete="off">
+<input id="x4" type="text" inputmode="decimal" value="" aria-label="Resultado 4" autocomplete="off"><input id="p4" type="text" inputmode="decimal" value="" aria-label="Probabilidad 4" autocomplete="off">
+<input id="x5" type="text" inputmode="decimal" value="" aria-label="Resultado 5" autocomplete="off"><input id="p5" type="text" inputmode="decimal" value="" aria-label="Probabilidad 5" autocomplete="off">
+</div>
+<div class="acciones">
+<button type="submit">Calcular valor esperado</button>
+<button type="button" id="ej-dado">Ejemplo del dado</button>
+</div>
+<div id="salida-tabla" class="salida" aria-live="polite"></div>
+</form>
+<noscript><p>Sin JavaScript, el ejemplo queda así: 40 × 1/6 + (−10) × 5/6 = −10/6, unos −1.67 pesos por juego.</p></noscript>
+
+<h2>Cómo calcular el valor esperado paso a paso</h2>
+<p>Toma un juego con un dado: si sale 6 te pagan 40 pesos y con cualquier otra cara pierdes 10. Primero listas los resultados posibles (+40 y −10), luego la probabilidad de cada uno (1/6 y 5/6), después multiplicas cada par y al final sumas.</p>
+<pre><code>E = 40 × 1/6 + (−10) × 5/6
+  = 40/6 − 50/6
+  = −10/6 ≈ −1.67 pesos por juego</code></pre>
+<p>Juego por juego vas a ver +40 o −10, nunca −1.67. En 600 juegos el valor esperado del saldo es −1,000 pesos, aunque la suerte puede dejarte bastante arriba o abajo de esa cifra; mientras más juegues, más se acerca tu promedio por juego a −1.67. Para que el juego quedara parejo, el premio del 6 tendría que ser de 50 pesos: 50/6 − 50/6 = 0.</p>
+<p>Casi todos los errores vienen de mezclar el pago total con la ganancia neta, o de olvidar un resultado, y entonces las probabilidades ya no suman 1. Si escribes el resultado como "lo que cambió tu saldo", ganancia positiva y pérdida negativa, la suma sale bien.</p>
+
+<h2>Valor esperado de una apuesta de futbol</h2>
+<p>Una apuesta simple tiene dos resultados. Si gana, tu saldo sube monto × (cuota − 1); si pierde, baja el monto. Con cuota decimal c, monto M y probabilidad p de que gane:</p>
+<pre><code>EV = p × M × (c − 1) − (1 − p) × M
+   = M × (p × c − 1)</code></pre>
+<p>El momio americano se pasa a cuota decimal así: +150 es 1 + 150/100 = 2.50 y −110 es 1 + 100/110 ≈ 1.909. Si te hace falta convertir otro formato, usa el <a href="../convertidor-de-momios/">convertidor de momios</a>, y si quieres repasar qué significa cada signo, la guía de <a href="../momios/">cómo leer los momios</a> lo explica desde cero.</p>
+<form class="calc" id="apuesta">
+<label>Formato
+<select id="formato">
+<option value="americano" selected>Americano (+150, -110)</option>
+<option value="decimal">Decimal (2.50, 1.91)</option>
+</select>
+</label>
+<label>Momio o cuota
+<input id="precio" type="text" inputmode="decimal" value="+150" autocomplete="off">
+</label>
+<label>Monto en pesos
+<input id="monto" type="text" inputmode="decimal" value="100" autocomplete="off">
+</label>
+<label>Tu probabilidad de que gane (%)
+<input id="prob" type="text" inputmode="decimal" value="37.73" autocomplete="off">
+</label>
+<div class="acciones">
+<button type="submit">Calcular EV</button>
+<button type="button" id="ej-local">Ejemplo: local a +150, 37.73%</button>
+<button type="button" id="ej-total">Ejemplo: -110 a 50%</button>
+</div>
+<div id="salida-apuesta" class="salida" aria-live="polite"></div>
+</form>
+<noscript><p>Sin JavaScript, el ejemplo queda así: 100 pesos a +150 con probabilidad de 37.73% dan 100 × (0.3773 × 2.50 − 1), unos −5.68 pesos.</p></noscript>
+<p>La calculadora también te da la probabilidad de equilibrio, 1/c. Es la probabilidad con la que el EV queda exactamente en cero; a +150 es 40%. Si crees que el equipo gana menos seguido que eso, el EV es negativo.</p>
+
+<h2>Valor esperado ejemplos con momios de un partido</h2>
+<p>Imagina un partido con estos momios en el mercado de resultado final, el de las <a href="../1x2-apuestas/">apuestas 1X2</a>. Los precios son de ejemplo y no salen de ninguna casa ni de ningún partido real.</p>
+<div class="scroll">
+<table>
+<caption>Momios de ejemplo, probabilidad que marcan y EV por cada 100 pesos</caption>
+<thead>
+<tr><th>Resultado</th><th>Momio (cuota)</th><th class="num">Probabilidad del precio</th><th class="num">EV con la probabilidad sin margen</th></tr>
+</thead>
+<tbody>
+<tr><td>Local</td><td>+150 (2.50)</td><td class="num">40.00%</td><td class="num">−5.68</td></tr>
+<tr><td>Empate</td><td>+230 (3.30)</td><td class="num">30.30%</td><td class="num">−5.68</td></tr>
+<tr><td>Visita</td><td>+180 (2.80)</td><td class="num">35.71%</td><td class="num">−5.68</td></tr>
+<tr><td>Suma</td><td></td><td class="num">106.02%</td><td></td></tr>
+</tbody>
+</table>
+</div>
+<p>Las tres probabilidades del precio (1/cuota) suman 106.02%, y un partido no puede tener más de 100% de resultados posibles. Ese 6.02% de sobra es el margen de la línea. Si le quitas el margen repartiéndolo en proporción, dividiendo cada probabilidad entre 1.0602, quedan 37.73%, 28.58% y 33.69%. Con esas cifras, 100 pesos al local valen 100 × (0.3773 × 2.50 − 1) ≈ −5.68 pesos.</p>
+<p>Lo curioso es que con ese reparto proporcional las tres apuestas tienen el mismo EV, 1/1.0602 − 1 ≈ −5.68%. El reparto proporcional es solo una forma de estimar; no hay una sola manera aceptada de quitar el margen, y ninguna te dice la probabilidad verdadera del partido. Lo que sí es seguro es la suma: si repartieras un monto entre los tres resultados en proporción a la probabilidad que marca cada precio, cobrarías lo mismo pase lo que pase y perderías justo ese 5.68% del total.</p>
+<p>Lo mismo pasa en un total de goles. En un <a href="../over-under/">over/under</a> con −110 en los dos lados, cada lado marca 52.38%. Si el partido de verdad fuera 50 y 50, 110 pesos a −110 tendrían EV de 0.5 × 210 − 110 = −5 pesos, o −4.55% del monto. Con la <a href="../calculadora-de-momios/">calculadora de momios y margen</a> puedes revisar la suma de cualquier línea antes de hacer la cuenta del EV.</p>
+
+<h2>Valor esperado positivo: cuándo existe y qué tan frágil es</h2>
+<p>El EV es positivo cuando p × c > 1, es decir, cuando la probabilidad real de que gane tu selección es mayor que la probabilidad de equilibrio que marca el precio. En el papel es fácil: si el local a +150 ganara el 42% de las veces, 100 pesos tendrían EV de +5. El problema es que nadie te da ese 42%; lo tienes que estimar tú, y tu estimación compite contra un precio que ya trae el margen encima.</p>
+<div class="scroll">
+<table>
+<caption>EV de 100 pesos a +150 (cuota 2.50) según la probabilidad que uses</caption>
+<thead>
+<tr><th class="num">Probabilidad de que gane</th><th class="num">EV en pesos</th></tr>
+</thead>
+<tbody>
+<tr><td class="num">36%</td><td class="num">−10.00</td></tr>
+<tr><td class="num">38%</td><td class="num">−5.00</td></tr>
+<tr><td class="num">40%</td><td class="num">0.00</td></tr>
+<tr><td class="num">42%</td><td class="num">+5.00</td></tr>
+<tr><td class="num">44%</td><td class="num">+10.00</td></tr>
+</tbody>
+</table>
+</div>
+<p>Cada punto de probabilidad mueve el EV 2.50 pesos por cada 100, el mismo número que la cuota. Un error de cuatro puntos, de 38% a 42%, cambia una apuesta de −5 a +5. Si tu estimación sale de una corazonada o de mirar los últimos tres partidos, ese margen de error es fácil de alcanzar, y por eso un EV positivo calculado en casa no prueba nada hasta que tus probabilidades acierten de forma medible en cientos de partidos.</p>
+
+<h2>Lo que el valor esperado no te dice</h2>
+<p>El EV es un promedio de largo plazo, no una promesa para el sábado. Una apuesta de 100 pesos a +150 termina en +150 o en −100; el −5.68 solo aparece como promedio de muchísimas apuestas parecidas. En pocas apuestas la suerte pesa mucho más que el EV, para bien o para mal, y una racha buena no demuestra que tu EV sea positivo.</p>
+<p>Tampoco hay sistema de montos que lo arregle. Como el valor esperado de una suma es la suma de los valores esperados, subir el monto después de perder solo aplica el mismo EV negativo a más pesos, y repartir el dinero entre varios partidos solo junta varios EV negativos. Con momios del mercado y sin una ventaja comprobada, lo que puedes esperar a la larga es perder, en promedio, una parte de todo lo que apuestes, y esa parte crece con el margen del precio.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Qué es el valor esperado?</h3>
+<p>Es el promedio que darían los resultados de un experimento si lo repitieras muchísimas veces. Se calcula multiplicando cada resultado por su probabilidad y sumando todo: E(X) = x1·p1 + x2·p2 + … + xn·pn.</p>
+<h3>¿Cómo calcular el valor esperado de una apuesta?</h3>
+<p>Con cuota decimal c, monto M y probabilidad p de que tu selección gane, el valor esperado es M·(p·c − 1). Con 100 pesos a +150 (cuota 2.50) y p = 38%, da 100·(0.38·2.50 − 1) = −5 pesos.</p>
+<h3>¿Qué significa valor esperado positivo?</h3>
+<p>Que p·c es mayor que 1: la probabilidad real de ganar supera la probabilidad que marca el precio. Depende por completo de que tu p sea más exacta que la del mercado, y a +150 cada punto de probabilidad mal estimado mueve el resultado 2.50 pesos por cada 100 apostados.</p>
+<h3>¿Valor esperado o esperanza matemática?</h3>
+<p>Son el mismo concepto con dos nombres. En los libros de probabilidad se escribe E(X) o μ y se le llama esperanza matemática, media o valor esperado; en apuestas se abrevia EV, del inglés expected value.</p>
+
+<p class="note">18+. El valor esperado de apostar con momios del mercado es negativo, y ninguna fórmula lo cambia. Si apostar deja de ser dinero que puedes perder, busca ayuda en <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  // EV-CORE-START
+  function num(raw) {
+    var s = String(raw).trim().replace(/\s/g, "").replace(/−/g, "-").replace(/,/g, "");
+    if (s === "") return null;
+    if (!/^[+-]?\d*\.?\d+$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  function cuotaDe(formato, raw) {
+    var v = num(raw);
+    if (v === null || isNaN(v)) return NaN;
+    if (formato === "decimal") return v > 1 ? v : NaN;
+    if (v >= 100) return 1 + v / 100;
+    if (v <= -100) return 1 + 100 / (-v);
+    return NaN;
+  }
+  function evTabla(filas) {
+    var e = 0, sp = 0;
+    for (var i = 0; i < filas.length; i++) {
+      e += filas[i][0] * filas[i][1] / 100;
+      sp += filas[i][1];
+    }
+    return {ev: e, sumaP: sp};
+  }
+  function evApuesta(c, monto, pPct) {
+    var p = pPct / 100;
+    return {
+      ev: monto * (p * c - 1),
+      evPct: (p * c - 1) * 100,
+      equilibrio: 100 / c,
+      ganancia: monto * (c - 1)
+    };
+  }
+  // EV-CORE-END
+  function f2(v) {
+    var r = (v < 0 ? -1 : 1) * Math.round(Math.abs(v) * 100) / 100;
+    if (r === 0) r = 0;
+    return (r > 0 ? "+" : r < 0 ? "−" : "") + Math.abs(r).toLocaleString("es-MX", {minimumFractionDigits: 2, maximumFractionDigits: 2});
+  }
+  function mx(v) { return v.toLocaleString("es-MX", {minimumFractionDigits: 2, maximumFractionDigits: 2}); }
+  function pc(v) { return v.toLocaleString("es-MX", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + "%"; }
+  function tabla() {
+    var out = document.getElementById("salida-tabla");
+    var filas = [];
+    for (var i = 1; i <= 5; i++) {
+      var x = num(document.getElementById("x" + i).value);
+      var p = num(document.getElementById("p" + i).value);
+      if (x === null && p === null) continue;
+      if (x === null || p === null || isNaN(x) || isNaN(p) || p < 0 || p > 100) {
+        out.innerHTML = "<p>Revisa la fila " + i + ": cada resultado necesita un número y una probabilidad entre 0 y 100.</p>";
+        return;
+      }
+      filas.push([x, p]);
+    }
+    if (!filas.length) { out.innerHTML = "<p>Escribe al menos un resultado con su probabilidad.</p>"; return; }
+    var r = evTabla(filas);
+    var html = "<p><strong>Valor esperado: " + f2(r.ev) + " pesos</strong> por cada vez que se repite la situación.</p>";
+    if (Math.abs(r.sumaP - 100) > 0.01) {
+      html += "<p>Las probabilidades suman " + pc(r.sumaP) + ", no 100%. Falta algún resultado o alguna probabilidad está mal, así que el número de arriba no es un valor esperado válido.</p>";
+    }
+    out.innerHTML = html;
+  }
+  function apuesta() {
+    var out = document.getElementById("salida-apuesta");
+    var c = cuotaDe(document.getElementById("formato").value, document.getElementById("precio").value);
+    var m = num(document.getElementById("monto").value);
+    var p = num(document.getElementById("prob").value);
+    if (isNaN(c)) { out.innerHTML = "<p>El momio no es válido. En americano escribe 100 o más, con signo + o −; en decimal, una cuota mayor que 1.</p>"; return; }
+    if (m === null || isNaN(m) || m <= 0) { out.innerHTML = "<p>Escribe un monto mayor que cero.</p>"; return; }
+    if (p === null || isNaN(p) || p < 0 || p > 100) { out.innerHTML = "<p>La probabilidad va de 0 a 100.</p>"; return; }
+    var r = evApuesta(c, m, p);
+    out.innerHTML =
+      "<p>Cuota decimal: " + c.toFixed(3) + ". Si gana, tu saldo sube " + mx(r.ganancia) + " pesos; si pierde, baja " + mx(m) + ".</p>" +
+      "<p><strong>Valor esperado: " + f2(r.ev) + " pesos</strong> (" + f2(r.evPct) + "% del monto).</p>" +
+      "<p>Probabilidad de equilibrio: " + pc(r.equilibrio) + ". Con menos que eso, el EV es negativo.</p>";
+  }
+  document.getElementById("tabla").addEventListener("submit", function (e) { e.preventDefault(); tabla(); });
+  document.getElementById("apuesta").addEventListener("submit", function (e) { e.preventDefault(); apuesta(); });
+  document.getElementById("ej-dado").addEventListener("click", function () {
+    var v = [["40", "16.6667"], ["-10", "83.3333"], ["", ""], ["", ""], ["", ""]];
+    for (var i = 0; i < 5; i++) {
+      document.getElementById("x" + (i + 1)).value = v[i][0];
+      document.getElementById("p" + (i + 1)).value = v[i][1];
+    }
+    tabla();
+  });
+  document.getElementById("ej-local").addEventListener("click", function () {
+    document.getElementById("formato").value = "americano";
+    document.getElementById("precio").value = "+150";
+    document.getElementById("monto").value = "100";
+    document.getElementById("prob").value = "37.73";
+    apuesta();
+  });
+  document.getElementById("ej-total").addEventListener("click", function () {
+    document.getElementById("formato").value = "americano";
+    document.getElementById("precio").value = "-110";
+    document.getElementById("monto").value = "110";
+    document.getElementById("prob").value = "50";
+    apuesta();
+  });
+  tabla();
+  apuesta();
+})();
+</script>
+</body>
+</html>

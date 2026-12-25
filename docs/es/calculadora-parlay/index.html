@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calculadora de momios parlay: pago y probabilidad</title>
+<meta name="description" content="Calculadora de momios parlay: multiplica los momios americanos o decimales de cada selección y te da el pago, la probabilidad y el margen que se acumula.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Calculadora de momios parlay: pago y probabilidad">
+<meta property="og:description" content="Calculadora de momios parlay: multiplica los momios americanos o decimales de cada selección y te da el pago, la probabilidad y el margen que se acumula.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="es_MX">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Calculadora de momios parlay: pago y probabilidad">
+<meta name="twitter:description" content="Calculadora de momios parlay: multiplica los momios americanos o decimales de cada selección y te da el pago, la probabilidad y el margen que se acumula.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/cover.webp">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "SoftwareApplication",
+   "name": "Calculadora de momios parlay",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Navegador web",
+   "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/",
+   "inLanguage": "es-MX",
+   "description": "Calculadora de momios parlay: multiplica los momios americanos o decimales de cada selección y te da el pago, la probabilidad y el margen que se acumula.",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "MXN"
+   }
+  },
+  {
+   "@type": "Article",
+   "headline": "Calculadora de momios parlay: pago y probabilidad",
+   "description": "Calculadora de momios parlay: multiplica los momios americanos o decimales de cada selección y te da el pago, la probabilidad y el margen que se acumula.",
+   "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/",
+   "inLanguage": "es-MX",
+   "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/es/calculadora-parlay/cover.webp",
+   "dateModified": "2026-12-25",
+   "author": {
+    "@type": "Organization",
+    "name": "nucleusexecutorwinch"
+   }
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "¿Cómo se calcula un parlay con momios americanos?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Pasa cada momio a cuota decimal: +A es 1 + A/100 y -A es 1 + 100/A. Multiplica todas las cuotas y luego multiplica por el monto. Con -110 y +150, 100 pesos pagan 477.27, que como momio americano es +377.27."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cómo se suman las cuotas de las apuestas combinadas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "No se suman, se multiplican. Con 1.91 y 2.50 la cuota combinada es 4.775, no 4.41. Cada selección reinvierte completo lo que cobrarías con la anterior, y por eso el pago crece como un producto."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Cuánto paga un parlay de 3 selecciones a -110?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "La cuota es (21/11) al cubo, unos 6.958, que es +595.79 o +596 redondeado. 100 pesos pagan 695.79. Si cada selección tiene 50% real, el boleto acierta una de cada ocho veces y regresa en promedio 86.97 de cada 100 pesos."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "¿Qué pasa si una selección del parlay se anula?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Si tu casa la cuenta con cuota 1, el parlay se paga con las selecciones que quedan, como si la anulada no estuviera. Si otra selección pierde, el boleto se pierde igual. Las reglas de cada casa pueden variar, así que revísalas."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+form.calc { background: #f7f4ec; padding: 0.8rem 1rem; margin: 1rem 0; }
+form.calc label { display: block; margin: 0.55rem 0; }
+form.calc input, form.calc select { display: block; margin-top: 0.25rem; padding: 0.35rem; max-width: 100%; }
+.pierna { display: flex; flex-wrap: wrap; gap: 0 1rem; border-top: 1px solid #e2dccb; }
+.pierna label { flex: 1 1 12rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.6rem; }
+.salida { background: #fff; border: 1px solid #ddd; padding: 0.2rem 0.8rem; margin-top: 0.8rem; }
+.salida p { margin: 0.55rem 0; }
+</style>
+<script data-goatcounter="https://gh-sites-stats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<p class="meta"><a href="../">Páginas en español</a> · actualizado el 25 de diciembre de 2026</p>
+<h1>Calculadora de momios parlay</h1>
+<p>La calculadora de momios parlay convierte el momio de cada selección a cuota decimal, multiplica esas cuotas y aplica el resultado a tu monto, y así sale el pago del boleto completo. Cobras solo si aciertan todas las selecciones; con una que falle, el parlay se pierde entero.</p>
+<p>Con -110 y +150 en un mismo boleto, 100 pesos pagan 477.27. La probabilidad que piden los precios para que el boleto sea justo es de 20.95%, y cada selección que agregas mete también su margen en la multiplicación.</p>
+<img src="cover.webp" alt="Calculadora de momios parlay: selecciones encadenadas sobre un campo de futbol de noche" width="1200" height="675">
+
+<h2>Calculadora de apuestas combinadas</h2>
+<p>Escribe el precio de cada selección en formato americano, como -110 o +150, o en decimal, como 1.91 o 2.50. El segundo campo de cada selección es opcional. Si pones ahí el precio del otro lado del mercado (o los dos precios restantes en un 1X2, separados por un espacio), la calculadora te dice cuánto margen trae esa selección y cuánto se acumula en el boleto.</p>
+<form class="calc" id="parlay">
+<label>Formato
+<select id="formato">
+<option value="americano" selected>Americano (+150, -110)</option>
+<option value="decimal">Decimal (2.50, 1.91)</option>
+</select>
+</label>
+<label>Monto en pesos
+<input id="monto" type="text" inputmode="decimal" value="100" autocomplete="off">
+</label>
+<div id="piernas"></div>
+<div class="acciones">
+<button type="submit">Calcular parlay</button>
+<button type="button" id="agregar">Agregar selección</button>
+<button type="button" id="quitar">Quitar la última</button>
+<button type="button" id="ejemplo">Ejemplo: tres veces -110</button>
+</div>
+<div id="salida" class="salida" aria-live="polite"></div>
+</form>
+<noscript><p>Sin JavaScript, el ejemplo queda así: tres selecciones a -110 forman una cuota de 6.958 (+595.79). Con 100 pesos el pago es de 695.79 y la probabilidad que piden los precios es de 14.37%.</p></noscript>
+<p>La tabla de resultados va selección por selección. En cada fila ves la cuota acumulada hasta ese punto y la probabilidad de que acierten todas las anteriores según los precios. Si llenaste el resto del mercado en todas las filas, también ves qué parte de lo apostado regresa en promedio. Ese promedio da por hecho que la probabilidad real de cada selección es su precio sin margen, repartido en proporción, y no es un pronóstico del partido.</p>
+<p>Para un solo precio, sin combinar, la <a href="../calculadora-de-momios/">calculadora de momios de una apuesta sencilla</a> te da el pago y el margen de la línea. Si tu boleto mezcla formatos, pasa todo a uno con el <a href="../convertidor-de-momios/">convertidor de momios americanos, decimales y fraccionarios</a> antes de escribirlo aquí.</p>
+
+<h2>Cómo sumar cuotas de apuestas: en un parlay se multiplican</h2>
+<p>Las cuotas de una apuesta combinada no se suman. El boleto se reinvierte entero: lo que cobrarías con la primera selección pasa completo a la segunda, y así hasta la última. Por eso el pago es el monto multiplicado por la cuota de cada selección, una tras otra.</p>
+<p>Con 1.91 y 2.50, sumar daría 4.41. La cuota del parlay es 1.91 × 2.50 = 4.775, y con 100 pesos cobras 477.50, no 441. La diferencia crece con cada selección, porque la suma avanza de a poco y el producto se dispara.</p>
+<p>Con momios americanos tampoco se suman los números. -110 y +150 no dan +40; primero cada uno pasa a cuota decimal y luego se multiplican:</p>
+<ol>
+<li>Con un momio positivo +A, la cuota es 1 + A/100. +150 da 2.50.</li>
+<li>Con un momio negativo -A, la cuota es 1 + 100/A. -110 da 21/11, unos 1.909.</li>
+<li>Multiplica las cuotas: 21/11 × 5/2 = 105/22, unos 4.773.</li>
+<li>Multiplica por el monto: 100 pesos × 105/22 = 477.27 de pago y 377.27 de ganancia.</li>
+<li>Para leer el parlay como momio americano, a una cuota de 2 o más réstale 1 y multiplica por 100: 4.773 queda en +377.27.</li>
+</ol>
+<p>Si la cuota combinada queda debajo de 2, el momio americano sale negativo: es -100 entre (cuota - 1). Dos favoritos a -200 tienen cuota 1.5 cada uno; juntos dan 2.25, que ya es +125. Cómo se leen el más y el menos lo tienes explicado en <a href="../momios/">nuestra guía de qué son los momios</a>.</p>
+
+<h2>Cada selección multiplica también el margen</h2>
+<p>La probabilidad de un parlay se calcula igual que su cuota, pero al revés: es 1 entre la cuota combinada, o lo que es lo mismo, el producto de las probabilidades de cada selección. Eso vale cuando las selecciones son independientes, es decir, cuando el resultado de una no cambia la probabilidad de la otra. Es la <a href="https://openstax.org/books/introducci%C3%B3n-estad%C3%ADstica/pages/3-3-dos-reglas-basicas-de-la-probabilidad" rel="noopener">regla de la multiplicación para eventos independientes</a>, P(A y B) = P(A)P(B).</p>
+<p>El margen viaja dentro de cada precio y también se multiplica. Toma un mercado de dos lados a -110 contra -110 donde los dos lados tienen de verdad 50%. Un peso a -110 regresa en promedio 0.5 × 21/11 = 21/22, un 95.45%. El 4.55% restante es el margen que pagas en esa selección. En un parlay de n selecciones así, el promedio que regresa es (21/22) elevado a n.</p>
+<div class="scroll">
+<table>
+<caption>Parlay de selecciones a -110 con 50% real cada una: cuota, probabilidad y lo que regresa de cada 100 pesos en promedio</caption>
+<thead>
+<tr><th>Selecciones</th><th>Cuota y momio</th><th>Probabilidad real (cuota justa)</th><th>Regresa de cada 100 pesos</th></tr>
+</thead>
+<tbody>
+<tr><td>1</td><td>1.909 (+90.91)</td><td>50% (2)</td><td>95.45</td></tr>
+<tr><td>2</td><td>3.645 (+264.46)</td><td>25% (4)</td><td>91.12</td></tr>
+<tr><td>3</td><td>6.958 (+595.79)</td><td>12.5% (8)</td><td>86.97</td></tr>
+<tr><td>4</td><td>13.283 (+1,228.33)</td><td>6.25% (16)</td><td>83.02</td></tr>
+<tr><td>5</td><td>25.359 (+2,435.91)</td><td>3.125% (32)</td><td>79.25</td></tr>
+<tr><td>6</td><td>48.413 (+4,741.27)</td><td>1.5625% (64)</td><td>75.64</td></tr>
+<tr><td>8</td><td>176.446 (+17,544.64)</td><td>0.39% (256)</td><td>68.92</td></tr>
+</tbody>
+</table>
+</div>
+<p>Con una selección pierdes en promedio 4.55 pesos de cada 100; con cuatro, 16.98; con ocho, 31.08. La cuota sube rápido, pero la cuota justa sube más rápido todavía: a cuatro selecciones el boleto te paga 13.28 veces lo apostado cuando el riesgo real pediría 16. Si una selección viene de un mercado con más margen, lo que pierdes en ella también es mayor. Cómo se mide el margen de un partido con local, empate y visita lo ves en la página de <a href="../1x2-apuestas/">apuestas 1X2</a>; en la calculadora, los otros dos precios de ese mercado van en el resto del mercado.</p>
+<p>La probabilidad baja al mismo ritmo al que sube la cuota justa. Tres selecciones al 50% aciertan juntas una de cada ocho veces; ocho selecciones al 50%, una de cada 256. Con selecciones al 50%, cada una que agregas deja al boleto con la mitad de las posibilidades que tenía.</p>
+
+<h2>Selecciones del mismo partido</h2>
+<p>Multiplicar probabilidades solo funciona si las selecciones no dependen unas de otras. Con partidos distintos eso suele cumplirse. Con dos mercados del mismo partido, no siempre. Si juntas el triunfo del local con más de 2.5 goles, los dos resultados se mueven juntos, porque una goleada del local cumple los dos a la vez. Por eso la calculadora da un resultado correcto para el pago, que sí es el producto de las cuotas, pero su probabilidad deja de ser confiable cuando juntas resultado y total del mismo encuentro. Para leer esas líneas de goles por separado tienes la guía de <a href="../over-under/">qué es over y under en apuestas</a>.</p>
+
+<h2>Selección anulada o empate en la línea</h2>
+<p>Si un partido se suspende o una línea termina exacta, esa selección no se gana ni se pierde. Cuando la casa la cuenta con cuota 1, el cálculo es el mismo que si la quitaras del boleto: un parlay de cuatro selecciones con una anulada paga como uno de tres. En la calculadora, borra ese renglón y vuelve a calcular. Pasa, por ejemplo, con una línea entera del <a href="../handicap-asiatico/">hándicap asiático</a> cuando la diferencia de goles queda justo en la línea. Cómo se liquida cada caso depende del reglamento de tu casa de apuestas, así que revísalo antes de armar el boleto.</p>
+
+<h2>Preguntas frecuentes</h2>
+<h3>¿Cómo se calcula un parlay con momios americanos?</h3>
+<p>Pasa cada momio a cuota decimal: +A es 1 + A/100 y -A es 1 + 100/A. Multiplica todas las cuotas y luego multiplica por el monto. Con -110 y +150, 100 pesos pagan 477.27, que como momio americano es +377.27.</p>
+<h3>¿Cómo se suman las cuotas de las apuestas combinadas?</h3>
+<p>No se suman, se multiplican. Con 1.91 y 2.50 la cuota combinada es 4.775, no 4.41. Cada selección reinvierte completo lo que cobrarías con la anterior, y por eso el pago crece como un producto.</p>
+<h3>¿Cuánto paga un parlay de 3 selecciones a -110?</h3>
+<p>La cuota es (21/11) al cubo, unos 6.958, que es +595.79 o +596 redondeado. 100 pesos pagan 695.79. Si cada selección tiene 50% real, el boleto acierta una de cada ocho veces y regresa en promedio 86.97 de cada 100 pesos.</p>
+<h3>¿Qué pasa si una selección del parlay se anula?</h3>
+<p>Si tu casa la cuenta con cuota 1, el parlay se paga con las selecciones que quedan, como si la anulada no estuviera. Si otra selección pierde, el boleto se pierde igual. Las reglas de cada casa pueden variar, así que revísalas.</p>
+
+<h2>Lo que el parlay no cambia</h2>
+<p>Un parlay junta selecciones en un solo boleto, pero no mejora ninguna de ellas. El margen de cada precio entra completo en la multiplicación, y con cada selección que agregas el promedio que te regresa es más bajo, por más alto que se vea el pago posible. Si el boleto falla, pierdes el monto completo.</p>
+<p class="note">18+. Ninguna combinación de selecciones quita el margen que ya trae cada precio. Si apostar deja de ser dinero que puedes perder, busca ayuda en <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  /* CORE-START */
+  function limpiar(raw) {
+    return String(raw == null ? "" : raw).trim().replace(/[\u2212\u2013\u2014]/g, "-").replace(/\s+/g, "");
+  }
+  function cuotaDe(raw, formato) {
+    var t = limpiar(raw);
+    if (t === "") return { vacio: true };
+    if (formato === "decimal") {
+      if (t.indexOf(",") >= 0 && t.indexOf(".") < 0) t = t.replace(",", ".");
+      if (!/^\d+(\.\d+)?$/.test(t)) return { error: "La cuota decimal se escribe como 1.91 o 2.50." };
+      var d = parseFloat(t);
+      if (!(d > 1)) return { error: "Una cuota decimal tiene que ser mayor que 1." };
+      return { d: d };
+    }
+    if (!/^[+-]?\d+(\.\d+)?$/.test(t)) return { error: "El momio americano se escribe como +150 o -110." };
+    var a = parseFloat(t);
+    if (Math.abs(a) < 100) return { error: "Un momio americano va de 100 hacia arriba, con signo + o -." };
+    return { d: a > 0 ? 1 + a / 100 : 1 + 100 / Math.abs(a) };
+  }
+  function otrosDe(raw, formato) {
+    var t = String(raw == null ? "" : raw).trim();
+    if (t === "") return { lista: [] };
+    var partes = t.split(/[\s;]+/).filter(function (x) { return x !== ""; });
+    var lista = [];
+    for (var i = 0; i < partes.length; i++) {
+      var c = cuotaDe(partes[i], formato);
+      if (c.error) return { error: c.error };
+      lista.push(c.d);
+    }
+    if (lista.length > 2) return { error: "Escribe uno o dos precios en el resto del mercado." };
+    return { lista: lista };
+  }
+  function americanoDe(d) {
+    if (d >= 2) return "+" + ((d - 1) * 100).toFixed(2);
+    return "-" + (100 / (d - 1)).toFixed(2);
+  }
+  function parlay(legs, monto) {
+    var cuota = 1, retorno = 1, completo = true, filas = [];
+    for (var i = 0; i < legs.length; i++) {
+      var leg = legs[i];
+      cuota *= leg.d;
+      var suma = null;
+      if (leg.otros && leg.otros.length) {
+        suma = 1 / leg.d;
+        leg.otros.forEach(function (o) { suma += 1 / o; });
+        retorno /= suma;
+      } else {
+        completo = false;
+      }
+      filas.push({ d: leg.d, cuota: cuota, prob: 1 / cuota, suma: suma, retorno: completo ? retorno : null });
+    }
+    return {
+      cuota: cuota,
+      americano: americanoDe(cuota),
+      pago: monto * cuota,
+      ganancia: monto * cuota - monto,
+      prob: 1 / cuota,
+      retorno: completo ? retorno : null,
+      filas: filas
+    };
+  }
+  /* CORE-END */
+  function dinero(x) {
+    return x.toLocaleString("es-MX", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+  }
+  function pct(x) {
+    var v = x * 100;
+    return (v < 1 ? v.toFixed(3) : v.toFixed(2)) + "%";
+  }
+  var caja = document.getElementById("piernas");
+  var salida = document.getElementById("salida");
+  var MAX = 12;
+  function agregar(precio, otros) {
+    var n = caja.children.length + 1;
+    if (n > MAX) return;
+    var fila = document.createElement("div");
+    fila.className = "pierna";
+    fila.innerHTML = '<label>Selección ' + n + '<input class="precio" type="text" inputmode="decimal" autocomplete="off"></label>' +
+      '<label>Resto del mercado (opcional)<input class="otros" type="text" inputmode="decimal" autocomplete="off"></label>';
+    fila.querySelector(".precio").value = precio || "";
+    fila.querySelector(".otros").value = otros || "";
+    caja.appendChild(fila);
+  }
+  function escribir(html) { salida.innerHTML = html; }
+  function calcular() {
+    var formato = document.getElementById("formato").value;
+    var montoTxt = limpiar(document.getElementById("monto").value).replace(/,/g, "");
+    if (!/^\d+(\.\d+)?$/.test(montoTxt) || !(parseFloat(montoTxt) > 0)) {
+      escribir("<p>Escribe un monto en pesos mayor que cero, como 100.</p>");
+      return;
+    }
+    var monto = parseFloat(montoTxt);
+    var legs = [];
+    var filas = caja.children;
+    for (var i = 0; i < filas.length; i++) {
+      var c = cuotaDe(filas[i].querySelector(".precio").value, formato);
+      if (c.vacio) continue;
+      if (c.error) { escribir("<p>Selección " + (i + 1) + ": " + c.error + "</p>"); return; }
+      var o = otrosDe(filas[i].querySelector(".otros").value, formato);
+      if (o.error) { escribir("<p>Selección " + (i + 1) + ", resto del mercado: " + o.error + "</p>"); return; }
+      legs.push({ d: c.d, otros: o.lista, n: i + 1 });
+    }
+    if (legs.length < 2) {
+      escribir("<p>Un parlay necesita al menos dos selecciones con precio.</p>");
+      return;
+    }
+    var r = parlay(legs, monto);
+    var html = "<p><strong>Cuota del parlay: " + r.cuota.toFixed(3) + " (" + r.americano + ")</strong></p>" +
+      "<p>Con " + dinero(monto) + " pesos el pago es de " + dinero(r.pago) + " y la ganancia, de " + dinero(r.ganancia) + ". Si falla una selección, pierdes los " + dinero(monto) + ".</p>" +
+      "<p>Probabilidad que piden los precios para que acierten todas: " + pct(r.prob) + ", una de cada " + (1 / r.prob).toFixed(1) + " veces.</p>";
+    var aviso = false;
+    html += '<div class="scroll"><table><thead><tr><th>Selección</th><th>Cuota</th><th>Cuota acumulada</th><th>Probabilidad acumulada</th><th>Margen de la selección</th></tr></thead><tbody>';
+    r.filas.forEach(function (f, idx) {
+      var margen = "sin dato";
+      if (f.suma !== null) {
+        margen = pct(f.suma - 1);
+        if (f.suma < 1) aviso = true;
+      }
+      html += "<tr><td>" + legs[idx].n + "</td><td>" + f.d.toFixed(3) + "</td><td>" + f.cuota.toFixed(3) + "</td><td>" + pct(f.prob) + "</td><td>" + margen + "</td></tr>";
+    });
+    html += "</tbody></table></div>";
+    if (aviso) {
+      html += "<p>En alguna selección los precios suman menos de 100%. Revisa que escribiste el mercado completo y en el mismo formato.</p>";
+    } else if (r.retorno !== null) {
+      html += "<p>Si la probabilidad real de cada selección fuera su precio sin margen, de cada 100 pesos regresarían en promedio " + dinero(100 * r.retorno) + ": el margen acumulado del boleto es de " + pct(1 - r.retorno) + ".</p>";
+    } else {
+      html += "<p>Llena el resto del mercado en todas las selecciones para ver el margen acumulado del boleto.</p>";
+    }
+    escribir(html);
+  }
+  document.getElementById("parlay").addEventListener("submit", function (e) {
+    e.preventDefault();
+    calcular();
+  });
+  document.getElementById("agregar").addEventListener("click", function () { agregar(); });
+  document.getElementById("quitar").addEventListener("click", function () {
+    if (caja.children.length > 2) caja.removeChild(caja.lastElementChild);
+  });
+  document.getElementById("ejemplo").addEventListener("click", function () {
+    document.getElementById("formato").value = "americano";
+    document.getElementById("monto").value = "100";
+    while (caja.firstChild) caja.removeChild(caja.firstChild);
+    agregar("-110", "-110");
+    agregar("-110", "-110");
+    agregar("-110", "-110");
+    calcular();
+  });
+  agregar("-110", "-110");
+  agregar("+150", "-180");
+  agregar("", "");
+  calcular();
+})();
+</script>
+</body>
+</html>

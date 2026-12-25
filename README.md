@@ -141,6 +141,8 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 ## Escanteios
 
 - [Escanteios: regra e estatísticas](docs/escanteios/index.html): Lei 17 da IFAB e a média de 9,76 escanteios por jogo em nove ligas da temporada 2025/26.
+- [Escanteios asiáticos: como funciona a linha](docs/escanteios-asiaticos/index.html): linhas inteiras, de meio ponto e de quarto, com calculadora.
+- [Multi escanteios: como funciona o cálculo da linha](docs/multi-escanteios/index.html): 1º tempo vezes 2º tempo, frequência das linhas e calculadora.
 - [Escanteios em inglês: corner, short corner e mais termos](docs/escanteios-em-ingles/index.html): termos da regra da IFAB e as colunas HC e AC das planilhas.
 - [Mais de 8.5 escanteios: o que significa](docs/mais-de-8-5-escanteios/index.html): 9 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de margem.
 - [Mais de 5.5 escanteios: o que significa](docs/mais-de-5-5-escanteios/index.html): 6 ou mais escanteios, frequência em nove ligas de 2025/26 e calculadora de risco da odd baixa.
@@ -176,12 +178,16 @@ python3 simular.py 10000 20261208 1 0.68
 - [Handicap asiático 0.5: o que significa +0.5 e -0.5](docs/handicap-asiatico-0-5/index.html): a linha de meio gol e a dupla chance, empates do Brasileirão e calculadora.
 - [Tabela handicap asiático: todas as linhas e resultados](docs/tabela-handicap-asiatico/index.html): grade de 29 linhas de −3,5 a +3,5 por diferença de gols, com filtro e versão para imprimir.
 - [Handicap asiático 1.5](docs/handicap-asiatico-1-5/index.html): +1,5 e −1,5, vitórias por dois gols no Brasileirão e na Europa, calculadora em reais.
+- [Handicap asiático 2.0](docs/handicap-asiatico-2/index.html): +2 e −2, devolução na vitória por dois e frequências da Série A 2026.
 - [Handicap 2.5](docs/handicap-asiatico-2-5/index.html): −2,5 e +2,5, vitórias por três gols no Brasileirão e na Europa, odd justa e calculadora em reais.
 - [Handicap asiático 3: o que significa](docs/handicap-asiatico-3/index.html): −3 e +3, devolução na vitória por três, goleadas do Brasileirão 2012 a 2026 e calculadora em reais.
 - [Over under: o que é e como ler a linha de gols](docs/over-under/index.html): linhas de gols, Série A 2022-2026 e calculadora.
 - [Gestão de banca: o que é e por que não vira lucro](docs/gestao-de-banca/index.html): stake fixa, percentual e martingale simulados em reais, sequências de derrotas e simulador.
+- [Planilha de gestão de banca grátis](docs/planilha-gestao-de-banca/index.html): planilha online, modelo em CSV e fórmulas para Excel.
+- [O que é odds em apostas](docs/o-que-e-odds/index.html): probabilidade implícita, margem e a Série A 2022 a 2026.
 - [Handicap asiático gols: total asiático explicado](docs/handicap-asiatico-gols/index.html): todas as linhas de 1,5 a 4,5, odd mínima pela Série A 2022 a 2026 e calculadora em reais.
 - [Ambos marcam: o que significa e frequência por liga](docs/ambos-marcam/index.html): placar por placar e a porcentagem de jogos com os dois times marcando na Série A 2022-2026 e em nove ligas europeias.
+- [Resultado e ambos marcam](docs/resultado-e-ambos-marcam/index.html): as seis opções, frequências da Série A 2026 e modelo de Poisson.
 - [Handicap asiático: o que é e como funciona](docs/handicap-asiatico/index.html): linhas inteiras, de meio gol e de quarto, tabela de −2 a +2 e calculadora de pagamento em reais.
 
 ## Em espanhol
@@ -194,6 +200,8 @@ python3 simular.py 10000 20261208 1 0.68
 - [Hándicap asiático 2.5](docs/es/handicap-asiatico-2-5/index.html): o que significam +2.5 e −2.5, vitórias por três gols na Liga MX e na Europa e calculadora em momios, em espanhol.
 - [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
 - [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
+- [Calculadora de momios parlay](docs/es/calculadora-parlay/index.html): pagamento e probabilidade de um parlay de 2 a 12 seleções.
+- [Valor esperado](docs/es/valor-esperado/index.html): fórmula e calculadora com momios de futebol.
 - [Convertidor de momios](docs/es/convertidor-de-momios/index.html): americano, decimal, fracionário e probabilidade implícita, com tabela, em espanhol.
 - [1X2 en apuestas](docs/es/1x2-apuestas/index.html): o 1, o X e o 2, margem e probabilidade justa com momios reais da Liga MX, em espanhol.
 - [Corners futbol](docs/es/corners-futbol/index.html): regra do escanteio e médias de nove ligas de 2025/26, em espanhol.
