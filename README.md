@@ -150,6 +150,8 @@ A paga entrega cobertura contínua: mais competições, rodadas com placar, muit
 - [Mais de 3.5 escanteios: o que significa](docs/mais-de-3-5-escanteios/index.html): a linha 3,5 no jogo, no time e no tempo, com frequência em nove ligas de 2025/26 e ferramenta de frequência.
 - [Mais de 4.5 escanteios: o que significa e quando bate](docs/mais-de-4-5-escanteios/index.html): frequência da linha 4,5 no jogo e por time em nove ligas de 2025/26, com ferramenta por clube.
 - [Menos de 9.5 escanteios: o que significa](docs/menos-de-9-5-escanteios/index.html): 9 ou menos contra 10 ou mais, frequência da linha 9,5 em nove ligas de 2025/26 e calculadora com gráfico.
+- [7.5 escanteios: o que significa](docs/7-5-escanteios/index.html): 7 contra 8 e frequência em nove ligas de 2025/26.
+- [Menos de 11.5 escanteios: o que significa](docs/menos-de-11-5-escanteios/index.html): até 11 escanteios, 71,0% dos jogos de nove ligas.
 - [Mais de 10.5 escanteios: o que significa](docs/mais-de-10-5-escanteios/index.html): 11 ou mais escanteios, frequência da linha 10,5 em nove ligas de 2025/26 e calculadora das linhas 10 a 11.
 - [Média de escanteios por jogo: 9 ligas em 2025/26](docs/media-de-escanteios-por-jogo/index.html): média, mediana e distribuição dos totais por liga, com JSON e CSV por time.
 - [Estatísticas de escanteios: tabela por liga e time 2026/27](docs/estatisticas-de-escanteios/index.html): escanteios a favor e contra de 174 times em nove ligas.
@@ -179,6 +181,7 @@ python3 simular.py 10000 20261208 1 0.68
 - [Tabela handicap asiático: todas as linhas e resultados](docs/tabela-handicap-asiatico/index.html): grade de 29 linhas de −3,5 a +3,5 por diferença de gols, com filtro e versão para imprimir.
 - [Handicap asiático 1.5](docs/handicap-asiatico-1-5/index.html): +1,5 e −1,5, vitórias por dois gols no Brasileirão e na Europa, calculadora em reais.
 - [Handicap asiático 2.0](docs/handicap-asiatico-2/index.html): +2 e −2, devolução na vitória por dois e frequências da Série A 2026.
+- [Handicap asiático 1.75](docs/handicap-asiatico-1-75/index.html): as metades em 1,5 e 2 e frequências da Série A 2026.
 - [Handicap 2.5](docs/handicap-asiatico-2-5/index.html): −2,5 e +2,5, vitórias por três gols no Brasileirão e na Europa, odd justa e calculadora em reais.
 - [Handicap asiático 3: o que significa](docs/handicap-asiatico-3/index.html): −3 e +3, devolução na vitória por três, goleadas do Brasileirão 2012 a 2026 e calculadora em reais.
 - [Over under: o que é e como ler a linha de gols](docs/over-under/index.html): linhas de gols, Série A 2022-2026 e calculadora.
@@ -194,6 +197,7 @@ python3 simular.py 10000 20261208 1 0.68
 
 - [Goleadores del Mundial](docs/es/goleadores-del-mundial/index.html): tabela histórica de artilheiros da Copa do Mundo em CSV, de 1930 ao jogo de 19.07.2026.
 - [Hándicap asiático](docs/es/handicap-asiatico/index.html): o que é o handicap asiático, tabela de linhas de −2 a +2 e calculadora de pagamento, em espanhol.
+- [Estadísticas futbol mexicano](docs/es/estadisticas-futbol-mexicano/index.html): a Liga MX clube por clube no Clausura 2026 e no Apertura 2026, com JSON, em espanhol.
 - [Qué es over y under](docs/es/over-under/index.html): linhas de gols, frequências em dez ligas e calculadoras, em espanhol.
 - [Hándicap asiático 0.5](docs/es/handicap-asiatico-0-5/index.html): a linha de meio gol em espanhol, empates da Liga MX e calculadora em momios.
 - [Hándicap asiático 1.5](docs/es/handicap-asiatico-1-5/index.html): o que significam +1.5 e −1.5, frequências de vitória por dois gols em nove ligas e calculadora, em espanhol.
@@ -202,6 +206,8 @@ python3 simular.py 10000 20261208 1 0.68
 - [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
 - [Calculadora de momios parlay](docs/es/calculadora-parlay/index.html): pagamento e probabilidade de um parlay de 2 a 12 seleções.
 - [Valor esperado](docs/es/valor-esperado/index.html): fórmula e calculadora com momios de futebol.
+- [Estadísticas del futbol mexicano](docs/es/estadisticas-futbol-mexicano/index.html): Liga MX 2010-2025 com filtro por clube.
+- [Ambos equipos anotan](docs/es/ambos-equipos-anotan/index.html), [Under 4.5 y over 4.5](docs/es/over-under-4-5/index.html), [Apuestas seguras](docs/es/apuestas-seguras/index.html) e [Aceptar momios más altos](docs/es/aceptar-momios-mas-altos/index.html).
 - [Convertidor de momios](docs/es/convertidor-de-momios/index.html): americano, decimal, fracionário e probabilidade implícita, com tabela, em espanhol.
 - [1X2 en apuestas](docs/es/1x2-apuestas/index.html): o 1, o X e o 2, margem e probabilidade justa com momios reais da Liga MX, em espanhol.
 - [Corners futbol](docs/es/corners-futbol/index.html): regra do escanteio e médias de nove ligas de 2025/26, em espanhol.
