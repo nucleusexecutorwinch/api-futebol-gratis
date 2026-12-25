@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como calcular odds: fórmula, exemplos e calculadora</title>
+<meta name="description" content="Como calcular odds: divida 1 pela probabilidade. Veja como incluir e tirar a margem, calcular o retorno e estimar um jogo de futebol pela média de gols.">
+<link rel="canonical" href="https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Como calcular odds: fórmula, exemplos e calculadora">
+<meta property="og:description" content="Como calcular odds: divida 1 pela probabilidade. Veja como incluir e tirar a margem, calcular o retorno e estimar um jogo de futebol pela média de gols.">
+<meta property="og:url" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/">
+<meta property="og:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/cover.webp">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="675">
+<meta property="og:locale" content="pt_BR">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Como calcular odds: fórmula, exemplos e calculadora">
+<meta name="twitter:description" content="Como calcular odds: divida 1 pela probabilidade. Veja como incluir e tirar a margem, calcular o retorno e estimar um jogo de futebol pela média de gols.">
+<meta name="twitter:image" content="https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/cover.webp">
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Article",
+   "headline": "Como calcular odds: fórmula, exemplos e calculadora",
+   "description": "Como calcular odds: divida 1 pela probabilidade. Veja como incluir e tirar a margem, calcular o retorno e estimar um jogo de futebol pela média de gols.",
+   "inLanguage": "pt-BR",
+   "datePublished": "2026-12-25",
+   "dateModified": "2026-12-25",
+   "mainEntityOfPage": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/",
+   "image": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/cover.webp",
+   "author": {
+    "@type": "Organization",
+    "name": "nucleusexecutorwinch"
+   },
+   "isBasedOn": [
+    "https://www.football-data.co.uk/brazil.php",
+    "https://doi.org/10.1111/j.1467-9574.1982.tb00782.x"
+   ]
+  },
+  {
+   "@type": "SoftwareApplication",
+   "name": "Calculadora de odds, margem e gols esperados",
+   "applicationCategory": "UtilitiesApplication",
+   "operatingSystem": "Web",
+   "url": "https://nucleusexecutorwinch.github.io/api-futebol-gratis/como-calcular-odds/",
+   "inLanguage": "pt-BR",
+   "isAccessibleForFree": true,
+   "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "BRL"
+   },
+   "description": "Converte probabilidade em odd e odd em probabilidade, inclui a margem, tira a margem de mercados de dois ou três resultados e calcula odds justas a partir dos gols esperados."
+  },
+  {
+   "@type": "FAQPage",
+   "mainEntity": [
+    {
+     "@type": "Question",
+     "name": "Como calcular odds nas apostas?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Divida 1 pela probabilidade do resultado em número decimal. Uma chance de 40% dá odd justa de 1 ÷ 0,40 = 2,50. Para incluir a margem, multiplique a probabilidade por 1 mais a margem antes de dividir: com 5%, a odd cai para 2,38."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como calcular odds de futebol?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Estime os gols esperados de cada time com as médias de ataque, de defesa e da liga, use a distribuição de Poisson para achar a chance de cada placar e some os placares de vitória, empate e derrota. A odd justa de cada resultado é 1 dividido pela soma dele."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como calcular quanto vou ganhar com uma odd?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Multiplique o valor apostado pela odd decimal para saber quanto volta, e subtraia o valor para achar o lucro. Com R$ 20 na odd 2,75, voltam R$ 55 e o lucro é de R$ 35, se o palpite acertar."
+     }
+    },
+    {
+     "@type": "Question",
+     "name": "Como saber a margem da casa pelas odds?",
+     "acceptedAnswer": {
+      "@type": "Answer",
+      "text": "Some 1 ÷ odd de todos os resultados possíveis do mercado e subtraia 1. Com 1,90 nos dois lados, a soma é 0,5263 + 0,5263 = 1,0526, ou seja, margem de 5,3%."
+     }
+    }
+   ]
+  }
+ ]
+}
+</script>
+<style>
+body { font-family: Georgia, serif; max-width: 46rem; margin: 2rem auto; padding: 0 1rem; line-height: 1.55; color: #14241c; }
+img { max-width: 100%; height: auto; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border: 1px solid #ccc; padding: 0.35rem 0.4rem; text-align: left; vertical-align: top; }
+td.num, th.num { text-align: right; }
+.scroll { overflow-x: auto; }
+p.meta, p.note { color: #3d5146; }
+p.formula { background: #f4f1e8; padding: 0.6rem 1rem; }
+form.calc { background: #0F3D2E; color: #fff; padding: 1rem; display: grid; grid-template-columns: 1fr 1fr; gap: 0.6rem 1rem; }
+form.tres { grid-template-columns: 1fr 1fr 1fr; }
+form.calc label { display: flex; flex-direction: column; justify-content: space-between; font-size: 0.95rem; }
+form.calc input { margin-top: 0.25rem; padding: 0.35rem; font-size: 1rem; width: 100%; box-sizing: border-box; }
+.saida { background: #f4f1e8; padding: 0.6rem 1rem; margin-top: 0.8rem; }
+.saida p { margin: 0.4rem 0; }
+@media (max-width: 36rem) { form.calc, form.tres { grid-template-columns: 1fr; } }
+</style>
+<script data-goatcounter="https://gh-sites-stats.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</head>
+<body>
+<p class="meta"><a href="../">API de futebol grátis</a> · atualizado em 25 de dezembro de 2026</p>
+<h1>Como calcular odds: da probabilidade ao preço</h1>
+<p>Para calcular odds, divida 1 pela probabilidade do resultado. Se você estima que um time vence 48% das vezes, a odd justa é 1 ÷ 0,48 = 2,08. A casa publica um número menor que esse, porque inclui a margem dela na conta: com 6%, a mesma chance vira odd 1,97.</p>
+<p>A divisão é a parte fácil. O difícil é chegar a uma boa probabilidade, e por isso esta página também mostra como tirar a margem de odds prontas e como estimar um jogo de futebol pelas médias de gols. Se você ainda está se acostumando com o termo, veja antes <a href="../o-que-e-odds/">o que as odds significam e em que formatos aparecem</a>.</p>
+<img src="cover.webp" alt="Como calcular odds: curva que liga a probabilidade à odd, com a margem em amarelo" width="1200" height="675">
+
+<h2>Calculadora de probabilidade para odd</h2>
+<p>Preencha a probabilidade ou a odd, e o outro campo se ajusta sozinho. A margem e o valor apostado servem para comparar a odd justa com a que uma casa pagaria.</p>
+<form class="calc" id="fa" action="#fa">
+<label>Probabilidade em %<input id="a-p" value="48" inputmode="decimal" autocomplete="off"></label>
+<label>Odd justa<input id="a-o" value="2,08" inputmode="decimal" autocomplete="off"></label>
+<label>Margem em %<input id="a-m" value="6" inputmode="decimal" autocomplete="off"></label>
+<label>Valor apostado em R$<input id="a-v" value="100" inputmode="decimal" autocomplete="off"></label>
+</form>
+<div class="saida" id="a-out" aria-live="polite"><p>Uma chance de 48,0% dá odd justa de <strong>2,08</strong>. Com margem de 6,0%, a odd cai para <strong>1,97</strong>.</p><div class="scroll"><table><thead><tr><th>Aposta de R$ 100,00</th><th class="num">Odd justa</th><th class="num">Com margem</th></tr></thead><tbody><tr><td>Volta se acertar</td><td class="num">R$ 208,33</td><td class="num">R$ 196,54</td></tr><tr><td>Lucro se acertar</td><td class="num">R$ 108,33</td><td class="num">R$ 96,54</td></tr><tr><td>Resultado médio</td><td class="num">R$ 0,00</td><td class="num">−R$ 5,66</td></tr></tbody></table></div></div>
+
+<h2>De onde tirar a probabilidade</h2>
+<p>O caminho mais curto é contar jogos. No Brasileirão 2026, o Fluminense venceu 13 das 19 partidas como mandante. São 68,4%, o que daria odd justa de 1,46 para uma vitória dele em casa.</p>
+<p>O problema é que 19 jogos dizem pouco. O erro padrão de uma frequência é √(p × (1 − p) ÷ n), que aqui dá 10,7 pontos percentuais. Só com essa oscilação, a chance pode estar entre 57,8% e 79,1%, e a odd justa, entre 1,73 e 1,26. A contagem também ignora o adversário, já que receber o Palmeiras não é o mesmo que receber a Chapecoense. A estimativa por gols, mais abaixo, corrige essa parte.</p>
+
+<h2>Como colocar a margem na odd</h2>
+<p>Quem monta o preço parte das probabilidades e divide 1 por cada uma já multiplicada por 1 mais a margem:</p>
+<p class="formula">odd = 1 ÷ (probabilidade × (1 + margem))</p>
+<p>Veja um jogo inventado, com 48% para o mandante, 27% para o empate e 25% para o visitante, e margem de 6%:</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Resultado</th><th class="num">Probabilidade</th><th class="num">Odd justa</th><th class="num">Com 6% de margem</th></tr></thead>
+<tbody>
+<tr><td>Mandante</td><td class="num">48%</td><td class="num">2,08</td><td class="num">1,97</td></tr>
+<tr><td>Empate</td><td class="num">27%</td><td class="num">3,70</td><td class="num">3,49</td></tr>
+<tr><td>Visitante</td><td class="num">25%</td><td class="num">4,00</td><td class="num">3,77</td></tr>
+</tbody>
+</table>
+</div>
+<p>Antes de usar a fórmula, confira se as probabilidades somam 100%. Se a sua estimativa soma 96% ou 105%, divida cada uma pela soma, senão o erro entra no preço disfarçado de margem.</p>
+
+<h2>Como calcular odds nas apostas: retorno e valor médio</h2>
+<p>O retorno é o valor apostado vezes a odd, e o lucro é o retorno menos o valor. Uma aposta de R$ 40 na odd 3,49 devolve R$ 139,60 se der certo, com lucro de R$ 99,60. Numa múltipla, as odds se multiplicam antes: 1,97 × 3,49 = 6,88, desde que os palpites sejam de jogos diferentes.</p>
+<p>Para saber quanto a aposta vale em média, multiplique a probabilidade pela odd e subtraia 1. Com 27% de chance e odd 3,49, a conta é 0,27 × 3,49 − 1 = −0,058, uma perda média de cerca de R$ 5,80 a cada R$ 100. Um resultado positivo quer dizer só que a sua estimativa é mais otimista que o preço. Ela pode estar errada, e o teste com cinco temporadas, no fim da página, mostra que costuma estar.</p>
+
+<h2>Como tirar a margem de odds prontas</h2>
+<p>O caminho inverso parte das odds publicadas. Some 1 ÷ odd de todos os resultados do mercado, e o que passar de 100% é a margem. Depois há mais de um jeito de voltar aos 100%:</p>
+<ul>
+<li>No método proporcional, você divide cada probabilidade implícita pela soma. Dá para fazer na calculadora do celular.</li>
+<li>No método da potência, você eleva todas ao mesmo expoente até a soma dar 100%. Ele tira mais margem das zebras do que do favorito.</li>
+</ul>
+<p>A calculadora faz as duas contas. Ela abre com as odds médias de fechamento de Fluminense x Bahia, pelo Brasileirão 2026. Para um mercado de dois resultados, como mais ou menos de 2,5 gols, deixe a terceira odd vazia.</p>
+<form class="calc tres" id="fb" action="#fb">
+<label>Primeira odd<input id="b-1" value="1,67" inputmode="decimal" autocomplete="off"></label>
+<label>Segunda odd<input id="b-2" value="3,68" inputmode="decimal" autocomplete="off"></label>
+<label>Terceira odd (opcional)<input id="b-3" value="4,80" inputmode="decimal" autocomplete="off"></label>
+</form>
+<div class="saida" id="b-out" aria-live="polite"><p>As probabilidades implícitas somam 107,9%, então a margem é de <strong>7,9%</strong>.</p><div class="scroll"><table><thead><tr><th>Odd</th><th class="num">Implícita</th><th class="num">Proporcional</th><th class="num">Potência</th></tr></thead><tbody><tr><td>1,67</td><td class="num">59,9%</td><td class="num">55,5% (1,80)</td><td class="num">57,4% (1,74)</td></tr><tr><td>3,68</td><td class="num">27,2%</td><td class="num">25,2% (3,97)</td><td class="num">24,4% (4,10)</td></tr><tr><td>4,80</td><td class="num">20,8%</td><td class="num">19,3% (5,18)</td><td class="num">18,3% (5,47)</td></tr></tbody></table></div><p>Entre parênteses está a odd justa de cada método.</p></div>
+<p>Nesse jogo, a chance do Fluminense fica em 55,5% por um método e 57,4% pelo outro. Nenhum dos dois é "o certo", porque as odds publicadas não mostram como a margem foi distribuída. A diferença serve de aviso contra levar a sério a segunda casa decimal. Num mercado de dois lados a conta é igual: odds 1,72 e 2,10 somam 105,8%, e o método proporcional devolve 55,0% e 45,0%.</p>
+
+<h2>Como calcular odds de futebol pela média de gols</h2>
+<p>A distribuição de Poisson transforma uma média de gols na chance de sair 0, 1, 2 ou mais. O uso dela no futebol, com uma força de ataque e outra de defesa para cada time, aparece já num <a href="https://doi.org/10.1111/j.1467-9574.1982.tb00782.x" rel="noopener">artigo de M. J. Maher publicado em 1982</a>. Vamos aplicar a versão mais simples a Fluminense x Bahia, com os números do Brasileirão 2026 inteiro. Como a temporada já acabou e o próprio jogo entra nas médias, a conta é um exercício, não uma previsão.</p>
+<h3>1. Gols esperados de cada time</h3>
+<p>Em casa, o Fluminense marcou 32 gols e sofreu 18 em 19 jogos. Fora, o Bahia marcou 26 e sofreu 27, também em 19. Na liga, os mandantes fizeram 583 gols em 380 jogos (1,534 por jogo) e os visitantes, 428 (1,126). Multiplique o ataque de um pela defesa do outro e divida pela média da liga:</p>
+<p class="formula">Fluminense: (32 ÷ 19) × (27 ÷ 19) ÷ 1,534 = 1,56 gol<br>Bahia: (26 ÷ 19) × (18 ÷ 19) ÷ 1,126 = 1,15 gol</p>
+<h3>2. Chance de cada número de gols</h3>
+<p>A fórmula é P(k) = e<sup>−λ</sup> × λ<sup>k</sup> ÷ k!, em que λ é a média esperada e k, o número de gols. No Excel em português, <code>=DIST.POISSON(1;1,56;FALSO)</code> dá a chance de exatamente um gol.</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Gols</th><th class="num">Fluminense (1,56)</th><th class="num">Bahia (1,15)</th></tr></thead>
+<tbody>
+<tr><td>0</td><td class="num">21,0%</td><td class="num">31,6%</td></tr>
+<tr><td>1</td><td class="num">32,8%</td><td class="num">36,4%</td></tr>
+<tr><td>2</td><td class="num">25,6%</td><td class="num">21,0%</td></tr>
+<tr><td>3</td><td class="num">13,3%</td><td class="num">8,0%</td></tr>
+<tr><td>4 ou mais</td><td class="num">7,3%</td><td class="num">3,0%</td></tr>
+</tbody>
+</table>
+</div>
+<h3>3. Dos placares para as odds</h3>
+<p>A chance de um placar é a multiplicação das duas colunas. O 1 a 0 sai com 32,8% × 31,6% = 10,4%, e o 1 a 1, o placar mais provável, com 11,9%. Some todos os placares em que o Fluminense faz mais gols e você tem a vitória dele. Some os iguais e tem o empate. A calculadora faz isso para qualquer par de médias:</p>
+<form class="calc" id="fg" action="#fg">
+<label>Gols esperados do mandante<input id="g-c" value="1,56" inputmode="decimal" autocomplete="off"></label>
+<label>Gols esperados do visitante<input id="g-f" value="1,15" inputmode="decimal" autocomplete="off"></label>
+</form>
+<div class="saida" id="g-out" aria-live="polite"><div class="scroll"><table><thead><tr><th>Resultado</th><th class="num">Probabilidade</th><th class="num">Odd justa</th></tr></thead><tbody><tr><td>Mandante vence</td><td class="num">46,8%</td><td class="num">2,14</td></tr><tr><td>Empate</td><td class="num">25,1%</td><td class="num">3,98</td></tr><tr><td>Visitante vence</td><td class="num">28,1%</td><td class="num">3,56</td></tr><tr><td>Mais de 2,5 gols</td><td class="num">50,9%</td><td class="num">1,97</td></tr></tbody></table></div></div>
+<p>As odds que saem daqui são justas, sem margem. Os mesmos placares respondem a outros mercados, como a <a href="../over-under/">linha de mais ou menos gols</a> e o <a href="../resultado-e-ambos-marcam/">resultado combinado com ambos marcam</a>. Para uma média menos sujeita à sorte nas finalizações, muita gente troca os gols marcados pelo <a href="../o-que-e-xg-no-futebol/">xG de cada time</a>.</p>
+
+<h2>A sua odd contra a do mercado</h2>
+<p>O mesmo jogo ganhou três preços diferentes para a vitória do Fluminense:</p>
+<div class="scroll">
+<table>
+<thead><tr><th>Método</th><th class="num">Chance</th><th class="num">Odd justa</th></tr></thead>
+<tbody>
+<tr><td>Vitórias em casa no ano</td><td class="num">68,4%</td><td class="num">1,46</td></tr>
+<tr><td>Poisson com médias de gols</td><td class="num">46,8%</td><td class="num">2,14</td></tr>
+<tr><td>Mercado, sem a margem</td><td class="num">55,5%</td><td class="num">1,80</td></tr>
+</tbody>
+</table>
+</div>
+<p>A partida terminou 0 a 0, o que não prova nada sobre nenhum deles. Para comparar de verdade é preciso repetir a conta em muitos jogos. Aplicamos esse Poisson simples à Série A de 2022 a 2026, usando em cada partida só os jogos anteriores da temporada e começando quando o mandante já tinha 8 jogos em casa e o visitante, 8 fora. Sobraram 1.071 partidas, com as odds médias de fechamento da <a href="https://www.football-data.co.uk/brazil.php" rel="noopener">base aberta do football-data.co.uk</a>.</p>
+<p>O modelo apontou 1.225 palpites em que a odd parecia pagar mais do que devia, com ganho médio prometido de 29%. Apostar R$ 1 em cada um teria dado prejuízo de 12,6%. As probabilidades do mercado sem a margem também erraram menos que as do modelo no conjunto dos jogos. Quando a sua odd fica longe da odd do mercado, o mais provável é que falte informação na sua conta, como escalação, desfalques ou fase do time.</p>
+<p>Por isso, use o cálculo para entender um preço, sem esperar renda dele. No Brasil, uma medida provisória proíbe a oferta de apostas de quota fixa, e a <a href="../o-que-e-odds/">explicação sobre odds e a lei</a> mostra até quando ela vale. E nenhum controle de valor apostado conserta uma expectativa negativa, como mostram as simulações de <a href="../gestao-de-banca/">gestão de banca</a>.</p>
+
+<h2>Perguntas frequentes</h2>
+<h3>Como calcular odds nas apostas?</h3>
+<p>Divida 1 pela probabilidade do resultado em número decimal. Uma chance de 40% dá odd justa de 1 ÷ 0,40 = 2,50. Para incluir a margem, multiplique a probabilidade por 1 mais a margem antes de dividir: com 5%, a odd cai para 2,38.</p>
+<h3>Como calcular odds de futebol?</h3>
+<p>Estime os gols esperados de cada time com as médias de ataque, de defesa e da liga, use a distribuição de Poisson para achar a chance de cada placar e some os placares de vitória, empate e derrota. A odd justa de cada resultado é 1 dividido pela soma dele.</p>
+<h3>Como calcular quanto vou ganhar com uma odd?</h3>
+<p>Multiplique o valor apostado pela odd decimal para saber quanto volta, e subtraia o valor para achar o lucro. Com R$ 20 na odd 2,75, voltam R$ 55 e o lucro é de R$ 35, se o palpite acertar.</p>
+<h3>Como saber a margem da casa pelas odds?</h3>
+<p>Some 1 ÷ odd de todos os resultados possíveis do mercado e subtraia 1. Com 1,90 nos dois lados, a soma é 0,5263 + 0,5263 = 1,0526, ou seja, margem de 5,3%.</p>
+<p class="note">18+. Calcular a odd não elimina a margem nem prevê o jogo, e quem aposta perde dinheiro em média. Se apostar deixou de ser diversão ou pesa no orçamento, procure ajuda gratuita na <a href="https://www.gamblingtherapy.org/" rel="noopener noreferrer">Gambling Therapy</a>.</p>
+<script>
+(function () {
+  function num(raw) {
+    var s = String(raw).trim().replace(/[\s%]/g, "");
+    if (s.indexOf(",") >= 0) s = s.replace(/\./g, "").replace(",", ".");
+    return /^\d+(\.\d+)?$/.test(s) ? parseFloat(s) : NaN;
+  }
+  function oddDaChance(p, margem) { return 1 / (p * (1 + margem)); }
+  function proporcional(odds) {
+    var soma = odds.reduce(function (t, o) { return t + 1 / o; }, 0);
+    return { soma: soma, p: odds.map(function (o) { return 1 / o / soma; }) };
+  }
+  function potencia(odds) {
+    var a = 0.01, b = 50, k = 1;
+    function soma(e) { return odds.reduce(function (t, o) { return t + Math.pow(1 / o, e); }, 0); }
+    for (var i = 0; i < 200; i++) { k = (a + b) / 2; if (soma(k) > 1) a = k; else b = k; }
+    return { k: k, p: odds.map(function (o) { return Math.pow(1 / o, k); }) };
+  }
+  function poisson(l, n) { var r = [Math.exp(-l)]; for (var k = 1; k <= n; k++) r.push(r[k - 1] * l / k); return r; }
+  function jogo(lc, lf) {
+    var a = poisson(lc, 40), b = poisson(lf, 40), r = [0, 0, 0], mais = 0;
+    for (var i = 0; i <= 40; i++) for (var j = 0; j <= 40; j++) {
+      var q = a[i] * b[j];
+      r[i > j ? 0 : i === j ? 1 : 2] += q;
+      if (i + j > 2) mais += q;
+    }
+    return { r: r, mais25: mais };
+  }
+  if (typeof module !== "undefined") { module.exports = { num: num, oddDaChance: oddDaChance, proporcional: proporcional, potencia: potencia, jogo: jogo }; }
+  if (typeof document === "undefined") return;
+
+  function $(id) { return document.getElementById(id); }
+  function dec(x, n) { return x.toFixed(n).replace(".", ",").replace("-", "−"); }
+  function pct(x) { return dec(x * 100, 1) + "%"; }
+  function rs(x) { return "R$ " + x.toFixed(2).replace(".", ",").replace(/\B(?=(\d{3})+(?!\d))/g, "."); }
+  function tabela(cab, linhas) {
+    return "<div class=\"scroll\"><table><thead><tr>" + cab.map(function (c, i) { return "<th" + (i ? " class=\"num\"" : "") + ">" + c + "</th>"; }).join("") +
+      "</tr></thead><tbody>" + linhas.map(function (l) {
+        return "<tr>" + l.map(function (c, i) { return "<td" + (i ? " class=\"num\"" : "") + ">" + c + "</td>"; }).join("") + "</tr>";
+      }).join("") + "</tbody></table></div>";
+  }
+
+  var chance = 0.48;
+  function c1() {
+    var m = num($("a-m").value), v = num($("a-v").value), out = $("a-out");
+    if (!(chance > 0 && chance < 1)) { out.innerHTML = "<p>Use uma probabilidade entre 0 e 100% ou uma odd maior que 1.</p>"; return; }
+    if (!(m >= 0 && v > 0)) { out.innerHTML = "<p>A margem precisa ser zero ou mais, e o valor apostado, maior que zero.</p>"; return; }
+    var justa = 1 / chance, com = oddDaChance(chance, m / 100);
+    if (com <= 1) { out.innerHTML = "<p>Com essa margem a odd ficaria em 1,00 ou menos, e ninguém teria o que ganhar. Diminua a margem ou a probabilidade.</p>"; return; }
+    out.innerHTML = "<p>Uma chance de " + pct(chance) + " dá odd justa de <strong>" + dec(justa, 2) + "</strong>. Com margem de " + dec(m, 1) + "%, a odd cai para <strong>" + dec(com, 2) + "</strong>.</p>" +
+      tabela(["Aposta de " + rs(v), "Odd justa", "Com margem"], [
+        ["Volta se acertar", rs(v * justa), rs(v * com)],
+        ["Lucro se acertar", rs(v * (justa - 1)), rs(v * (com - 1))],
+        ["Resultado médio", rs(0), (m > 0 ? "−" : "") + rs(v * (1 - chance * com))]
+      ]);
+  }
+  function ligar(id, ler, escrever) {
+    $(id).addEventListener("input", function () { chance = ler(num($(id).value)); escrever(); c1(); });
+  }
+  ligar("a-p", function (x) { return x / 100; }, function () { $("a-o").value = chance > 0 && chance < 1 ? dec(1 / chance, 2) : ""; });
+  ligar("a-o", function (x) { return 1 / x; }, function () { $("a-p").value = chance > 0 && chance < 1 ? dec(chance * 100, 2) : ""; });
+  $("a-m").addEventListener("input", c1);
+  $("a-v").addEventListener("input", c1);
+
+  function c2() {
+    var out = $("b-out"), brutos = [$("b-1").value, $("b-2").value, $("b-3").value];
+    if (!brutos[2].trim()) brutos.pop();
+    var odds = brutos.map(num);
+    if (odds.some(function (o) { return !(o > 1); })) { out.innerHTML = "<p>Cada odd precisa ser decimal e maior que 1, como 1,67. Só a terceira pode ficar vazia.</p>"; return; }
+    var a = proporcional(odds), b = potencia(odds);
+    var aviso = a.soma < 1 ? "<p>As probabilidades somam menos de 100%. Confira se as odds são do mesmo mercado e da mesma casa.</p>" : "";
+    out.innerHTML = "<p>As probabilidades implícitas somam " + pct(a.soma) + ", então a margem é de <strong>" + dec((a.soma - 1) * 100, 1) + "%</strong>.</p>" + aviso +
+      tabela(["Odd", "Implícita", "Proporcional", "Potência"], odds.map(function (o, i) {
+        return [dec(o, 2), pct(1 / o), pct(a.p[i]) + " (" + dec(1 / a.p[i], 2) + ")", pct(b.p[i]) + " (" + dec(1 / b.p[i], 2) + ")"];
+      })) + "<p>Entre parênteses está a odd justa de cada método.</p>";
+  }
+  ["b-1", "b-2", "b-3"].forEach(function (id) { $(id).addEventListener("input", c2); });
+
+  function c3() {
+    var out = $("g-out"), lc = num($("g-c").value), lf = num($("g-f").value);
+    if (!(lc > 0 && lf > 0 && lc <= 8 && lf <= 8)) { out.innerHTML = "<p>Escreva médias de gols maiores que 0 e de até 8, como 1,56.</p>"; return; }
+    var j = jogo(lc, lf);
+    out.innerHTML = tabela(["Resultado", "Probabilidade", "Odd justa"], [["Mandante vence", j.r[0]], ["Empate", j.r[1]], ["Visitante vence", j.r[2]], ["Mais de 2,5 gols", j.mais25]].map(function (l) {
+      return [l[0], pct(l[1]), dec(1 / l[1], 2)];
+    }));
+  }
+  ["g-c", "g-f"].forEach(function (id) { $(id).addEventListener("input", c3); });
+  ["fa", "fb", "fg"].forEach(function (id) { $(id).addEventListener("submit", function (e) { e.preventDefault(); }); });
+  c1(); c2(); c3();
+})();
+</script>
+</body>
+</html>

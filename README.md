@@ -188,6 +188,8 @@ python3 simular.py 10000 20261208 1 0.68
 - [Gestão de banca: o que é e por que não vira lucro](docs/gestao-de-banca/index.html): stake fixa, percentual e martingale simulados em reais, sequências de derrotas e simulador.
 - [Planilha de gestão de banca grátis](docs/planilha-gestao-de-banca/index.html): planilha online, modelo em CSV e fórmulas para Excel.
 - [O que é odds em apostas](docs/o-que-e-odds/index.html): probabilidade implícita, margem e a Série A 2022 a 2026.
+- [Como calcular odds](docs/como-calcular-odds/index.html): da probabilidade à odd, com margem e calculadora.
+- [Gestão de banca 100 reais](docs/gestao-de-banca-100-reais/index.html): stake, risco de zerar e calculadora.
 - [Handicap asiático gols: total asiático explicado](docs/handicap-asiatico-gols/index.html): todas as linhas de 1,5 a 4,5, odd mínima pela Série A 2022 a 2026 e calculadora em reais.
 - [Ambos marcam: o que significa e frequência por liga](docs/ambos-marcam/index.html): placar por placar e a porcentagem de jogos com os dois times marcando na Série A 2022-2026 e em nove ligas europeias.
 - [Resultado e ambos marcam](docs/resultado-e-ambos-marcam/index.html): as seis opções, frequências da Série A 2026 e modelo de Poisson.
@@ -202,10 +204,12 @@ python3 simular.py 10000 20261208 1 0.68
 - [Hándicap asiático 0.5](docs/es/handicap-asiatico-0-5/index.html): a linha de meio gol em espanhol, empates da Liga MX e calculadora em momios.
 - [Hándicap asiático 1.5](docs/es/handicap-asiatico-1-5/index.html): o que significam +1.5 e −1.5, frequências de vitória por dois gols em nove ligas e calculadora, em espanhol.
 - [Hándicap asiático 2.5](docs/es/handicap-asiatico-2-5/index.html): o que significam +2.5 e −2.5, vitórias por três gols na Liga MX e na Europa e calculadora em momios, em espanhol.
+- [Tabla hándicap asiático](docs/es/tabla-handicap-asiatico/index.html), [Hándicap europeo](docs/es/handicap-europeo/index.html) e [Pago anticipado](docs/es/pago-anticipado/index.html), em espanhol.
 - [Momios](docs/es/momios/index.html): o que são os momios, o sinal de mais e de menos, a probabilidade de uma aposta justa e a margem de uma linha, em espanhol.
 - [Calculadora de momios](docs/es/calculadora-de-momios/index.html): pagamento, ganho e probabilidade justa de um momio americano, e a margem de uma linha, em espanhol.
 - [Calculadora de momios parlay](docs/es/calculadora-parlay/index.html): pagamento e probabilidade de um parlay de 2 a 12 seleções.
 - [Valor esperado](docs/es/valor-esperado/index.html): fórmula e calculadora com momios de futebol.
+- [Impuestos por apuestas en México](docs/es/impuestos-apuestas-mexico/index.html): ISR, impostos de dez estados e calculadora, em espanhol.
 - [Estadísticas del futbol mexicano](docs/es/estadisticas-futbol-mexicano/index.html): Liga MX 2010-2025 com filtro por clube.
 - [Ambos equipos anotan](docs/es/ambos-equipos-anotan/index.html), [Under 4.5 y over 4.5](docs/es/over-under-4-5/index.html), [Apuestas seguras](docs/es/apuestas-seguras/index.html) e [Aceptar momios más altos](docs/es/aceptar-momios-mas-altos/index.html).
 - [Convertidor de momios](docs/es/convertidor-de-momios/index.html): americano, decimal, fracionário e probabilidade implícita, com tabela, em espanhol.
